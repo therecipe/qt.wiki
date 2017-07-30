@@ -1,0 +1,11 @@
+`therecipe/qt` is Go bindings for Qt application framework which allows you to write GUI applications entirely in Go. This package supports almost all platform that supported by Qt, including Windows, Linux, macOS, iOS, Android, SailfishOS and Raspberry Pi.
+
+Resources
+---
+
+- Gallery
+- Frequently Asked Question (FAQ)
+- Installation
+- Available Tools
+- Getting Started
+- Tutorial
