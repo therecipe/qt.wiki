@@ -1,37 +1,37 @@
 Contents
 ---
 
-### General
-* What is the actual name of this binding ?
-* What is the status for this binding ?
-* How to make donation for this project ?
-* Where is the documentation ?
-* I need some help. Where should I ask my question ?
+### [General](#general-1)
+* [What is the actual name of this binding ?](#what-is-the-actual-name-of-this-binding-)
+* [What is the status for this binding ?](#what-is-the-status-for-this-binding-)
+* [How to make donation for this project ?](#how-to-make-donation-for-this-project-)
+* [Where is the documentation ?](#where-is-the-documentation-)
+* [I need some help. Where should I ask my question ?](#i-need-some-help-where-should-i-ask-my-question-)
 
-### Operational
-* What are the system requirements ?
-* Which version of Qt that I can use ?
-* Why is the initial setup so slow ?
-* Why is the deploying process using `qtdeploy` so slow ?
-* How to debug or profiling QML applications ?
-* Can I use WYSIWYG editors for creating UI ?
-* How to make IDE's code completion works ?
-* How to use continuous integration (CI) ?
+### [Operational](#operational-1)
+* [What are the system requirements ?](#what-are-the-system-requirements-)
+* [Which version of Qt that I can use ?](#which-version-of-qt-that-i-can-use-)
+* [Why is the initial setup so slow ?](#why-is-the-initial-setup-so-slow-)
+* [Why is the deploying process using `qtdeploy` so slow ?](#why-is-the-deploying-process-using-qtdeploy-so-slow-)
+* [How to debug or profiling QML applications ?](#how-to-debug-or-profiling-qml-applications-)
+* [Can I use WYSIWYG editors for creating UI ?](#can-i-use-wysiwyg-editors-for-creating-ui-)
+* [How to make IDE's code completion works ?](#how-to-make-ides-code-completion-works-)
+* [How to use continuous integration (CI) ?](#how-to-use-continuous-integration-ci-)
 
-### API
-* How to cast `QObject` ?
-* Why my app doesn't look native in Linux ?
-* Why `webengine` and `webview` are not working ?
+### [API](#api-1)
+* [How to cast `QObject` ?](#how-to-cast-qobject-)
+* [Why my app doesn't look native in Linux ?](#why-my-app-doesnt-look-native-in-linux-)
+* [Why `webengine` and `webview` are not working ?](#why-webengine-and-webview-are-not-working-)
 
-### Contributions
-* How to make a contribution ?
+### [Contributions](#contributions-1)
+* [How to make a contribution ?](#how-to-make-a-contribution-)
 
-### Licensing
-* Why is this binding licensed under LGPL ?
-* What is the implication from using LGPL library in my Go app ?
-* Can I make a commercial app with this binding ?
-* Can I make a proprietary app with this binding ?
-* Will this binding have commercial license ?
+### [Licensing](#licensing-1)
+* [Why is this binding licensed under LGPL ?](#why-is-this-binding-licensed-under-lgpl-)
+* [What is the implication from using LGPL library in my Go app ?](#what-is-the-implication-from-using-lgpl-library-in-my-go-app-)
+* [Can I make a commercial app with this binding ?](#can-i-make-a-commercial-app-with-this-binding-)
+* [Can I make a proprietary app with this binding ?](#can-i-make-a-proprietary-app-with-this-binding-)
+* [Will this binding have commercial license ?](#will-this-binding-have-commercial-license-)
 
 General
 ---
