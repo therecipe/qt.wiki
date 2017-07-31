@@ -3,8 +3,8 @@
 Resources
 ---
 
-- Gallery
-- Frequently Asked Question (FAQ)
+- [[Gallery|Gallery]]
+- [[Frequently Asked Question (FAQ)|FAQ]]
 - Installation
 - Available Tools
 - Getting Started
