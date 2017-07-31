@@ -61,7 +61,7 @@ Operational
 
 ### What are the system requirements ?
 
-You need 2.5 GB free RAM (which only needed during initial setup) and at least 5 GB free disk space. If you want, you can run minimal setup by exporting enviromental variable `QT_STUB=true` before running the setup, which thereby lower the system requirements.
+Go 1.8+ must be installed on your system. You also need 2.5 GB free RAM (which only needed during initial setup) and at least 5 GB free disk space. If you want, you can run minimal setup by exporting enviromental variable `QT_STUB=true` before running the setup, which thereby lower the system requirements.
 
 ### Which version of Qt that I can use ?
 
