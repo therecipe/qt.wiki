@@ -65,7 +65,7 @@ Go 1.8+ must be installed on your system. You also need 2.5 GB free RAM (which o
 
 ### Which version of Qt that I can use ?
 
-This binding is already tested and confirmed works on Qt5.6 onwards.
+This binding is already tested and confirmed works with Qt 5.6 onwards.
 
 ### Why is the initial setup so slow ?
 
