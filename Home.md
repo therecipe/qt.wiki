@@ -5,7 +5,7 @@ Resources
 
 - [[Gallery|Gallery]]
 - [[Frequently Asked Question (FAQ)|FAQ]]
-- Installation
+- [[Installation|Installation]]
 - Available Tools
 - Getting Started
 - Tutorial
