@@ -81,8 +81,8 @@ The setup spends most of its time generating binding code and installing all of 
 - Run normal `qtdeploy` (`-fast`, `go build` and `go run` won't work).
 - Manually start the created binary with flag `-qmljsdebugger=port:8080,block`.
 - Open the generated `debug.pro` using QtCreator.
-- For debugging, run `Debug` > `Start Debugging` > `Attach to QML Port`. For more detail, consult Qt[documentation](http://doc.qt.io/qtcreator/creator-debugging-qml.html).
-- For profiling, run `Analyze` > `QML Profiler`. For more detail, consult Qt[documentation](https://doc.qt.io/qtcreator/creator-qml-performance-monitor.html).
+- For debugging, run `Debug` > `Start Debugging` > `Attach to QML Port`. For more detail, consult Qt [documentation](http://doc.qt.io/qtcreator/creator-debugging-qml.html).
+- For profiling, run `Analyze` > `QML Profiler`. For more detail, consult Qt [documentation](https://doc.qt.io/qtcreator/creator-qml-performance-monitor.html).
 
 ### Can I use WYSIWYG editors for creating UI ?
 
