@@ -3,7 +3,7 @@ Before installing this binding, you have to [install Qt](#installing-qt) first. 
 Installing Qt
 ---
 
-There are two ways for installing Qt on Linux, using [official installer](#official-installer) (with Android support) or using[ package manager](#package-manager).
+There are two ways for installing Qt on Linux, using [official installer](#official-installer) (with Android support) or using [package manager](#package-manager).
 
 ### Official Installer
 
