@@ -6,6 +6,7 @@ Resources
 - [[Gallery|Gallery]]
 - [[Frequently Asked Question (FAQ)|FAQ]]
 - [[Installation|Installation]]
-- Available Tools
+- [[Available Tools|Available Tools]]
 - Getting Started
-- Tutorial
+- Building Application
+- Deploying Application
