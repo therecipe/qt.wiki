@@ -33,7 +33,7 @@ Steps for minimal installation are :
    $GOPATH/bin/qtsetup -docker
    ```
 
-Now you can get started or read tools usage instructions.
+Now you can get started or read [[tools|Available Tools]] usage instructions.
 
 Regular Installation
 ---
