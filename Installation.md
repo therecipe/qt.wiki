@@ -33,7 +33,7 @@ Steps for minimal installation are :
    $GOPATH/bin/qtsetup -docker
    ```
 
-6. Now you can get started or read usage instructions of the tools.
+Now you can get started or read tools usage instructions.
 
 Regular Installation
 ---
@@ -55,4 +55,4 @@ Installation will use some environment variables :
 
 Please make these environment variables persistent if you override them. On macOS and Linux, you can do this by either editing your `$HOME/.bash_profile` or `$HOME/.profile`. On Windows you can simply use the advanced system settings.
 
-After finished setting environment variable, you can begin installation process on your Linux, Windows or macOS system.
+After finished setting environment variables, you can begin installation process on your Linux, [[Windows|Installation on Windows]] or macOS system.
