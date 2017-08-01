@@ -55,4 +55,4 @@ Installation will use some environment variables :
 
 Please make these environment variables persistent if you override them. On macOS and Linux, you can do this by either editing your `$HOME/.bash_profile` or `$HOME/.profile`. On Windows you can simply use the advanced system settings.
 
-After finished setting environment variables, you can begin installation process on your Linux, [[Windows|Installation on Windows]] or macOS system.
+After finished setting environment variables, you can begin installation process on your [[Linux|Installation on Linux]], [[Windows|Installation on Windows]] or [[macOS|Installation on macOS]] system.
