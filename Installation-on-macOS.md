@@ -41,4 +41,4 @@ Installing Binding
    $GOPATH/bin/qtsetup
    ```
 
-Now you can get started or read tools usage instructions.
+Now you can get started or read [[tools|Available Tools]] usage instructions.
