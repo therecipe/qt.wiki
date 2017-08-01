@@ -22,7 +22,7 @@ Once finished, you can start [installing this binding](#installing-binding) on y
    brew install qt5
    ```
 
-3. Export environment variable `QT_BREW=true`.
+3. Export environment variable `QT_HOMEBREW=true`.
 
 Once finished, you can start [installing this binding](#installing-binding) on your system. Do note if you deploy your app using `QT_BREW=true`, your app might not be able to deployed on other platform.
 
