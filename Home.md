@@ -9,4 +9,5 @@ Resources
 - [[Available Tools|Available Tools]]
 - Getting Started
 - Building Application
+- Branding Application
 - Deploying Application
