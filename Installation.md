@@ -27,12 +27,6 @@ Steps for minimal installation are :
    go get -u -v github.com/therecipe/qt/cmd/...
    ```
 
-5. Run the setup with `-docker` flag :
-
-   ```
-   $GOPATH/bin/qtsetup -docker
-   ```
-
 Now you can get started or read [[tools|Available Tools]] usage instructions.
 
 Regular Installation
