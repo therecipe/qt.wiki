@@ -27,7 +27,7 @@ Steps for minimal installation are :
    go get -u -v github.com/therecipe/qt/cmd/...
    ```
 
-Now you can get started or read [[tools|Available Tools]] usage instructions.
+Now you can [[get started|Getting Started]] or read [[tools|Available Tools]] usage instructions.
 
 Regular Installation
 ---
