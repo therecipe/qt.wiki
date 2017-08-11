@@ -7,7 +7,7 @@ Resources
 - [[Frequently Asked Question (FAQ)|FAQ]]
 - [[Installation|Installation]]
 - [[Available Tools|Available Tools]]
-- Getting Started
+- [[Getting Started|Getting Started]]
 - Building Application
 - Branding Application
 - Deploying Application
