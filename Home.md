@@ -8,5 +8,6 @@ Resources
 - [[Installation|Installation]]
 - [[Available Tools|Available Tools]]
 - [[Getting Started|Getting Started]]
-- Branding Application
+- Bundling Assets
+- [[Setting the Application Icon|Setting the Application Icon]]
 - Deploying Application
