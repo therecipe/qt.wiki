@@ -8,6 +8,5 @@ Resources
 - [[Installation|Installation]]
 - [[Available Tools|Available Tools]]
 - [[Getting Started|Getting Started]]
-- Building Application
 - Branding Application
 - Deploying Application
