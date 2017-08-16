@@ -10,4 +10,4 @@ Resources
 - [[Getting Started|Getting Started]]
 - [[Bundling Assets|Bundling Assets]]
 - [[Setting the Application Icon|Setting the Application Icon]]
-- Deploying Application
+- [[Deploying Application|Deploying Application]]
