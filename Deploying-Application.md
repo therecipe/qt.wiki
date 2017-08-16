@@ -9,10 +9,10 @@ However, for cross compiling to other platform beside yours, there might be addi
 |                          | Linux | Windows | macOS |
 |:------------------------:|:------------------:|:------------------:|:------------------:|
 | Linux                    | [[✔|Deploying Linux to Linux]] | ✔ | ✔ |
-| Windows 32-bit (dynamic) | ✔ | ✔ | ✔ |
-| Windows 32-bit (static)  | ✔ | ✔ | ✔ |
-| Windows 64-bit (dynamic) | ✔ | ✔ | ✔ |
-| Windows 64-bit (static)  | ✔ | ✔ | ✔ |
+| Windows 32-bit (shared)  | [[✔|Deploying Linux to Windows 32 bit Shared]] | ✔ | ✔ |
+| Windows 32-bit (static)  | [[✔|Deploying Linux to Windows 32 bit Static]] | ✔ | ✔ |
+| Windows 64-bit (shared)  | [[✔|Deploying Linux to Windows 64 bit Shared]] | ✔ | ✔ |
+| Windows 64-bit (static)  | [[✔|Deploying Linux to Windows 64 bit Static]] | ✔ | ✔ |
 | macOS                    |   |   | ✔ |
 | Android                  | ✔ | ✔ | ✔ |
 | iOS                      |   |   | ✔ |
