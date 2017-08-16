@@ -161,7 +161,7 @@ For more details, you can follow this [issue](https://github.com/therecipe/qt/is
 
 ### Why `webengine` and `webview` are not working ?
 
-Currently `webengine` and `webview` are not working for Windows. The problem is these packages can't be compiled with the `mingw` version of `gcc` (or the cross compiler). They are currently only supported by the `msvc`, and that one wasn't supported by Go (though it might be supported later in Go 1.9). So, for Windows the only real option currently is using [`webkit`](https://github.com/annulen/webkit). You can find the instruction how to get it working [here](https://github.com/therecipe/qt#additional-modules).
+Currently `webengine` and `webview` are not working for Windows. The problem is these packages can't be compiled with the `mingw` version of `gcc` (or the cross compiler). They are currently only supported by the `msvc`, and that one wasn't supported by Go (though it might be supported later in Go 1.9). So, for Windows the only real option currently is using [`webkit`](https://github.com/annulen/webkit). You can find the instruction how to get it working [[here|Installing QtWebKit Module]].
 
 Contributions
 ---
