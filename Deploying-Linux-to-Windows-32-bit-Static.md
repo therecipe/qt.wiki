@@ -23,7 +23,7 @@ Once the deployment finished, you can start your application by running the exec
 Using Cross Compiler
 ---
 
-You might want to use this method if you planning on using the latest version of Qt. This method works by using [Wine](https://www.winehq.org/) and [MXE](http://mxe.cc/), so make sure you installed both of them in your system. Here are the steps for Debian and its derivatives :`
+You might want to use this method if you are planning on using the latest version of Qt. This method works by using [Wine](https://www.winehq.org/) and [MXE](http://mxe.cc/), so make sure you installed both of them in your system. Here are the steps for Debian and its derivatives :`
 
 1. Install Wine :
 
@@ -46,7 +46,7 @@ You might want to use this method if you planning on using the latest version of
    ```
 
 4. Export environment variable `QT_MXE_ARCH=386` and `QT_MXE_STATIC=true`.
-5. Run `qtsetup`.
+5. Run `qtsetup` if you haven't done it before.
 6. Deploy your app :
 
    ```
