@@ -14,7 +14,7 @@ However, for cross compiling to other platform beside yours, there might be addi
 | Windows 64-bit (shared)  | [[✔|Deploying Linux to Windows 64 bit Shared]] | ✔ | ✔ |
 | Windows 64-bit (static)  | [[✔|Deploying Linux to Windows 64 bit Static]] | ✔ | ✔ |
 | macOS                    |   |   | ✔ |
-| Android                  | ✔ | ✔ | ✔ |
+| Android                  | [[✔|Deploying Linux to Android]] | [[✔|Deploying Windows to Android]] | [[✔|Deploying macOS to Android]] |
 | iOS                      |   |   | ✔ |
 | SailfishOS               | ✔ | ✔ | ✔ |
 | Raspberry Pi             | ✔ | ✔ | ✔ |
