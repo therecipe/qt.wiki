@@ -6,15 +6,15 @@ qtdeploy build desktop
 
 However, for cross compiling to other platform beside yours, there might be additional steps that you have to do. For more details on deploying method to each platform, check table below.
 
-|                          | Linux              | Windows            | macOS              |
+|                          | Linux | Windows | macOS |
 |:------------------------:|:------------------:|:------------------:|:------------------:|
-| Linux                    | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
-| Windows 32-bit (dynamic) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
-| Windows 32-bit (static)  | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
-| Windows 64-bit (dynamic) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
-| Windows 64-bit (static)  | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
-| macOS                    |                    |                    | :heavy_check_mark: |
-| Android                  | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
-| iOS                      |                    |                    | :heavy_check_mark: |
-| SailfishOS               | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
-| Raspberry Pi             | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+| Linux                    | [[✔|Deploying Linux to Linux]] | ✔ | ✔ |
+| Windows 32-bit (dynamic) | ✔ | ✔ | ✔ |
+| Windows 32-bit (static)  | ✔ | ✔ | ✔ |
+| Windows 64-bit (dynamic) | ✔ | ✔ | ✔ |
+| Windows 64-bit (static)  | ✔ | ✔ | ✔ |
+| macOS                    |   |   | ✔ |
+| Android                  | ✔ | ✔ | ✔ |
+| iOS                      |   |   | ✔ |
+| SailfishOS               | ✔ | ✔ | ✔ |
+| Raspberry Pi             | ✔ | ✔ | ✔ |
