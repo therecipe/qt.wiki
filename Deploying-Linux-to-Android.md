@@ -25,7 +25,7 @@ Using Android SDK
 
 You might want to use this method if you are planning on using the latest version of Qt and Android SDK.
 
-1. Make sure you already installing this binding using Qt5 official installer.
+1. Make sure you already installing this binding using Qt5 [[official installer|Installation on Linux#official-installer]].
 2. Download [Android SDK](https://developer.android.com/studio/index.html#downloads) (with or without Android Studio) then extract it to `$HOME/android-sdk-linux/`. You can also define custom location for Android SDK by modifying the value of `ANDROID_SDK_DIR` in environment variables.
 3. Install Android build tools and platforms by using SDK Manager that located in `$HOME/android-sdk-linux/tools/android`.
 4. Download [Android NDK](https://developer.android.com/ndk/downloads/index.html) then extract it to `$HOME`. You can also define custom location for Android NDK by modifying the value of `ANDROID_NDK_DIR` in environment variables.
