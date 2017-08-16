@@ -177,4 +177,4 @@ qtdeploy -docker test desktop
 What Next
 ---
 
-Now you can check other [examples](https://github.com/therecipe/qt/blob/master/internal/examples) or start building your own application. Once finished, you can set the branding for your app, bundling your assets, and then deploying your app to multiple platforms of your choice.
+Now you can check other [examples](https://github.com/therecipe/qt/blob/master/internal/examples) or start building your own application. Once finished, you can set the [[branding|Setting the Application Icon]] for your app, [[bundling|Bundling Assets]] your assets, and then [[deploying|Deploying Application]] your app to multiple platforms of your choice.
