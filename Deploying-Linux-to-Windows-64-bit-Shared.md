@@ -46,7 +46,7 @@ You might want to use this method if you are planning on using the latest versio
    ```
 
 4. Export environment variable `QT_MXE_ARCH=amd64`.
-5. Run `qtsetup`.
+5. Run `qtsetup` if you haven't done it before.
 6. Deploy your app :
 
    ```
