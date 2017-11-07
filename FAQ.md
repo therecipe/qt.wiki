@@ -98,7 +98,7 @@ On Windows, depending on your editor or IDE, you may also need to export `GOARCH
 
   ```
   # custom IntelliJ IDEA properties
-  idea.max.intellisense.filesize=5000
+  idea.max.intellisense.filesize=10000
   ```
 
   After that, modify IntelliJ IDEA VM options by running `Help` > `Edit Custom VM Options`, then add or modify following lines :
