@@ -92,7 +92,7 @@ You can use WYSIWYG editor in QtCreator for making user interface for your app. 
 
 On Windows, depending on your editor or IDE, you may also need to export `GOARCH=386` to make the code completion work.
 
-- [IntelliJ Idea](https://www.jetbrains.com/idea/) / [GoLand](https://www.jetbrains.com/go/)
+- [IntelliJ IDEA](https://www.jetbrains.com/idea/) / [GoLand](https://www.jetbrains.com/go/)
 
   Run `Help` > `Edit Custom Properties`, then add or modify following lines :
 
@@ -101,7 +101,7 @@ On Windows, depending on your editor or IDE, you may also need to export `GOARCH
   idea.max.intellisense.filesize=5000
   ```
 
-  After that, modify IntelliJ Idea VM options by running `Help` > `Edit Custom VM Options`, then add or modify following lines :
+  After that, modify IntelliJ IDEA VM options by running `Help` > `Edit Custom VM Options`, then add or modify following lines :
 
   ```
   # custom IntelliJ IDEA VM options
