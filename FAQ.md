@@ -92,7 +92,7 @@ You can use WYSIWYG editor in QtCreator for making user interface for your app. 
 
 On Windows, depending on your editor or IDE, you may also need to export `GOARCH=386` to make the code completion work.
 
-- [IntelliJ Idea](https://www.jetbrains.com/idea/) / [Gogland](https://www.jetbrains.com/go/)
+- [IntelliJ Idea](https://www.jetbrains.com/idea/) / [GoLand](https://www.jetbrains.com/go/)
 
   Run `Help` > `Edit Custom Properties`, then add or modify following lines :
 
