@@ -126,7 +126,7 @@ type exampleStruct struct {
 	_ func(*core.QObject, []*core.QObject, map[string]*core.QObject) `signal:"thirdSignal"`
 
 	//as a special addition to the supported Go primitives, you can also use Go errors in signals/slots/properties
-	_ func(error) `signals:"fourthSignal"`
+	_ func(error) `signal:"fourthSignal"`
 
 	//this will let qtmoc know that you want a slot called "firstSlot"
 	_ func() `slot:"firstSlot"`
