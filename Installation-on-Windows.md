@@ -59,7 +59,7 @@ MSYS2 is a software distro and building platform for Windows featuring Pacman pa
      pacman -S mingw-w64-x86_64-qt-creator mingw-w64-x86_64-qt5-static
      ```
 
-5. Export environment variable `QT_MSYS2=true`.
+5. Export environment variable `QT_MSYS2=true`. If you're using qt5-static, also export `QT_MSYS2_STATIC=true`.
 
 Once finished, you can start [installing this binding](#installing-binding) on your system. For more details on how to use MSYS2, check its [wiki](https://github.com/msys2/msys2/wiki).
 
