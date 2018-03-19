@@ -7,6 +7,5 @@ Here are the steps for installing QtWebKit module on Qt 5.8 :
 3. Export environment variable `QT_WEBKIT=true`.
 4. Run `qtsetup`. 
 
-Note: On windows you may sometimes can't find qtsetup, but if you add next lines to your .pro file, it will also work:
-LIBS+= QT_DIR\5.8\mingw53_32\lib\libQt5WebKit.dll.a \
-      QT_DIR\qt\5.8\mingw53_32\lib\libQt5WebKitWidgets.dll.a
+Note: On windows you may sometimes can't find qtsetup, but you can add libraries to be used to your pro file like following:
+LIBS+= QT_DIR\5.8\mingw53_32\lib\libQt5WebKit.dll.a
