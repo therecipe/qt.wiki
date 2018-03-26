@@ -9,7 +9,7 @@ There are two ways for installing Qt on Windows, using official installer (with 
 
 1. Download Qt installer from [official website](https://www.qt.io/download/).
 2. Run the installer. Depending on Qt version that you use, you might need to change `QT_VERSION` and `QT_DIR` on your environment variables.
-3. Add the directory that contains `gcc` to your **PATH**. It might look like  `C:\Qt\Qt5.8.0\Tools\mingw530_32\bin` or similar.
+3. Add the directory that contains `gcc` to your **PATH**. It might look like  `C:\Qt\5.10.0\Tools\mingw530_32\bin` or similar.
 
 Once finished, you can start [installing this binding](#installing-binding) on your system.
 

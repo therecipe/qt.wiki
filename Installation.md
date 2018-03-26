@@ -3,7 +3,7 @@ Before using this binding, you have to install it. There are two installation me
 Minimal Installation
 ---
 
-This method doesn't require you to install Qt on your system, but instead it use pre-built [docker images](https://hub.docker.com/r/therecipe/qt/tags). These images contain Go 1.8.3, Qt 5.8.0 and all dependencies that may be necessary to deploy to your target. You can look into the Dockerfiles that are used to create these images [here](https://github.com/therecipe/qt/blob/master/internal/docker). 
+This method doesn't require you to install Qt on your system, but instead it use pre-built [docker images](https://hub.docker.com/r/therecipe/qt/tags). These images contain Go 1.10.0, Qt 5.10.0 and all dependencies that may be necessary to deploy to your target. You can look into the Dockerfiles that are used to create these images [here](https://github.com/therecipe/qt/blob/master/internal/docker). 
 
 The advantages of this method are :
 
@@ -41,8 +41,8 @@ Installation will use some environment variables :
 
 | Variable     | Default                        | Type   | Note                                                         |
 |:------------:|:------------------------------:|:------:|:------------------------------------------------------------:|
-| QT_VERSION   | 5.8.0                          | string | change it if you use another version of Qt                   |
-| QT_DIR       | $HOME/Qt5.8.0 or C:\Qt\Qt5.8.0 | string | change it if you use another version of Qt                   |
+| QT_VERSION   | 5.10.0                          | string | change it if you use another version of Qt                   |
+| QT_DIR       | $HOME/Qt5.10.0 or C:\Qt\5.10.0 | string | change it if you use another version of Qt                   |
 | QT_STUB      | false                          | bool   | is set to `true` during minimal installation                 |
 | QT_DEBUG     | false                          | bool   | set to `true` if you want to print function names at runtime |
 | QT_QMAKE_DIR |                                | string | can be used to make use of custom versions of Qt             |
