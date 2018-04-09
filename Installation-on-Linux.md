@@ -1,79 +1,48 @@
-Before installing this binding, you have to [install Qt](#installing-qt) first. If Qt already installed on your system, you can skip to [installing this binding](#installing-binding) on your Linux system.
+-	Install Go: https://golang.org/doc/install?download=go1.10.1.linux-amd64.tar.gz
 
-Installing Qt
+-	Clone the repo: `go get -u -v github.com/therecipe/qt/cmd/...`
+
 ---
 
-There are two ways for installing Qt on Linux, using [official installer](#official-installer) (with Android support) or using [package manager](#package-manager).
+### Official Version (with Android support)
 
-### Official Installer
+-	Install Qt; you can also define a custom location with **QT_DIR**
 
-1. Download Qt installer from [official website](https://www.qt.io/download/).
-2. Run the installer. Depending on Qt version that you use, you might need to change `QT_VERSION` and `QT_DIR` on your environment variables.
-3. Install g++ >= 5 and OpenGL dependencies. This might varied depending on your distros :
+	-	online installer: https://download.qt.io/official_releases/online_installers/qt-unified-linux-x64-online.run
 
-   * Debian/Ubuntu (apt-get)
+	-	offline installer: https://download.qt.io/official_releases/qt/5.10/5.10.0/qt-opensource-linux-x64-5.10.0.run
 
-     ```
-     sudo apt-get -y install build-essential libgl1-mesa-dev libpulse-dev
-     ```
+### Your Systems Package Managers Version (without Android support)
 
-   * Fedora/RHEL/CentOS (yum)
+Your applications won't run on a different distro than the one you used to deploy your application, but this is currently the only option to make your application look native on your distro. More infos about this issue here: \[[Why does my application don't look native on Linux?|FAQ#why-my-app-doesnt-look-native-in-linux-]]
 
-     ```
-     sudo yum -y groupinstall "C Development Tools and Libraries"
-     sudo yum -y install mesa-libGL-devel
-     ```
+-	Install the Qt5 dev packages through your systems package manager and export **QT_PKG_CONFIG=true**. (You will need to install the `html/doc` packages containing the `*.index` files as well.)
 
-   * openSUSE (zypper)
+	-	(TODO: list commands for the most common linux distros)
 
-     ```
-     sudo zypper -n install -t pattern devel_basis
-     ```
-
-Once finished, you can start [installing this binding](#installing-binding) on your system.
-
-### Package Manager
-
-1. Install the Qt5 dev package using your systems package manager.
-2. Install g++ >= 5 and OpenGL dependencies. This might varied depending on your distros :
-
-   * Debian/Ubuntu (apt-get)
-
-     ```
-     sudo apt-get -y install build-essential libgl1-mesa-dev libpulse-dev
-     ```
-
-   * Fedora/RHEL/CentOS (yum)
-
-     ```
-     sudo yum -y groupinstall "C Development Tools and Libraries"
-     sudo yum -y install mesa-libGL-devel
-     ```
-
-   * openSUSE (zypper)
-
-     ```
-     sudo zypper -n install -t pattern devel_basis
-     ```
-3. Export environment variable `QT_PKG_CONFIG=true`.
-
-Once finished, you can start [installing this binding](#installing-binding) on your system.
-
-Do note if you deploy your app using `QT_PKG_CONFIG=true`, your app might not be able to deployed on other platform and it might be not deployed correctly on other Linux distros. However, at the moment it's the only way to make your app looks native in Linux. For more details, check [[FAQ|FAQ#why-my-app-doesnt-look-native-in-linux-]].
-
-Installing Binding
 ---
 
-1. Install this binding by running :
+-	Install **g++** >= 5 and some **OpenGL** dependencies
 
-   ```
-   go get -u -v github.com/therecipe/qt/cmd/...
-   ```
+	-	Debian/Ubuntu (apt-get)
 
-2. Run the setup :
+		```
+		sudo apt-get -y install build-essential libgl1-mesa-dev libpulse-dev
+		```
 
-   ```
-   $GOPATH/bin/qtsetup
-   ```
+	-	Fedora/RHEL/CentOS (yum)
 
-Now you can [[get started|Getting Started]] or read [[tools|Available Tools]] usage instructions.
+		```
+		sudo yum -y groupinstall "C Development Tools and Libraries"
+		sudo yum -y install mesa-libGL-devel
+		```
+
+	-	openSUSE (zypper)
+
+		```
+		sudo zypper -n install -t pattern devel_basis
+		```
+
+-	Run the setup: `$GOPATH/bin/qtsetup`
+
+Now that you are done with the installation, you can start reading the \[[usage instructions|Available Tools]] and build the \[[examples|Getting Started]].

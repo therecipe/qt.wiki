@@ -1,44 +1,27 @@
-Before installing this binding, you have to [install Qt](#installing-qt) first. If Qt already installed on your system, you can skip to [installing this binding](#installing-binding) on your macOS system.
+-	Install Go: https://golang.org/doc/install?download=go1.10.1.darwin-amd64.pkg
 
-Installing Qt
+-	Install [Xcode](https://developer.apple.com/xcode/)
+
+-	Clone the repo: `go get -u -v github.com/therecipe/qt/cmd/...`
+
 ---
 
-There are two ways for installing Qt on macOS, using official installer (with iOS and Android support) or using package manager.
+### Official Version (with iOS/Android support)
 
-### Official Installer
+-	Install Qt; you can also define a custom location with **QT_DIR**
 
-1. Download Qt installer from [official website](https://www.qt.io/download/).
-2. Run the installer. Depending on Qt version that you use, you might need to change `QT_VERSION` and `QT_DIR` on your environment variables.
-3. Install [Xcode](https://developer.apple.com/xcode/).
+	-	online installer: https://download.qt.io/official_releases/online_installers/qt-unified-mac-x64-online.dmg
 
-Once finished, you can start [installing this binding](#installing-binding) on your system.
+	-	offline installer: https://download.qt.io/official_releases/qt/5.10/5.10.0/qt-opensource-mac-x64-5.10.0.dmg
 
-### HomeBrew
+### HomeBrew Version (without iOS/Android support)
 
-1. Install [Xcode](https://developer.apple.com/xcode/) and [HomeBrew](https://brew.sh/).
-2. Install Qt5 :
+-	Install [HomeBrew](https://brew.sh/) and export **QT_HOMEBREW=true**
 
-   ```
-   brew install qt5
-   ```
+-	Install Qt: `brew install qt5`
 
-3. Export environment variable `QT_HOMEBREW=true`.
-
-Once finished, you can start [installing this binding](#installing-binding) on your system. Do note if you deploy your app using `QT_HOMEBREW=true`, your app might not be able to deployed on other platform.
-
-Installing Binding
 ---
 
-1. Install this binding by running :
+-	Run the setup: `$GOPATH/bin/qtsetup`
 
-   ```
-   go get -u -v github.com/therecipe/qt/cmd/...
-   ```
-
-2. Run the setup :
-
-   ```
-   $GOPATH/bin/qtsetup
-   ```
-
-Now you can [[get started|Getting Started]] or read [[tools|Available Tools]] usage instructions.
+Now that you are done with the installation, you can start reading the \[[usage instructions|Available Tools]] and build the \[[examples|Getting Started]].
