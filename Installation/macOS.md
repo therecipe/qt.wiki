@@ -26,4 +26,4 @@
 
 -	Run the setup: `$GOPATH/bin/qtsetup`
 
-Now that you are done with the installation you can start reading the \[[usage instructions|../Available Tools]] and build the \[[examples|../Getting Started]].
+Now that you are done with the installation you can start reading the \[[usage instructions|Available Tools]] and build the \[[examples|Getting Started]].

@@ -16,7 +16,7 @@
 
 ### Your Systems Package Managers Version (without Android support)
 
-Your applications won't run on a different distro than the one you used to deploy your application, but this is currently the only option to make your application look native on your distro. More infos about this issue here: \[[Why does my application don't look native on Linux?|../FAQ#why-my-app-doesnt-look-native-in-linux-]]
+Your applications won't run on a different distro than the one you used to deploy your application, but this is currently the only option to make your application look native on your distro. More infos about this issue here: \[[Why does my application don't look native on Linux?|FAQ#why-my-app-doesnt-look-native-in-linux-]]
 
 -	Install the Qt5 dev packages through your systems package manager and export **QT_PKG_CONFIG=true**. (You will need to install the `html/doc` packages containing the `*.index` files as well.)
 
@@ -47,4 +47,4 @@ Your applications won't run on a different distro than the one you used to deplo
 
 -	Run the setup: `$GOPATH/bin/qtsetup`
 
-Now that you are done with the installation you can start reading the \[[usage instructions|../Available Tools]] and build the \[[examples|../Getting Started]].
+Now that you are done with the installation you can start reading the \[[usage instructions|Available Tools]] and build the \[[examples|Getting Started]].
