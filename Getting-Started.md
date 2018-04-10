@@ -87,10 +87,10 @@ import (
 
 func main() {
     // Enable high DPI scaling
-    app.SetAttribute(core.Qt__AA_EnableHighDpiScaling, true)
+    core.QCoreApplication_SetAttribute(core.Qt__AA_EnableHighDpiScaling, true)
 
 	// Create application
-	app := gui.NewQGuiApplication(len(os.Args), os.Args)
+	gui.NewQGuiApplication(len(os.Args), os.Args)
 
 	// Use the material style for qml
 	quickcontrols2.QQuickStyle_SetStyle("material")

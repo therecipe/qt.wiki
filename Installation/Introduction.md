@@ -1,4 +1,4 @@
-**Please make the environmental variables persistent if you override them.**
+**Please always make environmental variables persistent if you override them.**
 
 You can do this by either editing you `$HOME/.bash_profile` or `$HOME/.profile` on macOS or Linux.
 
@@ -24,12 +24,12 @@ You will only need to override these very rarely, so you can probably ignore the
 | Variable     | Default | Type   | Note                                                                                                                                                                           |
 |:------------:|:-------:|:------:|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
 |   QT_DEBUG   |  false  |  bool  | set this to `true` if you want to print the called Qt function names at runtime (warning: very verbose; you may need to re-run the setup with this beeing set to make it work) |
-|   QT_STUB    |  false  |  bool  |                             can be set to `true` to make the binding installation possible on machines with less than 2gb ram or on 32bit systems                              |
+|   QT_STUB    |  false  |  bool  |                             can be set to `true` to make the binding installation possible on machines with less than 2gb ram or on 32-bit systems                             |
 | QT_QMAKE_DIR |         | string |                                                                can be used to make use of custom versions of Qt                                                                |
 
 #### Go >= 1.10 specific environmental variables:
 
-If you use Go 1.10 or newer you will need to export these environmental variables, if you want keep to using `go build ...`.
+If you use Go 1.10 or newer you will need to export these environmental variables, if you want to keep using `go build ...`
 
 ```bash
 CGO_CXXFLAGS_ALLOW=".*" 
@@ -41,14 +41,14 @@ CGO_CFLAGS_ALLOW=".*"
 
 You can find additional infos about this issue here: [golang/go#23672](https://github.com/golang/go/issues/23672), [golang/go#23749](https://github.com/golang/go/issues/23749) and [golang/go#24703](https://github.com/golang/go/issues/24703).
 
-*These environmental variables will hopefully only be needed temporary and the need to manually whitelist all the flags, might be gone with Go 1.11.*
+*These environmental variables will hopefully only be needed temporary and the need to manually whitelist all the flags might be gone with Go 1.11*
 
 ---
 
-Now that you are done with the environmental variables, you can start with the installation:
+Now that you are done with the environmental variables you can start with the installation:
 
-\[[Installation on Windows|Installation on Windows]]
+\[[Installation on Windows|Windows]]
 
-\[[Installation on macOS|Installation on macOS]]
+\[[Installation on macOS|macOS]]
 
-\[[Installation on Linux|Installation on Linux]]
+\[[Installation on Linux|Linux]]
