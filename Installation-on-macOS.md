@@ -1,11 +1,3 @@
--	Install Go: https://golang.org/doc/install?download=go1.10.1.darwin-amd64.pkg
-
--	Install Xcode: https://itunes.apple.com/us/app/xcode/id497799835
-
--	Clone the repo: `go get -u -v github.com/therecipe/qt/cmd/...`
-
----
-
 ### Official Version (with iOS/Android support)
 
 -	Install Qt; you can also define a custom location with **QT_DIR**
@@ -23,6 +15,12 @@
 -	Install Qt: `brew install qt5`
 
 ---
+
+-	Install Go: https://golang.org/doc/install?download=go1.10.1.darwin-amd64.pkg
+
+-	Install Xcode: https://itunes.apple.com/us/app/xcode/id497799835
+
+-	Clone the repo: `go get -u -v github.com/therecipe/qt/cmd/...`
 
 -	Run the setup: `$GOPATH/bin/qtsetup`
 

@@ -47,8 +47,8 @@ You can find additional infos about this issue here: [golang/go#23672](https://g
 
 Now that you are done with the environmental variables you can start with the installation:
 
-\[[Installation on Windows|Windows]]
+\[[Installation on Windows|Installation on Windows]]
 
-\[[Installation on macOS|macOS]]
+\[[Installation on macOS|Installation on macOS]]
 
-\[[Installation on Linux|Linux]]
+\[[Installation on Linux|Installation on Linux]]

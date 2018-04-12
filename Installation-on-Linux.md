@@ -1,9 +1,3 @@
--	Install Go: https://golang.org/doc/install?download=go1.10.1.linux-amd64.tar.gz
-
--	Clone the repo: `go get -u -v github.com/therecipe/qt/cmd/...`
-
----
-
 ### Official Version (with Android support)
 
 -	Install Qt; you can also define a custom location with **QT_DIR**
@@ -23,6 +17,8 @@ Your applications won't run on a different distro than the one you used to deplo
 	-	(TODO: list commands for the most common linux distros)
 
 ---
+
+-	Install Go: https://golang.org/doc/install?download=go1.10.1.linux-amd64.tar.gz
 
 -	Install **g++** >= 5 and some **OpenGL** dependencies
 
@@ -44,6 +40,8 @@ Your applications won't run on a different distro than the one you used to deplo
 		```
 		sudo zypper -n install -t pattern devel_basis
 		```
+
+-	Clone the repo: `go get -u -v github.com/therecipe/qt/cmd/...`
 
 -	Run the setup: `$GOPATH/bin/qtsetup`
 

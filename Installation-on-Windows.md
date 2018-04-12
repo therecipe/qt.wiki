@@ -1,9 +1,3 @@
--	Install Go: https://golang.org/doc/install?download=go1.10.1.windows-amd64.msi
-
--	Clone the repo: `go get -u -v github.com/therecipe/qt/cmd/...`
-
----
-
 ### Official Version (with Android support)
 
 -	Install Qt; you can also define a custom location with **QT_DIR**
@@ -43,6 +37,10 @@
 -	Export **QT_MSYS2_STATIC=true** if you want to deploy statically linked applications
 
 ---
+
+-	Install Go: https://golang.org/doc/install?download=go1.10.1.windows-amd64.msi
+
+-	Clone the repo: `go get -u -v github.com/therecipe/qt/cmd/...`
 
 -	Run the setup: `$GOPATH/bin/qtsetup`
 

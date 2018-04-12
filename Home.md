@@ -1,4 +1,4 @@
--	[Installation](Introduction)
+-	\[[Installation|Installation]]
 -	\[[Usage Instructions|Available Tools]]
 -	\[[Examples|Getting Started]]
 -	\[[Bundling Assets|Bundling Assets]]
