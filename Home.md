@@ -1,6 +1,6 @@
 -	\[[Installation|Installation]]
--	\[[Usage Instructions|Available Tools]]
--	\[[Examples|Getting Started]]
+-	\[[Available Tools|Available Tools]]
+-	\[[Getting Started|Getting Started]]
 -	\[[Bundling Assets|Bundling Assets]]
 -	\[[Setting the Application Icon|Setting the Application Icon]]
 -	\[[Deploying Applications|Deploying Application]]

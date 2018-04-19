@@ -8,7 +8,7 @@ The basic examples are the ones you want to look at if you are just getting star
 
 To test them run:
 
--	`go get -d -v github.com/therecipe/basic-examples`
+-	`go get -d -v github.com/therecipe/basic-examples/...`
 -	`cd $GOPATH/src/github.com/therecipe/basic-examples`
 -	`qtdeploy test desktop ./widgets` [docs for Widgets](https://doc.qt.io/qt-5.10/qtwidgets-index.html)
 -	`qtdeploy test desktop ./quick` [docs for QML/Quick](https://doc.qt.io/qt-5.10/qtquick-index.html)
