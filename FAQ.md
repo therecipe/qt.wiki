@@ -38,7 +38,7 @@ General
 
 ### What is the actual name of this binding ?
 
-At the moment, the actual name for this binding is simply `qt`. We know it is kind of weird to say `qt is binding for Qt`. What's more, `Qt` itself is a registered trademark, so sooner or later the name for this binding must be changed. However, naming things is [hard](http://martinfowler.com/bliki/TwoHardThings.html), which is why **@therecipe** until now still can't come up with another name, and the obvious one like `goqt` or `qtgo` already taken. If you have an idea for new name, you can make suggestion [here](https://github.com/therecipe/qt/issues/382).
+At the moment, the actual name for this binding is simply `qt`. We know it is kind of weird to say `qt is binding for Qt`. What's more, `Qt` itself is a registered trademark, so sooner or later the name for this binding must be changed. However, naming things is [hard](https://martinfowler.com/bliki/TwoHardThings.html), which is why **@therecipe** until now still can't come up with another name, and the obvious one like `goqt` or `qtgo` already taken. If you have an idea for new name, you can make suggestion [here](https://github.com/therecipe/qt/issues/382).
 
 ### What is the status for this binding ?
 

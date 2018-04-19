@@ -1,180 +1,95 @@
-In this page we will create a simple application using [widgets](#widgets) and [QML](#qml). The application only consists of  one line edit for accepting input from user, and one button to show a message box. Before we begin, we assume that you :
+**Please make sure that you have successfully installed the binding first.**
 
-- have [installed](https://golang.org/doc/install) Go 1.8+;
-- have [[installed|Installation]] this binding; and
-- have programming experience, especially in Go language.
+You can find the instructions to install the binding \[[here|Installation]].
 
-Widgets
----
+### Basic Examples
 
-Widgets are the basic building blocks for graphical user interface (GUI) applications built with Qt. Each GUI component (e.g. buttons, labels, text editors) is a widget that is placed somewhere within a user interface window, or is displayed as an independent window. Each type of widget is provided by a subclass of [`QWidget`](http://doc.qt.io/qt-5/qwidget.html), which is itself a subclass of [`QObject`](http://doc.qt.io/qt-5/qobject.html). Using those widgets, we will create a simple application like this :
+The basic examples are the ones you want to look at if you are just getting started. They show you the bare minimum of code and file structure needed to get the different technologies of Qt working.
 
-![Hello world in widgets](https://gist.githubusercontent.com/RadhiFadlillah/0b945595925873b63ed28fd81d0a5c06/raw/ff9c5820dc3f38cd5750777dd6de0ec49af1d760/hello-world-widget.gif)
+To test them run:
 
-First of all, create a directory in `GOPATH` for your application, for example `$GOPATH/src/qtexample`. After that create `main.go` within the directory, then write following codes :
+-	`go get -d -v github.com/therecipe/basic-examples`
+-	`cd $GOPATH/src/github.com/therecipe/basic-examples`
+-	`qtdeploy test desktop ./widgets` [docs for Widgets](https://doc.qt.io/qt-5.10/qtwidgets-index.html)
+-	`qtdeploy test desktop ./quick` [docs for QML/Quick](https://doc.qt.io/qt-5.10/qtquick-index.html)
+-	`qtdeploy test desktop ./qml` [docs for QML](https://doc.qt.io/qt-5.10/qtqml-index.html)
 
-```go
-package main
+### Advanced Examples
 
-import (
-	"github.com/therecipe/qt/widgets"
-	"os"
-)
+### Demo Examples
 
-func main() {
-	// Create application
-	app := widgets.NewQApplication(len(os.Args), os.Args)
+### Showcase Examples
 
-	// Create main window
-	window := widgets.NewQMainWindow(nil, 0)
-	window.SetWindowTitle("Hello World Example")
-	window.SetMinimumSize2(200, 200)
+### Misc Examples
 
-	// Create main layout
-	layout := widgets.NewQVBoxLayout()
+The misc examples are a collection of variouse different examples, that got collected throughout the years. Some of them are ports of official Qt examples, others are created during development of the binding to test new technologies and some of them got submitted by contributors. The code quality varies strongly, and most of them will have to be rewriten at some point to show best pratice usage. You can find the full list [here](https://github.com/therecipe/qt/blob/master/internal/examples).
 
-	// Create main widget and set the layout
-	mainWidget := widgets.NewQWidget(nil, 0)
-	mainWidget.SetLayout(layout)
+To test them run something like:
 
-	// Create a line edit and add it to the layout
-	input := widgets.NewQLineEdit(nil)
-	input.SetPlaceholderText("1. write something")
-	layout.AddWidget(input, 0, 0)
+-	`cd $GOPATH/src/github.com/therecipe/qt/internal/examples`
+-	`qtdeploy test desktop ./widgets/line_edits`
+-	`qtdeploy test desktop ./qml/gallery`
+-	`qtdeploy test desktop ./quick/photoviewer`
 
-	// Create a button and add it to the layout
-	button := widgets.NewQPushButton2("2. click me", nil)
-	layout.AddWidget(button, 0, 0)
+### 3rd Party Examples/Demos/Applications
 
-	// Connect event for button
-	button.ConnectClicked(func(checked bool) {
-		widgets.QMessageBox_Information(nil, "OK", input.Text(),
-		widgets.QMessageBox__Ok, widgets.QMessageBox__Ok)
-	})
+This is a list of 3rd Party applications that make use of this binding. Some of the are more complex than others, some of them might be (partially)broken and some of them are still in active development.
 
-	// Set main widget as the central widget of the window
-	window.SetCentralWidget(mainWidget)
+*Feel free to add your on repo (in alphabetical order)*
 
-	// Show the window
-	window.Show()
-
-	// Execute app
-	app.Exec()
-}
-```
-
-At this point your app is finished and ready to [run](#starting-application).
-
-QML
----
-
-QML is a declarative language that allows user interfaces to be described in terms of their visual components and how they interact and relate with one another. Using [`QtQuick`](http://doc.qt.io/qt-5/qtquick-index.html) module, designers and developers can easily build fluid animated user interfaces in [`QML`](http://doc.qt.io/qt-5/qmlreference.html), and have the option of connecting these user interfaces to any back-end libraries. Using QML, we will create a simple application like this :
-
-![Hello world in QML](https://gist.githubusercontent.com/RadhiFadlillah/0b945595925873b63ed28fd81d0a5c06/raw/ff9c5820dc3f38cd5750777dd6de0ec49af1d760/hello-world-qml.gif)
-
-Just like before, first create a directory in `GOPATH` for your application, for example `$GOPATH/src/qtexample`. After that create `main.go` within the directory, then write following codes :
-
-```go
-package main
-
-import (
-	"github.com/therecipe/qt/core"
-	"github.com/therecipe/qt/gui"
-	"github.com/therecipe/qt/qml"
-	"github.com/therecipe/qt/quickcontrols2"
-	"os"
-)
-
-func main() {
-    // Enable high DPI scaling
-    core.QCoreApplication_SetAttribute(core.Qt__AA_EnableHighDpiScaling, true)
-
-	// Create application
-	gui.NewQGuiApplication(len(os.Args), os.Args)
-
-	// Use the material style for qml
-	quickcontrols2.QQuickStyle_SetStyle("material")
-
-	// Create a QML application engine
-	engine := qml.NewQQmlApplicationEngine(nil)
-
-	// Load the main qml file
-	engine.Load(core.NewQUrl3("qrc:/qml/main.qml", 0))
-
-	// Execute app
-	gui.QGuiApplication_Exec()
-}
-```
-
-Next create `qml/main.qml` within the directory then write following codes :
-
-```qml
-import QtQuick 2.7
-import QtQuick.Controls 2.1
-
-ApplicationWindow {
-  id: window
-  visible: true
-  title: "Hello World Example"
-  minimumWidth: 400
-  minimumHeight: 400
-
-  Column {
-    anchors.centerIn: parent
-
-    TextField {
-      id: input
-      anchors.horizontalCenter: parent.horizontalCenter
-      placeholderText: "1. write something"
-    }
-
-    Button {
-      anchors.horizontalCenter: parent.horizontalCenter
-      text: "2. click me"
-      onClicked: dialog.open()
-    }
-  }
-
-  Dialog {
-    contentWidth: window.width / 2
-    contentHeight: window.height / 4
-    id: dialog
-    standardButtons: Dialog.Ok
-
-    contentItem: Label {
-      text: input.text
-    }
-  }
-}
-```
-
-At this point, your directory should look like this :
-
-```
-$GOPATH/src/qtexample/
-├── main.go
-└── qml/
-    └── main.qml
-```
-
-Now your app is finished and ready to [run](#starting-application).
-
-Starting Application
----
-
-To start the application, open terminal in the project directory, then run :
-
-```
-qtdeploy test desktop
-```
-
-or if you use [[minimal installation|Installation#minimal-installation]], run :
-
-```
-qtdeploy -docker test desktop
-```
-
-What Next
----
-
-Now you can check other [examples](https://github.com/therecipe/qt/blob/master/internal/examples) or start building your own application. Once finished, you can set the [[branding|Setting the Application Icon]] for your app, [[bundling|Bundling Assets]] your assets, and then [[deploying|Deploying Application]] your app to multiple platforms of your choice.
+-	[5k3105/AM](https://github.com/5k3105/AM)
+-	[5k3105/Coral](https://github.com/5k3105/Coral)
+-	[5k3105/GolangHighlighter](https://github.com/5k3105/GolangHighlighter)
+-	[5k3105/Pipeline-Editor](https://github.com/5k3105/Pipeline-Editor)
+-	[5k3105/Sprite-Editor](https://github.com/5k3105/Sprite-Editor)
+-	[5k3105/Trans-View](https://github.com/5k3105/Trans-View)
+-	[5k3105/Tree-Edit-Example](https://github.com/5k3105/Tree-Edit-Example)
+-	[Pragma-innovation/bgpflowspectool](https://github.com/Pragma-innovation/bgpflowspectool)
+-	[aebruno/asteroid-top](https://github.com/aebruno/asteroid-top)
+-	[aebruno/whisperfish](https://github.com/aebruno/whisperfish)
+-	[amlwwalker/got-qt](https://github.com/amlwwalker/got-qt)
+-	[chuckwagoncomputing/billing](https://github.com/chuckwagoncomputing/billing)
+-	[chuckwagoncomputing/jobs](https://github.com/chuckwagoncomputing/jobs)
+-	[dzhou121/crane](https://github.com/dzhou121/crane)
+-	[dzhou121/gonvim](https://github.com/dzhou121/gonvim)
+-	[gen2brain/url2img](https://github.com/gen2brain/url2img)
+-	[hoffx/EduRM](https://github.com/hoffx/EduRM)
+-	[joeblew99/qt-archi](https://github.com/joeblew99/qt-archi)
+-	[jordanorelli/grpc-ui](https://github.com/jordanorelli/grpc-ui)
+-	[rashwell/neochessqt](https://github.com/rashwell/neochessqt)
+-	[theMomax/hermes](https://github.com/theMomax/hermes)
+-	[turtlecoin/turtle-wallet-go](https://github.com/turtlecoin/turtle-wallet-go)
+-	[Benaan/flyrics](https://github.com/Benaan/flyrics)
+-	[BrianAllred/roboclicker](https://github.com/BrianAllred/roboclicker)
+-	[DaleFarnsworth/codeplug](https://github.com/DaleFarnsworth/codeplug)
+-	[Frzifus/ftm-client](https://github.com/Frzifus/ftm-client)
+-	[GeertJohan/tune](https://github.com/GeertJohan/tune)
+-	[Gskartwii/roblox-dissector](https://github.com/Gskartwii/roblox-dissector)
+-	[KellyLSB/shubby](https://github.com/KellyLSB/shubby)
+-	[KitlerUA/Parser](https://github.com/KitlerUA/Parser)
+-	[Nordgedanken/Morpheus](https://github.com/Nordgedanken/Morpheus)
+-	[Requaos/nzbPlanetUi](https://github.com/Requaos/nzbPlanetUi)
+-	[TachibanaTsubasa/zju-cs](https://github.com/TachibanaTsubasa/zju-cs)
+-	[W-B-S/ipm-demo-go-chat](https://github.com/W-B-S/ipm-demo-go-chat)
+-	[WolfgangMau/chamgo-qt](https://github.com/WolfgangMau/chamgo-qt)
+-	[akinobufujii/go-gui](https://github.com/akinobufujii/go-gui)
+-	[allie/tdm](https://github.com/allie/tdm)
+-	[averrin/norp_toolkit](https://github.com/averrin/norp_toolkit)
+-	[bohdanlisovskyi/SSU-Golang-252-Chat](https://github.com/bohdanlisovskyi/SSU-Golang-252-Chat)
+-	[echoziyicui/GoProject](https://github.com/echoziyicui/GoProject)
+-	[erfanio/1pass](https://github.com/erfanio/1pass)
+-	[firerainos/firerain-installer](https://github.com/firerainos/firerain-installer)
+-	[gabeart10/golang_qt](https://github.com/gabeart10/golang_qt)
+-	[lazy007/quickswitch](https://github.com/lazy007/quickswitch)
+-	[lebauce/vlaunch](https://github.com/lebauce/vlaunch)
+-	[lomocoin/BlockChain-File-Parsing](https://github.com/lomocoin/BlockChain-File-Parsing)
+-	[nylser/inforbi-invoice](https://github.com/nylser/inforbi-invoice)
+-	[pioz/gorrent](https://github.com/pioz/gorrent)
+-	[rucuriousyet/qmlreloader](https://github.com/rucuriousyet/qmlreloader)
+-	[satooon/qt-sample](https://github.com/satooon/qt-sample)
+-	[stephenlyu/tview](https://github.com/stephenlyu/tview)
+-	[terut/nagame](https://github.com/terut/nagame)
+-	[vldsoar/SMRCA](https://github.com/vldsoar/SMRCA)
+-	[xd1337/gameoflife](https://github.com/xd1337/gameoflife)
+-	[yizheneng/GolangSerialTools](https://github.com/yizheneng/GolangSerialTools)
+-	[zuiwuchang/sexy-filter](https://github.com/zuiwuchang/sexy-filter)
