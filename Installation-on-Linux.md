@@ -25,20 +25,26 @@ Your applications won't run on a different distro than the one you used to deplo
 	-	Debian/Ubuntu (apt-get)
 
 		```
-		sudo apt-get -y install build-essential libgl1-mesa-dev libpulse-dev
+		sudo apt-get -y install build-essential libglu1-mesa-dev libpulse-dev libglib2.0-dev
 		```
 
 	-	Fedora/RHEL/CentOS (yum)
 
 		```
 		sudo yum -y groupinstall "C Development Tools and Libraries"
-		sudo yum -y install mesa-libGL-devel
+		sudo yum -y install mesa-libGLU-devel gstreamer-plugins-base pulseaudio-libs-devel glib2-devel
 		```
 
 	-	openSUSE (zypper)
 
 		```
 		sudo zypper -n install -t pattern devel_basis
+		```
+
+	-	Arch Linux (pacman)
+
+		```
+		sudo pacman -S base-devel
 		```
 
 -	Clone the repo: `go get -u -v github.com/therecipe/qt/cmd/...`

@@ -2,27 +2,63 @@
 
 You can find the instructions to install the binding \[[here|Installation]].
 
+Most new examples can be found [here](https://github.com/therecipe/examples).
+
 ### Basic Examples
 
 The basic examples are the ones you want to look at if you are just getting started. They show you the bare minimum of code and file structure needed to get the different technologies of Qt working.
 
-To test them run:
+To test them run something like:
 
--	`go get -d -v github.com/therecipe/basic-examples/...`
--	`cd $GOPATH/src/github.com/therecipe/basic-examples`
--	`qtdeploy test desktop ./widgets` [docs for Widgets](https://doc.qt.io/qt-5.10/qtwidgets-index.html)
--	`qtdeploy test desktop ./quick` [docs for QML/Quick](https://doc.qt.io/qt-5.10/qtquick-index.html)
--	`qtdeploy test desktop ./qml` [docs for QML](https://doc.qt.io/qt-5.10/qtqml-index.html)
+-	`go get -d -v github.com/therecipe/examples/...`
+-	`cd $GOPATH/src/github.com/therecipe/examples`
+-	`qtdeploy test desktop ./basic/widgets` [docs for Widgets](https://doc.qt.io/qt-5.10/qtwidgets-index.html)
+-	`qtdeploy test desktop ./basic/quick` [docs for QML/Quick](https://doc.qt.io/qt-5.10/qtquick-index.html)
+-	`qtdeploy test desktop ./basic/qml` [docs for QML](https://doc.qt.io/qt-5.10/qtqml-index.html)
 
 ### Advanced Examples
 
-### Demo Examples
+The advanced examples show you some more complex topics of Qt. Such as the usage of \[[qtrcc|https://github.com/therecipe/qt/wiki/Available-Tools#qtrcc]] and \[[qtmoc|https://github.com/therecipe/qt/wiki/Available-Tools#qtmoc]], how to create and use List, Table and TreeModels. How to properly use goroutines, the different ways to communicate with QML and also how to create your own QML instantiable Go types.
 
-### Showcase Examples
+To test them run something like:
+
+-	`go get -d -v github.com/therecipe/examples/...`
+-	`cd $GOPATH/src/github.com/therecipe/examples`
+-	`qtdeploy test desktop ./advanced/widgets/tableview`
+-	`qtdeploy test desktop ./advanced/qml_quick/tableview`
+
+### Test Examples
+
+The test examples show you how to write tests for widget and QML applications.
+
+To test them run something like:
+
+-	`go get -d -v github.com/therecipe/examples/...`
+-	`cd $GOPATH/src/github.com/therecipe/examples`
+-	`qtmoc desktop ./test/widgets`
+-	`go test -v ./test/widgets`
+-	`qtmoc desktop ./test/qml_quick`
+-	`qtrcc desktop ./test/qml_quick`
+-	`go test -v ./test/qml_quick`
+
+### Deploy Examples
+
+The deploy examples show you how to brand your application for the different targets with a custom icon and name.
+
+To test them run something like:
+
+-	`go get -d -v github.com/therecipe/examples/...`
+-	`cd $GOPATH/src/github.com/therecipe/examples`
+-	`qtdeploy -docker build windows ./deploy/windows`
+-	`qtdeploy build darwin ./deploy/darwin`
+-	`qtdeploy -docker build linux ./deploy/linux`
+-	`qtdeploy -docker build android ./deploy/android`
+
+(You may need to pull the right docker images beforehand)
 
 ### Misc Examples
 
-The misc examples are a collection of variouse different examples, that got collected throughout the years. Some of them are ports of official Qt examples, others are created during development of the binding to test new technologies and some of them got submitted by contributors. The code quality varies strongly, and most of them will have to be rewriten at some point to show best pratice usage. You can find the full list [here](https://github.com/therecipe/qt/blob/master/internal/examples).
+The misc examples are a collection of various different examples, that got collected throughout the years. Some of them are ports of official Qt examples, others are created during development of the binding to test new technologies and some of them got submitted by contributors. The code quality varies strongly, and most of them will have to be rewriten at some point to show best practice usage. You can find the full list [here](https://github.com/therecipe/qt/blob/master/internal/examples).
 
 To test them run something like:
 

@@ -1,12 +1,13 @@
-Because this library uses `cgo` in order to communicate with `Qt` library,
-compilation is slow. However there are a few options.
+Because this library uses `cgo` in order to communicate with `Qt` library, compilation is slow. However there are a few options.
 
-* [Using ccache](#using-ccache)
-* [Using a faster linker](#gold-linker)
+-	[Using ccache](#using-ccache)
+-	[Using a faster linker](#gold-linker)
 
-## Using ccache
+Using ccache
+------------
 
 Note the output of the following command (on *nix systems):
+
 ```
 # On Arch linux
 $ which gcc
@@ -24,6 +25,7 @@ export PATH="/usr/lib/ccache:$PATH"
 ```
 
 Now you should see something like this:
+
 ```
 # On Arch linux
 $ which gcc
@@ -34,17 +36,13 @@ $ which gcc
 /usr/lib/ccache/gcc
 ```
 
-Now all your compilations will go through `ccache` and it does its best job to
-cache the results. You can query its statistics with `ccache -s` and clear its
-cache with `ccache -C`.
+Now all your compilations will go through `ccache` and it does its best job to cache the results. You can query its statistics with `ccache -s` and clear its cache with `ccache -C`.
 
-## Gold Linker
+Gold Linker
+-----------
 
-Qt is a complex library, therefore there are a lot of objects to be linked. This
-is one reason why your builds are sloe. Fortunately there is an alternative to
-gnu's linker called Gold Linker, which links way faster than gnu's. It comes in
-`binutils` on Linux.  In order to use it you need to make move the old `ld` and
-make a symbolic link to `ld.gold`. You can find them in these locations:
+Qt is a complex library, therefore there are a lot of objects to be linked. This is one reason why your builds are slow. Fortunately there is an alternative to gnu's linker called Gold Linker, which links way faster than gnu's. It comes in `binutils` on Linux. In order to use it you need to make move the old `ld` and make a symbolic link to `ld.gold`. You can find them in these locations:
+
 ```bash
 /usr/bin/ld
 /usr/bin/ld.gold
