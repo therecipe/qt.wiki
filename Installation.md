@@ -1,6 +1,6 @@
 **Please always make environmental variables persistent if you override them.**
 
-You can do this by either editing you `$HOME/.bash_profile` or `$HOME/.profile` on macOS or Linux.
+You can do this by either editing your `$HOME/.bash_profile` or `$HOME/.profile` on macOS or Linux.
 
 Don't forget to run `source $HOME/.bash_profile` or `source $HOME/.profile` afterwards.
 
