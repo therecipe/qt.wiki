@@ -41,7 +41,7 @@ CGO_CFLAGS_ALLOW=".*"
 
 You can find additional infos about this issue here: [golang/go#23672](https://github.com/golang/go/issues/23672), [golang/go#23749](https://github.com/golang/go/issues/23749) and [golang/go#24703](https://github.com/golang/go/issues/24703).
 
-*These environmental variables will hopefully only be needed temporary and the need to manually whitelist all the flags might be gone with Go 1.11*
+*These environmental variables will hopefully only be needed temporarily and the need to manually whitelist all the flags might be gone with Go 1.11*
 
 ---
 
