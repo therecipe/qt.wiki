@@ -4,9 +4,9 @@
 
 	-	online installer: https://download.qt.io/official_releases/online_installers/qt-unified-mac-x64-online.dmg
 
-	-	offline installer: https://download.qt.io/official_releases/qt/5.10/5.10.0/qt-opensource-mac-x64-5.10.0.dmg
+	-	offline installer: https://download.qt.io/official_releases/qt/5.11/5.11.1/qt-opensource-mac-x64-5.11.1.dmg
 
-	-	**optional** install the experimental webkit module: https://github.com/annulen/webkit/releases/download/qtwebkit-5.212.0-alpha2/qtwebkit-5.212.0_alpha2-qt59-darwin-x64.tar.xz, extract it's content inside `$HOME\Qt\5.10.0\clang_64` (or similar) and export **QT_WEBKIT=true**
+	-	**optional** install the experimental webkit module: https://github.com/annulen/webkit/releases/download/qtwebkit-5.212.0-alpha2/qtwebkit-5.212.0_alpha2-qt59-darwin-x64.tar.xz, extract it's content inside `$HOME\Qt\5.11.1\clang_64` (or similar) and export **QT_WEBKIT=true**
 
 ### HomeBrew Version (without iOS/Android support)
 

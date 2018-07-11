@@ -4,9 +4,9 @@
 
 	-	online installer: https://download.qt.io/official_releases/online_installers/qt-unified-linux-x64-online.run
 
-	-	offline installer: https://download.qt.io/official_releases/qt/5.10/5.10.0/qt-opensource-linux-x64-5.10.0.run
+	-	offline installer: https://download.qt.io/official_releases/qt/5.11/5.11.1/qt-opensource-linux-x64-5.11.1.run
 
-	-	**optional** install the experimental webkit module: https://github.com/annulen/webkit/releases/download/qtwebkit-5.212.0-alpha2/qtwebkit-5.212.0_alpha2-qt59-linux-x64.tar.xz, extract it's content inside `$HOME\Qt\5.10.0\gcc_64` (or similar) and export **QT_WEBKIT=true**
+	-	**optional** install the experimental webkit module: https://github.com/annulen/webkit/releases/download/qtwebkit-5.212.0-alpha2/qtwebkit-5.212.0_alpha2-qt59-linux-x64.tar.xz, extract it's content inside `$HOME\Qt\5.11.1\gcc_64` (or similar) and export **QT_WEBKIT=true**
 
 ### Your Systems Package Managers Version (without Android support)
 

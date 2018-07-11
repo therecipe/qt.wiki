@@ -4,9 +4,9 @@
 
 	-	online installer: https://download.qt.io/official_releases/online_installers/qt-unified-windows-x86-online.exe
 
-	-	offline installer: https://download.qt.io/official_releases/qt/5.10/5.10.0/qt-opensource-windows-x86-5.10.0.exe
+	-	offline installer: https://download.qt.io/official_releases/qt/5.11/5.11.1/qt-opensource-windows-x86-5.11.1.exe
 
-	-	**optional** install the experimental webkit module: https://github.com/annulen/webkit/releases/download/qtwebkit-5.212.0-alpha2/qtwebkit-5.212.0_alpha2-qt59-mingw530-x86.zip, extract it's content inside `C:\Qt\5.10.0\mingw53_32` (or similar) and export **QT_WEBKIT=true**
+	-	**optional** install the experimental webkit module: https://github.com/annulen/webkit/releases/download/qtwebkit-5.212.0-alpha2/qtwebkit-5.212.0_alpha2-qt59-mingw530-x86.zip, extract it's content inside `C:\Qt\5.11.1\mingw53_32` (or similar) and export **QT_WEBKIT=true**
 
 ### MSYS2 Version (without Android support)
 

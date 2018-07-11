@@ -12,9 +12,9 @@ To test them run something like:
 
 -	`go get -d -v github.com/therecipe/examples/...`
 -	`cd $GOPATH/src/github.com/therecipe/examples`
--	`qtdeploy test desktop ./basic/widgets` [docs for Widgets](https://doc.qt.io/qt-5.10/qtwidgets-index.html)
--	`qtdeploy test desktop ./basic/quick` [docs for QML/Quick](https://doc.qt.io/qt-5.10/qtquick-index.html)
--	`qtdeploy test desktop ./basic/qml` [docs for QML](https://doc.qt.io/qt-5.10/qtqml-index.html)
+-	`qtdeploy test desktop ./basic/widgets` [docs for Widgets](https://doc.qt.io/qt-5.11/qtwidgets-index.html)
+-	`qtdeploy test desktop ./basic/quick` [docs for QML/Quick](https://doc.qt.io/qt-5.11/qtquick-index.html)
+-	`qtdeploy test desktop ./basic/qml` [docs for QML](https://doc.qt.io/qt-5.11/qtqml-index.html)
 
 ### Advanced Examples
 
@@ -54,7 +54,7 @@ To test them run something like:
 -	`qtdeploy -docker build linux ./deploy/linux`
 -	`qtdeploy -docker build android ./deploy/android`
 
-(You may need to pull the right docker images beforehand)
+(You may need to pull the right docker images first)
 
 ### Misc Examples
 
