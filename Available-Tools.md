@@ -23,7 +23,7 @@ Run `qtsetup -help` for more info.
 qtdeploy
 ---
 
-This tool is used to deploy your Qt applications and it's recommended to use `qtdeploy` instead `go build`. When you run this tool, it will also run [`qtrcc`](#qtrcc), [`qtmoc`](#qtmoc) and [`qtminimal`](#qtminimal) for you. When running, this tool will generates various files created and it's recommended to not manually edit or remove them. To compile and deploy your app, you can use `qtdeploy` by running :
+This tool is used to deploy your Qt applications and it's recommended to use `qtdeploy` instead `go build`. When you run this tool, it will also run [`qtrcc`](#qtrcc), [`qtmoc`](#qtmoc) and [`qtminimal`](#qtminimal) for you. When running, this tool will generate various files and it's recommended to not manually edit or remove them. To compile and deploy your app, you can use `qtdeploy` by running :
 
 ```
 qtdeploy build [target] [path/to/your/project]
@@ -37,7 +37,7 @@ qtdeploy -docker build [target] [path/to/your/project]
 
 You can omit the path if you are currently inside the project folder. The valid targets are :
 
-- `desktop` which deploy to your system's platform.
+- `desktop` which deploys to your system's platform.
 - `windows`
 - `darwin`
 - `linux`
