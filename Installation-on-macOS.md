@@ -8,20 +8,30 @@
 
 	-	**optional** install the experimental webkit module: https://github.com/annulen/webkit/releases/download/qtwebkit-5.212.0-alpha2/qtwebkit-5.212.0_alpha2-qt59-darwin-x64.tar.xz, extract it's content inside `$HOME\Qt\5.11.1\clang_64` (or similar) and export **QT_WEBKIT=true**
 
+-	Install Go: https://golang.org/doc/install?download=go1.10.3.darwin-amd64.pkg
+
+-	Install Xcode: https://itunes.apple.com/us/app/xcode/id497799835
+
+-	Clone the repo: `go get -v github.com/therecipe/qt/cmd/...`
+
+-	Run the setup: `$GOPATH/bin/qtsetup`
+
+---
+
 ### HomeBrew Version (without iOS/Android support)
 
 -	Install [HomeBrew](https://brew.sh/) and export **QT_HOMEBREW=true**
 
--	Install Qt: `brew install qt5`
+-	Install Qt: `brew install qt`
 
----
-
--	Install Go: https://golang.org/doc/install?download=go1.10.1.darwin-amd64.pkg
+-	Install Go: https://golang.org/doc/install?download=go1.10.3.darwin-amd64.pkg
 
 -	Install Xcode: https://itunes.apple.com/us/app/xcode/id497799835
 
--	Clone the repo: `go get -u -v github.com/therecipe/qt/cmd/...`
+-	Clone the repo: `go get -v github.com/therecipe/qt/cmd/...`
 
 -	Run the setup: `$GOPATH/bin/qtsetup`
+
+---
 
 Now that you are done with the installation you can start reading the \[[usage instructions|Available Tools]] and build the \[[examples|Getting Started]].

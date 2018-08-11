@@ -8,6 +8,16 @@
 
 	-	**optional** install the experimental webkit module: https://github.com/annulen/webkit/releases/download/qtwebkit-5.212.0-alpha2/qtwebkit-5.212.0_alpha2-qt59-mingw530-x86.zip, extract it's content inside `C:\Qt\5.11.1\mingw53_32` (or similar) and export **QT_WEBKIT=true**
 
+-	Add the directory containing **g++** to your **PATH**: `C:\Qt\Tools\mingw530_32\bin` (or similar)
+
+-	Install Go: https://golang.org/doc/install?download=go1.10.3.windows-amd64.msi
+
+-	Clone the repo: `go get -v github.com/therecipe/qt/cmd/...`
+
+-	Run the setup: `%GOPATH%\bin\qtsetup.exe`
+
+---
+
 ### MSYS2 Version (without Android support)
 
 -	Install [MSYS2](https://msys2.github.io/) and export **QT_MSYS2=true**
@@ -36,12 +46,12 @@
 
 -	Export **QT_MSYS2_STATIC=true** if you want to deploy statically linked applications
 
+-	Install Go: https://golang.org/doc/install?download=go1.10.3.windows-amd64.msi
+
+-	Clone the repo: `go get -v github.com/therecipe/qt/cmd/...`
+
+-	Run the setup: `%GOPATH%\bin\qtsetup.exe`
+
 ---
-
--	Install Go: https://golang.org/doc/install?download=go1.10.1.windows-amd64.msi
-
--	Clone the repo: `go get -u -v github.com/therecipe/qt/cmd/...`
-
--	Run the setup: `$GOPATH/bin/qtsetup`
 
 Now that you are done with the installation you can start reading the \[[usage instructions|Available Tools]] and build the \[[examples|Getting Started]].

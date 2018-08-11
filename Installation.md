@@ -21,11 +21,12 @@ You usually won't need to override these, only if you install Qt in a custom loc
 
 You will only need to override these very rarely, so you can probably ignore them for now.
 
-| Variable     | Default | Type   | Note                                                                                                                                                                           |
-|:------------:|:-------:|:------:|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
-|   QT_DEBUG   |  false  |  bool  | set this to `true` if you want to print the called Qt function names at runtime (warning: very verbose; you may need to re-run the setup with this beeing set to make it work) |
-|   QT_STUB    |  false  |  bool  |                             can be set to `true` to make the binding installation possible on machines with less than 2gb ram or on 32-bit systems                             |
-| QT_QMAKE_DIR |         | string |                                                                can be used to make use of custom versions of Qt                                                                |
+| Variable         | Default | Type   | Note                                                                                                                                                                           |
+|:----------------:|:-------:|:------:|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
+|     QT_DEBUG     |  false  |  bool  | set this to `true` if you want to print the called Qt function names at runtime (warning: very verbose; you may need to re-run the setup with this beeing set to make it work) |
+| QT_DEBUG_CONSOLE |  false  |  bool  |                                                       set this to `true` to enable the console output for Windows builds                                                       |
+|     QT_STUB      |  false  |  bool  |                             can be set to `true` to make the binding installation possible on machines with less than 2gb ram or on 32-bit systems                             |
+|   QT_QMAKE_DIR   |         | string |                                                                can be used to make use of custom versions of Qt                                                                |
 
 #### Go >= 1.10 specific environmental variables:
 
