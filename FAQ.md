@@ -11,8 +11,6 @@ Contents
 ### [Operational](#operational-1)
 * [What are the system requirements ?](#what-are-the-system-requirements-)
 * [Which version of Qt that I can use ?](#which-version-of-qt-that-i-can-use-)
-* [Why is the initial setup so slow ?](#why-is-the-initial-setup-so-slow-)
-* [Why is the deploying process using `qtdeploy` so slow ?](#why-is-the-deploying-process-using-qtdeploy-so-slow-)
 * [How to debug or profiling QML applications ?](#how-to-debug-or-profiling-qml-applications-)
 * [Can I use WYSIWYG editors for creating UI ?](#can-i-use-wysiwyg-editors-for-creating-ui-)
 * [How to make IDE's code completion works ?](#how-to-make-ides-code-completion-works-)
@@ -20,8 +18,6 @@ Contents
 
 ### [API](#api-1)
 * [How to cast `QObject` ?](#how-to-cast-qobject-)
-* [Why my app doesn't look native in Linux ?](#why-my-app-doesnt-look-native-in-linux-)
-* [Why `webengine` and `webview` are not working ?](#why-webengine-and-webview-are-not-working-)
 
 ### [Contributions](#contributions-1)
 * [How to make a contribution ?](#how-to-make-a-contribution-)
@@ -66,14 +62,6 @@ Go 1.8+ must be installed on your system. You also need 2.5 GB free RAM (which o
 ### Which version of Qt that I can use ?
 
 This binding is already tested and confirmed works with Qt 5.6 onwards.
-
-### Why is the initial setup so slow ?
-
-The setup spends most of its time generating binding code and installing all of Qt packages, which in turn will speed up the compilation of your applications later. If you want, you can run minimal setup by exporting enviromental variable `QT_STUB=true` before running the setup, which thereby make the setup faster.
-
-### Why is the deploying process using `qtdeploy` so slow ?
-
-`qtdeploy` is slow, because it is intended to be used for deploying, and therefore takes some extra actions that may not be needed during development. If you want, you can use the `-fast` flag to skip most of the actions taken otherwise, and so drastically reduce the time it takes to compile your application. Do note before using `-fast` flag, you have to already running normal `qtdeploy` at leat once before.
 
 ### How to debug or profiling QML applications ?
 
@@ -144,24 +132,6 @@ parent := pushButton.ParentWidget()
 parentPtr := parent.Pointer()
 vBox := widgets.NewQVBoxLayoutFromPointer(parentPtr)
 ```
-
-### Why my app doesn't look native in Linux ?
-
-At the moment, in Linux all applications built with this binding use Fusion style by default instead of the native style. There were [some](https://forum.qt.io/topic/80675/gtk-style-not-working-on-qt5-7) [problems](https://bugreports.qt.io/browse/QTBUG-22559) with GTK styling in Qt 5.7.+ because of the change from `gtk2` to `gtk3` or something. As a workaround, distros developer have created different solutions for each of their own distro, like `qt5ct` on Arch/Fedora or `qt5-style-plugins` on Ubuntu/Debian. But these solutions seem to only work if you also use the system Qt libs and not the official "portable" Qt libs.
-
-With that said, you have three choice :
-
-- Keep using Fusion style.
-- Keep using Qt 5.6.2 (which should style correctly) until this bug (hopefully) fixed in future Qt version.
-- Deploy your app using your system Qt libs by exporting environment variable `QT_PKG_CONFIG=true`. 
-
-The downside is your app will only work with systems that use same or compatible version of Qt with your system, and has same distro with you. For example, if you run `qtdeploy` in Arch Linux with Qt 5.9.1, then your app might not work or style correctly in Ubuntu with Qt 5.8.0.
-
-For more details, you can follow this [issue](https://github.com/therecipe/qt/issues/306).
-
-### Why `webengine` and `webview` are not working ?
-
-Currently `webengine` and `webview` are not working for Windows. The problem is these packages can't be compiled with the `mingw` version of `gcc` (or the cross compiler). They are currently only supported by the `msvc`, and that one wasn't supported by Go (though it might be supported later in Go 1.9). So, for Windows the only real option currently is using [`webkit`](https://github.com/annulen/webkit). You can find the instruction how to get it working [[here|Installing QtWebKit Module]].
 
 Contributions
 ---
