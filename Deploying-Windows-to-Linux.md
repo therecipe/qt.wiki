@@ -7,7 +7,7 @@
 -	Pull the target image
 
 ```
-docker pull therecipe/qt:linux`
+docker pull therecipe/qt:linux
 ```
 
 -	Deploy your application
