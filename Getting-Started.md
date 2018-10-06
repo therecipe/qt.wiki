@@ -6,7 +6,7 @@ Most new examples can be found [here](https://github.com/therecipe/examples).
 
 ### Basic Examples
 
-The basic examples are the ones you want to look at if you are just getting started. They show you the bare minimum of code and file structure needed to get the different technologies of Qt working.
+The basic examples are the ones you want to look into if you are just getting started. They show you the bare minimum of code and file structure needed to get the different technologies of Qt working.
 
 To test them run something like:
 
@@ -58,7 +58,7 @@ To test them run something like:
 
 ### Misc Examples
 
-The misc examples are a collection of various different examples, that got collected throughout the years. Some of them are ports of official Qt examples, others are created during development of the binding to test new technologies and some of them got submitted by contributors. The code quality varies strongly, and most of them will have to be rewriten at some point to show best practice usage. You can find the full list [here](https://github.com/therecipe/qt/blob/master/internal/examples).
+The misc examples are a collection of various different examples, that got collected throughout the years. Some of them are ports of official Qt examples, others are created during development of the binding to test new technologies and some of them got submitted by contributors. The code quality varies strongly, and most of them will have to be rewritten at some point. You can find the full list [here](https://github.com/therecipe/qt/blob/master/internal/examples).
 
 To test them run something like:
 
@@ -71,7 +71,7 @@ To test them run something like:
 
 This is a list of 3rd Party applications that make use of this binding. Some of the are more complex than others, some of them might be (partially)broken and some of them are still in active development.
 
-*Feel free to add your on repo (in alphabetical order)*
+*Feel free to add your own repo (in alphabetical order)*
 
 -	[5k3105/AM](https://github.com/5k3105/AM)
 -	[5k3105/Coral](https://github.com/5k3105/Coral)

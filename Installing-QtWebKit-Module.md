@@ -1,4 +1,4 @@
-Instructions about how to install the WebKit module can now be found here:
+You can find the instructions about how to install the WebKit module here:
 
 \[[Installation on Windows|Installation on Windows]]
 

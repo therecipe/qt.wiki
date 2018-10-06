@@ -1,60 +1,87 @@
-There are two ways to deploy from Windows to Android, using [docker image](#using-docker-image) or using [Android SDK](#using-android-sdk). Before you deploying your app, you might want to prepare keystore for [signing your APK](#signing-the-apk-file).
+### Docker deployment
 
-Using Docker Image
----
+-	Install Docker: https://download.docker.com/win/stable/Docker%20for%20Windows%20Installer.exe
 
-This method is more recommended because it's easier and doesn't require you to install additional applications on your system.
+-	[Share](https://docs.docker.com/docker-for-windows/#shared-drives) the drive containing your **GOPATH** with docker
 
-1. Make sure you already installed `docker` on your system.
-2. Pull docker image for Android :
+-	Pull the target image
 
-   ```
-   docker pull therecipe/qt:android
-   ```
+```
+docker pull therecipe/qt:android`
+```
 
-3. Deploy your app :
+-	Deploy your application
 
-   ```
-   qtdeploy -docker build android
-   ```
+```
+qtdeploy -docker build android
+```
 
-Once the deployment finished, you can start your application by running the APK file that located in folder `deploy/android/build` at your project's root directory.
+You should find your deployed application inside the `deploy` subfolder.
 
-Using Android SDK
----
+### Regular deployment
 
-You might want to use this method if you are planning on using the latest version of Qt and Android SDK.
+-	Install the \[[official version of Qt|Installation on Windows]]
+-	Download the Android SDK: https://dl.google.com/android/repository/sdk-tools-windows-4333796.zip
+-	Extract the Android SDK to
 
-1. Make sure you already installing this binding using Qt5 [[official installer|Installation on Windows#official-installer]].
-2. Download [Android SDK](https://developer.android.com/studio/index.html#downloads) (with or without Android Studio) then extract it to `C:\android-sdk-windows\`. You can also define custom location for Android SDK by modifying the value of `ANDROID_SDK_DIR` in environment variables.
-3. Install Android build tools and platforms by using SDK Manager that located in `C:\android-sdk-windows\tools\android.bat`.
-4. Download [Android NDK](https://developer.android.com/ndk/downloads/index.html) then extract it to `C:\`. You can also define custom location for Android NDK by modifying the value of `ANDROID_NDK_DIR` in environment variables.
-5. Download [Java Development Kit 8](http://www.oracle.com/technetwork/java/javase/downloads/index.html) then install it. You can also define custom location for JDK by modifying the value of `JDK_DIR` in environment variables.
-6. If you haven't done it before, run `qtsetup` :
+```
+C:\android-sdk-windows\
+```
 
-   ```
-   qtsetup full android
-   ```
+If you have to, you can also define a custom location with **ANDROID_SDK_DIR**
 
-7. Deploy your app :
+-	Use the Android [sdkmanager](https://developer.android.com/studio/command-line/sdkmanager) to download the necessary dependencies
 
-   ```
-   qtdeploy build android
-   ```
+```
+C:\android-sdk-windows\tools\bin\sdkmanager.bat "platform-tools" "build-tools;26.0.0" "platforms;android-25"
+```
 
-Once the deployment finished, you can start your application by running the APK file that located in folder `deploy/android/build` at your project's root directory.
+-	Download the Android NDK: https://dl.google.com/android/repository/android-ndk-r14b-windows-x86_64.zip
+-	Extract the Android NDK to
 
-Signing the APK File
----
+```
+C:\
+```
 
-If you want to have your `*.apk` signed automatically, then you need to create an `alias.txt`, `password.txt` and an `project_name.keystore` inside the `android` folder at your project's root directory :
+If you have to, you can also define a custom location with **ANDROID_NDK_DIR**
+
+-	Install the Java Development Kit: https://download.java.net/java/jdk8u192/archive/b04/binaries/jdk-8u192-ea-bin-b04-windows-x64-01_aug_2018.exe; If you have to, you can also define a custom location with **JDK_DIR**
+
+-	If you haven't already, run the setup for android
+
+```
+qtsetup full android && qtsetup full android-emulator
+```
+
+-	Deploy your application
+
+```
+qtdeploy build android
+```
+
+or
+
+```
+qtdeploy build android-emulator
+```
+
+You should find your deployed application inside the `deploy` subfolder.
+
+#### Signing your application
+
+If you want to have your `*.apk` signed automatically, then you just need to create an `jks_alias`, `jks_pass` and an `project_name.jks` inside the `android` or `android-emulator` subfolder of your project's root directory
 
 ```
 project_name
-└── android
-    ├── alias.txt
-    ├── password.txt
-    └── project_name.keystore
+├── android
+│   ├── project_name.jks
+│   ├── jks_alias
+│   └── jks_pass
+└── android-emulator -> ./android/
 ```
 
-After that, you can use `qtdeploy` like usual and it will automatically sign your APK.
+`qtdeploy` will then automatically sign your `*.apk` with the provided keystore using the credentials from within `jks_alias` and `jks_pass`
+
+You can find more infos about app signing and how to create a `*.jks` keystore [here](https://developer.android.com/studio/publish/app-signing#signing-manually)
+
+You can also find a working example [here](https://github.com/therecipe/examples/tree/master/deploy/android)

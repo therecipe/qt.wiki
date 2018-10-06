@@ -1,30 +1,21 @@
-The easiest way to deploy from Windows to Linux is by using docker image.
+### Docker deployment
 
-1. Make sure you already installed `docker` on your system.
-2. Pull docker image for Linux :
+-	Install Docker: https://download.docker.com/win/stable/Docker%20for%20Windows%20Installer.exe
 
-   ```
-   docker pull therecipe/qt:linux
-   ```
+-	[Share](https://docs.docker.com/docker-for-windows/#shared-drives) the drive containing your **GOPATH** with docker
 
-3. Deploy your app :
-
-   ```
-   qtdeploy -docker build linux
-   ```
-
-The output of deployment process will be located in folder `deploy/linux` at your project's root directory :
+-	Pull the target image
 
 ```
-project-name
-└── deploy
-    └── linux
-        ├── lib/
-        ├── linux/
-        ├── plugins/
-        ├── qml/
-        ├── project-name
-        └── project-name.sh
+docker pull therecipe/qt:linux`
 ```
 
-You can start your app either by running `project-name` or `project-name.sh`. If you use `project-name`, your app will run using Qt5 libraries that installed by your target's package manager, therefore make it looks native in the targeted platform. On the other hand, if you use `project-name.sh`, your app will run by dynamic linking the included libraries which will use the `fusion` style.
+-	Deploy your application
+
+```
+qtdeploy -docker build linux
+```
+
+You should find your deployed application inside the `deploy` subfolder.
+
+Please use the `*.sh` file to start your application.

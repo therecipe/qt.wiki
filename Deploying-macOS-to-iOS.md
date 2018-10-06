@@ -1,12 +1,23 @@
-1. Make sure this binding already installed on your macOS system using [[regular method|Installation on macOS]].
-2. If you haven't done it before, run `qtsetup` :
+### Regular deployment
 
-   ```
-   qtsetup full ios && qtsetup full ios-simulator
-   ```
+-	Install the \[[official version of Qt|Installation on macOS]]
 
-3. Deploy your app :
+-	If you haven't already, run the setup for ios
 
-   ```
-   qtdeploy build ios
-   ```
+```
+qtsetup full ios && qtsetup full ios-simulator
+```
+
+-	Deploy your application
+
+```
+qtdeploy build ios
+```
+
+or
+
+```
+qtdeploy build ios-simulator
+```
+
+You should find your deployed application inside the `deploy` subfolder.

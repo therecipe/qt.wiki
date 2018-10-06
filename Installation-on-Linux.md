@@ -27,7 +27,7 @@
 
 ---
 
-### Official Version (with Android support)
+### Official version (with Android support)
 
 -	Install Qt; you can also define a custom location with **QT_DIR**
 
@@ -35,15 +35,15 @@
 
 	-	offline installer: https://download.qt.io/official_releases/qt/5.11/5.11.1/qt-opensource-linux-x64-5.11.1.run
 
-	-	**optional** install the experimental webkit module: https://github.com/annulen/webkit/releases/download/qtwebkit-5.212.0-alpha2/qtwebkit-5.212.0_alpha2-qt59-linux-x64.tar.xz, extract it's content inside `$HOME\Qt\5.11.1\gcc_64` (or similar) and export **QT_WEBKIT=true**
+	-	**optional:** install the experimental webkit module: https://github.com/annulen/webkit/releases/download/qtwebkit-5.212.0-alpha2/qtwebkit-5.212.0_alpha2-qt59-linux-x64.tar.xz, extract it's content inside `$HOME\Qt\5.11.1\gcc_64` (or similar) and export **QT_WEBKIT=true**
 
--	Install Go: https://golang.org/doc/install?download=go1.10.3.linux-amd64.tar.gz
+-	Install Go: https://golang.org/doc/install?download=go1.11.1.linux-amd64.tar.gz
 
 -	Clone the repo: `go get -v github.com/therecipe/qt/cmd/...`
 
 -	Run the setup: `$GOPATH/bin/qtsetup`
 
-### Your Systems Package Managers Version (without Android support)
+### Your system package managers version (without Android support)
 
 Your applications won't run on a different distro than the one you used to deploy your application, but this is currently the only option to make your application look native on your distro. More infos about this issue here: \[[Why does my application don't look native on Linux?|FAQ#why-my-app-doesnt-look-native-in-linux-]]
 
@@ -51,7 +51,7 @@ Your applications won't run on a different distro than the one you used to deplo
 
 	-	(TODO: list commands for the most common linux distros)
 
--	Install Go: https://golang.org/doc/install?download=go1.10.3.linux-amd64.tar.gz
+-	Install Go: https://golang.org/doc/install?download=go1.11.1.linux-amd64.tar.gz
 
 -	Clone the repo: `go get -v github.com/therecipe/qt/cmd/...`
 

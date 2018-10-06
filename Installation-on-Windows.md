@@ -1,4 +1,4 @@
-### Official Version (with Android support)
+### Official version (with Android support)
 
 -	Install Qt; you can also define a custom location with **QT_DIR**
 
@@ -6,11 +6,11 @@
 
 	-	offline installer: https://download.qt.io/official_releases/qt/5.11/5.11.1/qt-opensource-windows-x86-5.11.1.exe
 
-	-	**optional** install the experimental webkit module: https://github.com/annulen/webkit/releases/download/qtwebkit-5.212.0-alpha2/qtwebkit-5.212.0_alpha2-qt59-mingw530-x86.zip, extract it's content inside `C:\Qt\5.11.1\mingw53_32` (or similar) and export **QT_WEBKIT=true**
+	-	**optional:** install the experimental webkit module: https://github.com/annulen/webkit/releases/download/qtwebkit-5.212.0-alpha2/qtwebkit-5.212.0_alpha2-qt59-mingw530-x86.zip, extract it's content inside `C:\Qt\5.11.1\mingw53_32` (or similar) and export **QT_WEBKIT=true**
 
 -	Add the directory containing **g++** to your **PATH**: `C:\Qt\Tools\mingw530_32\bin` (or similar)
 
--	Install Go: https://golang.org/doc/install?download=go1.10.3.windows-amd64.msi
+-	Install Go: https://golang.org/doc/install?download=go1.11.1.windows-amd64.msi
 
 -	Clone the repo: `go get -v github.com/therecipe/qt/cmd/...`
 
@@ -18,7 +18,7 @@
 
 ---
 
-### MSYS2 Version (without Android support)
+### MSYS2 version (without Android support)
 
 -	Install [MSYS2](https://msys2.github.io/) and export **QT_MSYS2=true**
 
@@ -30,11 +30,11 @@
 
 	-	to deploy dynamically linked 32-bit applications: `pacman -S mingw-w64-i686-qt-creator mingw-w64-i686-qt5`
 
-		-	**optional** install the experimental webkit module: `pacman -S mingw-w64-i686-qtwebkit` and export **QT_WEBKIT=true**
+		-	**optional:** install the experimental webkit module: `pacman -S mingw-w64-i686-qtwebkit` and export **QT_WEBKIT=true**
 
 	-	to deploy dynamically linked 64-bit applications: `pacman -S mingw-w64-x86_64-qt-creator mingw-w64-x86_64-qt5`
 
-		-	**optional** install the experimental webkit module: `pacman -S mingw-w64-x86-qtwebkit` and export **QT_WEBKIT=true**
+		-	**optional:** install the experimental webkit module: `pacman -S mingw-w64-x86-qtwebkit` and export **QT_WEBKIT=true**
 
 	-	to deploy statically linked 32-bit applications: `pacman -S mingw-w64-i686-qt-creator mingw-w64-i686-qt5-static`
 
@@ -46,7 +46,7 @@
 
 -	Export **QT_MSYS2_STATIC=true** if you want to deploy statically linked applications
 
--	Install Go: https://golang.org/doc/install?download=go1.10.3.windows-amd64.msi
+-	Install Go: https://golang.org/doc/install?download=go1.11.1.windows-amd64.msi
 
 -	Clone the repo: `go get -v github.com/therecipe/qt/cmd/...`
 

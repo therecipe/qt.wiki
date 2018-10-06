@@ -1,24 +1,27 @@
-There are two ways to bundling your application's assets :
+There are two different ways to bundle assets with your application. One is best suited for bigger assets or assets that need to live outside your application binary (i.e. videos or application icons). The other is best suited for smaller assets or assets that can profit from beeing embeeded into your binary (i.e. small images or `*.qml/*.ui` files).
 
-- Putting the assets inside deployment folder; or
-- Embedding the assets into your executable.
+#### Bundling assets alongside your binary using deployment folders
 
-Deployment Folder
----
+To deploy assets alongside your binary, you just need to create a folder with the same name as your deployment target inside the root folder of your project. Then simply place all the assets you wish to be bundled for the target into the right target folder. During deployment, qtdeploy will automatically pickup the target specific assets from the corresponding folder and deploy them alongside your binary.
 
-To use the deployment folder, you have to create a new folder with specific name (which different for each platform) in your project's root directory :
+| Target                   | Folder                     |
+|:------------------------:|:--------------------------:|
+|         Windows          |         `windows`          |
+|          Linux           |          `linux`           |
+|     Android (+Wear)      |         `android`          |
+| Android-Emulator (+Wear) |     `android-emulator`     |
+|   Raspberry Pi (1/2/3)   | `rpi1` or `rpi2` or `rpi3` |
+|        SailfishOS        |         `sailfish`         |
+|   SailfishOS-Emulator    |    `sailfish-emulator`     |
+|       Ubuntu Touch       |         `ubports`          |
+|        JavaScript        |            `js`            |
+|          macOS           |          `darwin`          |
+|           iOS            |           `ios`            |
+|      iOS-Simulator       |      `ios-simulator`       |
+|        AsteroidOS        |         `asteroid`         |
 
-| Deployment Target | Deployment Folder's Name          |
-|:-----------------:|:---------------------------------:|
-| Windows           | `windows`                         |
-| macOS             | `darwin`                          |
-| Linux             | `linux`                           |
-| Android           | `android` or `android-emulator`   |
-| iOS               | `ios` or `ios-simulator`          |
-| SailfishOS        | `sailfish` or `sailfish-emulator` |
-| Raspberry Pi      | `rpiX`                            |
+You can find some examples [here](https://github.com/therecipe/examples/tree/master/deploy)
 
-Embedding into Executable
----
+#### Embedding assets into your binary using qtrcc
 
-To embed your assets into the executable file, you can just put the assets in project's root directory, and `qtdeploy` will automatically embed it into your executable.
+Please take a look at \[[qtrcc|https://github.com/therecipe/qt/wiki/Available-Tools#qtrcc]] for more infos about how to embeed assets into your binary.

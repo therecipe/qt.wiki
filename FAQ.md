@@ -155,7 +155,7 @@ With that said, you have three choice :
 - Keep using Qt 5.6.2 (which should style correctly) until this bug (hopefully) fixed in future Qt version.
 - Deploy your app using your system Qt libs by exporting environment variable `QT_PKG_CONFIG=true`. 
 
-  The downside is your app will only work with systems that use same or compatible version of Qt with your system, and has same distro with you. For example, if you run `qtdeploy` in Arch Linux with Qt 5.9.1, then your app might not work or style correctly in Ubuntu with Qt 5.8.0.
+The downside is your app will only work with systems that use same or compatible version of Qt with your system, and has same distro with you. For example, if you run `qtdeploy` in Arch Linux with Qt 5.9.1, then your app might not work or style correctly in Ubuntu with Qt 5.8.0.
 
 For more details, you can follow this [issue](https://github.com/therecipe/qt/issues/306).
 

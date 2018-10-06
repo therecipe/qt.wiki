@@ -1,27 +1,47 @@
-If you use [[regular installation|Installation on Linux]], you can deploy your app by running :
+### Regular deployment
+
+-	Install the \[[official version of Qt|Installation on Linux]]
+
+-	Deploy your application
 
 ```
 qtdeploy build desktop
 ```
 
-or if you use [[docker images|Installation#minimal-installation]] :
+You should find your deployed application inside the `deploy` subfolder.
+
+Please use the `*.sh` file to start your application.
+
+### PkgConfig deployment
+
+-	Install \[[your system package managers version version of Qt|Installation on Linux]]
+
+-	Deploy your application
+
+```
+qtdeploy build desktop
+```
+
+You should find your deployed application inside the `deploy` subfolder.
+
+### Docker deployment
+
+-	Install Docker: https://store.docker.com/search?offering=community&type=edition or using a [package manager](https://docs.docker.com/install/linux/docker-ce/debian/)
+
+-	If necessary run docker as [root](https://docs.docker.com/install/linux/linux-postinstall/#manage-docker-as-a-non-root-user)
+
+-	Pull the target image
+
+```
+docker pull therecipe/qt:linux`
+```
+
+-	Deploy your application
 
 ```
 qtdeploy -docker build linux
 ```
 
-The output of deployment process will be located in folder `deploy/linux` at your project's root directory :
+You should find your deployed application inside the `deploy` subfolder.
 
-```
-project-name
-└── deploy
-    └── linux
-        ├── lib/
-        ├── linux/
-        ├── plugins/
-        ├── qml/
-        ├── project-name
-        └── project-name.sh
-```
-
-You can start your app either by running `project-name` or `project-name.sh`. If you use `project-name`, your app will run using Qt5 libraries that installed by your system package manager, therefore make it looks native in your platform. On the other hand, if you use `project-name.sh`, your app will run by dynamic linking the included libraries which will use the `fusion` style.
+Please use the `*.sh` file to start your application.

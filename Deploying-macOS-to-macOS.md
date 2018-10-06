@@ -1,6 +1,23 @@
-1. Make sure this binding already installed on your macOS system using [[regular method|Installation on macOS]].
-2. Deploy your app normally :
+### Regular deployment
 
-   ```
-   qtdeploy build desktop
-   ```
+-	Install the \[[official version of Qt|Installation on macOS]]
+
+-	Deploy your application
+
+```
+qtdeploy build desktop
+```
+
+You should find your deployed application inside the `deploy` subfolder.
+
+### HomeBrew deployment
+
+-	Install the \[[HomeBrew version of Qt|Installation on macOS]]
+
+-	Deploy your application
+
+```
+qtdeploy build desktop
+```
+
+You should find your deployed application inside the `deploy` subfolder.

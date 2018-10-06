@@ -14,7 +14,7 @@ qtsetup
 
 This tool is used for generating binding code and installing all of Qt packages, which in turn will speed up the compilation of your applications later. The use of `qtsetup` is rarely necessary after you are done with the inital setup, however there are some case where you may use it again :
 
-- To dump some environmental infos by running `qtsetup check [target]`.
+- To dump some environment infos by running `qtsetup check [target]`.
 - To update the tools by running `qtsetup update`.
 - To upgrade the whole repo by running `qtsetup upgrade` (you will need to re-run the `qtsetup` after this).
 
@@ -51,6 +51,8 @@ You can omit the path if you are currently inside the project folder. The valid 
 - `rpi2`
 - `rpi3`
 - `asteroid`
+- `ubports`
+- `js`
 
 Do note that `qtdeploy` is slow because it is intended to be used for deploying, and therefore takes some extra actions that may not be needed during development. To make it faster you can check [[FAQ|FAQ#why-is-the-deploying-process-using-qtdeploy-so-slow-]]. You can also run `qtdeploy -help` for more info.
 
