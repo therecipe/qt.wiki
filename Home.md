@@ -5,4 +5,5 @@
 -	\[[Setting the Application Icon|Setting the Application Icon]]
 -	\[[Deploying Applications|Deploying Application]]
 -	\[[Frequently Asked Questions (FAQ)|FAQ]]
+-	\[[Common Known Issues|Common Known Issues]]
 -	\[[Gallery|Gallery]]
