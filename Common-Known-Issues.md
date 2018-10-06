@@ -13,7 +13,7 @@ The setup spends most of its time generating binding code and installing all of 
 
 `qtdeploy` is slow, because it is intended to be used for deploying, and therefore takes some extra actions that may not be needed during development. If you want, you can use the `-fast` flag to skip most of the actions taken otherwise, and so drastically reduce the time it takes to compile your application. Do note before using `-fast` flag, you have to already running normal `qtdeploy` at leat once before.
 
-### Why are my `uint64` values not correct when using them in QML?
+### Why are my `uint64` values not correct when using them in QML ?
 
 QML is not able to handle 64 bit integers at the time of this writing. Check out the qt docs:
 * [QML Basic Data Types](http://doc.qt.io/qt-5/qtqml-typesystem-basictypes.html)
