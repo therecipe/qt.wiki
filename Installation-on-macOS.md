@@ -61,7 +61,7 @@
 
 -	Install Xcode: `xcode-select --install` or https://itunes.apple.com/us/app/xcode/id497799835
 
--	Install [Nix](https://nixos.org)
+-	Install [Nix](https://nixos.org/nix/)
 
 -	Install Qt
 
