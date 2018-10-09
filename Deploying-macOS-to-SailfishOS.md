@@ -7,7 +7,7 @@
 -	Pull the target image
 
 ```
-docker pull therecipe/qt:sailfish`
+docker pull therecipe/qt:sailfish
 ```
 
 -	Deploy your application
@@ -26,7 +26,7 @@ You should find your deployed application inside the `deploy` subfolder.
 
 ### Regular deployment
 
--	Install the \[[official version of Qt (<= 5.7.x)|Installation on macOS]]
+-	Install the \[[official version of Qt (<= 5.7.x)|Installation-on-macOS#official-version-with-iosandroid-supports]]
 
 -	Export the environment variable `QT_VERSION=5.7.x`
 

@@ -1,6 +1,6 @@
 ### Regular deployment
 
--	Install the \[[official version of Qt|Installation on Linux]]
+-	Install the \[[official version of Qt|Installation-on-Linux#official-version-with-android-support]]
 
 -	Deploy your application
 
@@ -14,7 +14,7 @@ Please use the `*.sh` file to start your application.
 
 ### PkgConfig deployment
 
--	Install \[[your system package managers version version of Qt|Installation on Linux]]
+-	Install \[[your system package managers version version of Qt|Installation-on-Linux#your-system-package-managers-version-without-android-support]]
 
 -	Deploy your application
 

@@ -1,6 +1,6 @@
 ### Regular deployment
 
--	Install the \[[official version of Qt|Installation on macOS]]
+-	Install the \[[official version of Qt|Installation-on-macOS#official-version-with-iosandroid-support]]
 
 -	If you haven't already, run the setup for ios
 

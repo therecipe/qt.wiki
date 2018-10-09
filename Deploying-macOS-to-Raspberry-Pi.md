@@ -7,19 +7,19 @@
 -	Pull the target image
 
 ```
-docker pull therecipe/qt:rpi1`
+docker pull therecipe/qt:rpi1
 ```
 
 or
 
 ```
-docker pull therecipe/qt:rpi2`
+docker pull therecipe/qt:rpi2
 ```
 
 or
 
 ```
-docker pull therecipe/qt:rpi3`
+docker pull therecipe/qt:rpi3
 ```
 
 -	Deploy your application

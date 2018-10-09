@@ -7,19 +7,19 @@
 -	Pull the target image
 
 ```
-docker pull therecipe/qt:rpi1`
+docker pull therecipe/qt:rpi1
 ```
 
 or
 
 ```
-docker pull therecipe/qt:rpi2`
+docker pull therecipe/qt:rpi2
 ```
 
 or
 
 ```
-docker pull therecipe/qt:rpi3`
+docker pull therecipe/qt:rpi3
 ```
 
 -	Deploy your application
@@ -50,7 +50,7 @@ Please use the `*.sh` file to start your application.
 
 #### Raspbian + (self-compiled or pre-built) Qt 5.7
 
--	Install the \[[official version of Qt|Installation on Linux]]
+-	Install the \[[official version of Qt|Installation-on-Linux#official-version-with-android-support]]
 
 -	Install Raspbian on your Raspberry Pi: https://downloads.raspberrypi.org/raspbian/images/raspbian-2017-03-03/2017-03-02-raspbian-jessie.zip
 
@@ -90,7 +90,7 @@ Please use the `*.sh` file to start your application.
 
 #### Arch Linux + self-compiled Qt 5.8
 
--	Install the \[[official version of Qt (5.8.0)|Installation on Linux]]
+-	Install the \[[official version of Qt (5.8.0)|Installation-on-Linux#official-version-with-android-support]]
 
 -	`export QT_API=5.8.0`
 

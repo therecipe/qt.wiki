@@ -7,7 +7,7 @@
 -	Pull the target image
 
 ```
-docker pull therecipe/qt:android`
+docker pull therecipe/qt:android
 ```
 
 -	Deploy your application
@@ -20,7 +20,7 @@ You should find your deployed application inside the `deploy` subfolder.
 
 ### Regular deployment
 
--	Install the \[[official version of Qt|Installation on macOS]]
+-	Install the \[[official version of Qt|Installation-on-macOS#official-version-with-iosandroid-support]]
 -	Download the Android SDK: https://dl.google.com/android/repository/sdk-tools-darwin-4333796.zip
 -	Extract the Android SDK to
 

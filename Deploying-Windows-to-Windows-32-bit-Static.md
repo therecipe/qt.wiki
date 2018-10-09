@@ -7,7 +7,7 @@
 -	Pull the target image
 
 ```
-docker pull therecipe/qt:windows_32_static`
+docker pull therecipe/qt:windows_32_static
 ```
 
 -	Deploy your application
@@ -20,7 +20,7 @@ You should find your deployed application inside the `deploy` subfolder.
 
 ### MSYS2 deployment
 
--	Install the \[[MSYS2 version of Qt|Installation on Windows]]
+-	Install the \[[MSYS2 version of Qt|Installation-on-Windows#msys2-version-without-android-support]]
 
 -	Export the environment variables `QT_MSYS2_ARCH=386` and `QT_MSYS2_STATIC=true`
 

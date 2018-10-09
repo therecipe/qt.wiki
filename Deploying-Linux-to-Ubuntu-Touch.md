@@ -7,25 +7,25 @@
 -	Pull the target image
 
 ```
-docker pull therecipe/qt:ubports_arm_vivid`
+docker pull therecipe/qt:ubports_arm_vivid
 ```
 
 or
 
 ```
-docker pull therecipe/qt:ubports_64_vivid`
+docker pull therecipe/qt:ubports_64_vivid
 ```
 
 or
 
 ```
-docker pull therecipe/qt:ubports_arm_xenial`
+docker pull therecipe/qt:ubports_arm_xenial
 ```
 
 or
 
 ```
-docker pull therecipe/qt:ubports_64_xenial`
+docker pull therecipe/qt:ubports_64_xenial
 ```
 
 -	Deploy your application

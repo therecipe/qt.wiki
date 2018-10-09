@@ -1,5 +1,7 @@
 ### Official version (with iOS/Android support)
 
+-	Install Xcode: `xcode-select --install` or https://itunes.apple.com/us/app/xcode/id497799835
+
 -	Install Qt; you can also define a custom location with **QT_DIR**
 
 	-	online installer: https://download.qt.io/official_releases/online_installers/qt-unified-mac-x64-online.dmg
@@ -10,8 +12,6 @@
 
 -	Install Go: https://golang.org/doc/install?download=go1.11.1.darwin-amd64.pkg
 
--	Install Xcode: https://itunes.apple.com/us/app/xcode/id497799835
-
 -	Clone the repo: `go get -v github.com/therecipe/qt/cmd/...`
 
 -	Run the setup: `$GOPATH/bin/qtsetup`
@@ -20,13 +20,58 @@
 
 ### HomeBrew version (without iOS/Android support)
 
+-	Install Xcode: `xcode-select --install` or https://itunes.apple.com/us/app/xcode/id497799835
+
 -	Install [HomeBrew](https://brew.sh/) and export **QT_HOMEBREW=true**
 
 -	Install Qt: `brew install qt`
 
 -	Install Go: https://golang.org/doc/install?download=go1.11.1.darwin-amd64.pkg
 
--	Install Xcode: https://itunes.apple.com/us/app/xcode/id497799835
+-	Clone the repo: `go get -v github.com/therecipe/qt/cmd/...`
+
+-	Run the setup: `$GOPATH/bin/qtsetup`
+
+---
+
+### MacPorts version (without iOS/Android support)
+
+-	Install Xcode: `xcode-select --install` or https://itunes.apple.com/us/app/xcode/id497799835
+
+-	Install [MacPorts](https://www.macports.org/install.php) and export **QT_MACPORTS=true**
+
+-	Install Qt
+
+	```
+	sudo port -b install qt5 qt5-qtcharts qt5-qtdatavis3d qt5-qtpurchasing qt5-qtremoteobjects qt5-qtscript qt5-qtwebglplugin
+	```
+
+	-	**optional:** install the experimental webkit module: `sudo port -b install qt5-qtwebkit` and export **QT_WEBKIT=true**
+	-	(TODO: `sudo port -b install qt5-qtwebengine qt5-qtwebview`\)
+
+-	Install Go: https://golang.org/doc/install?download=go1.11.1.darwin-amd64.pkg
+
+-	Clone the repo: `go get -v github.com/therecipe/qt/cmd/...`
+
+-	Run the setup: `$GOPATH/bin/qtsetup`
+
+---
+
+### Nix version (without iOS/Android support)
+
+-	Install Xcode: `xcode-select --install` or https://itunes.apple.com/us/app/xcode/id497799835
+
+-	Install [Nix](https://nixos.org)
+
+-	Install Qt
+
+	```
+	nix-env -b -i go qtbase qtcharts qtdeclarative qtdoc qtgraphicaleffects qtimageformats qtlocation qtmacextras qtmultimedia qtquickcontrols qtquickcontrols2 qtscript qtsensors qtserialport qtspeech qtsvg qttools qttranslations qtvirtualkeyboard qtwebchannel qtwebengine qtwebsockets qtx11extras qtxmlpatterns
+	```
+
+	-	**optional:** install the experimental webkit module: `nix-env -i qtwebkit`
+
+-	Install Go: https://golang.org/doc/install?download=go1.11.1.darwin-amd64.pkg
 
 -	Clone the repo: `go get -v github.com/therecipe/qt/cmd/...`
 

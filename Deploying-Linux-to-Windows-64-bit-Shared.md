@@ -9,7 +9,7 @@
 -	Pull the target image
 
 ```
-docker pull therecipe/qt:windows_64_shared`
+docker pull therecipe/qt:windows_64_shared
 ```
 
 -	Deploy your application
