@@ -125,6 +125,7 @@ This is a list of 3rd Party applications that make use of this binding. Some of 
 -	[pioz/gorrent](https://github.com/pioz/gorrent)
 -	[rucuriousyet/qmlreloader](https://github.com/rucuriousyet/qmlreloader)
 -	[satooon/qt-sample](https://github.com/satooon/qt-sample)
+-	[schollz/croc](https://github.com/schollz/croc)
 -	[stephenlyu/tview](https://github.com/stephenlyu/tview)
 -	[terut/nagame](https://github.com/terut/nagame)
 -	[vldsoar/SMRCA](https://github.com/vldsoar/SMRCA)
