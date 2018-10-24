@@ -43,11 +43,10 @@
 -	Install Qt
 
 	```
-	sudo port -b install qt5 qt5-qtcharts qt5-qtdatavis3d qt5-qtpurchasing qt5-qtremoteobjects qt5-qtscript qt5-qtwebglplugin
+	sudo port -b install qt5 qt5-qtcharts qt5-qtdatavis3d qt5-qtpurchasing qt5-qtremoteobjects qt5-qtscript qt5-qtwebglplugin qt5-qtwebengine qt5-qtwebview
 	```
 
 	-	**optional:** install the experimental webkit module: `sudo port -b install qt5-qtwebkit` and export **QT_WEBKIT=true**
-	-	(TODO: `sudo port -b install qt5-qtwebengine qt5-qtwebview`\)
 
 -	Install Go: https://golang.org/doc/install?download=go1.11.1.darwin-amd64.pkg
 
