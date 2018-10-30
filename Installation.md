@@ -23,7 +23,7 @@ You will only need to override these very rarely, so you can probably ignore the
 
 | Variable         | Default | Type   | Note                                                                                                                                                                           |
 |:----------------:|:-------:|:------:|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
-|     QT_DEBUG     |  false  |  bool  | set this to `true` if you want to print the called Qt function names at runtime (warning: very verbose; you may need to re-run the setup with this beeing set to make it work) |
+|     QT_DEBUG     |  false  |  bool  | set this to `true` if you want to print the called Qt function names at runtime (warning: very verbose; you may need to re-run the setup with this being set to make it work) |
 | QT_DEBUG_CONSOLE |  false  |  bool  |                                                       set this to `true` to enable the console output for Windows builds                                                       |
 |     QT_STUB      |  false  |  bool  |                             can be set to `true` to make the binding installation possible on machines with less than 2gb ram or on 32-bit systems                             |
 |   QT_QMAKE_DIR   |         | string |                                                                can be used to make use of custom versions of Qt                                                                |
