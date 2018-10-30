@@ -53,6 +53,7 @@ You can omit the path if you are currently inside the project folder. The valid 
 - `asteroid`
 - `ubports`
 - `js`
+- `wasm`
 
 Do note that `qtdeploy` is slow because it is intended to be used for deploying, and therefore takes some extra actions that may not be needed during development. To make it faster you can check [[FAQ|FAQ#why-is-the-deploying-process-using-qtdeploy-so-slow-]]. You can also run `qtdeploy -help` for more info.
 

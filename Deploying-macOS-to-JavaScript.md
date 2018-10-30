@@ -18,6 +18,6 @@ qtdeploy -docker build js
 
 You should find your deployed application inside the `deploy` subfolder.
 
-### Regular deployment
+### Regular deployment (self-compiled)
 
 TODO

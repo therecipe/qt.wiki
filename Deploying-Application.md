@@ -18,6 +18,7 @@ However, to deploy your application to another platform there might be additiona
 |       SailfishOS        |      [[✔\|Deploying Linux to SailfishOS]]       |      [[✔\|Deploying Windows to SailfishOS]]       |      [[✔\|Deploying macOS to SailfishOS]]       |
 |      Ubuntu Touch       |     [[✔\|Deploying Linux to Ubuntu Touch]]      |     [[✔\|Deploying Windows to Ubuntu Touch]]      |     [[✔\|Deploying macOS to Ubuntu Touch]]      |
 |       JavaScript        |      [[✔\|Deploying Linux to JavaScript]]       |      [[✔\|Deploying Windows to JavaScript]]       |      [[✔\|Deploying macOS to JavaScript]]       |
+|       WebAssembly       |      [[✔\|Deploying Linux to WebAssembly]]      |      [[✔\|Deploying Windows to WebAssembly]]      |      [[✔\|Deploying macOS to WebAssembly]]      |
 |          macOS          |         [[✔\|Deploying Linux to macOS]]         |                                                   |         [[✔\|Deploying macOS to macOS]]         |
 |           iOS           |          [[✔\|Deploying Linux to iOS]]          |                                                   |          [[✔\|Deploying macOS to iOS]]          |
 |       AsteroidOS        |                      TODO                       |                       TODO                        |                      TODO                       |

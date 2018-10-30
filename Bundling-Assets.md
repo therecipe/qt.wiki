@@ -15,6 +15,7 @@ To deploy assets alongside your binary, you just need to create a folder with th
 |   SailfishOS-Emulator    |    `sailfish-emulator`     |
 |       Ubuntu Touch       |         `ubports`          |
 |        JavaScript        |            `js`            |
+|       WebAssembly        |           `wasm`           |
 |          macOS           |          `darwin`          |
 |           iOS            |           `ios`            |
 |      iOS-Simulator       |      `ios-simulator`       |

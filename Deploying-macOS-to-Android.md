@@ -16,6 +16,12 @@ docker pull therecipe/qt:android
 qtdeploy -docker build android
 ```
 
+or
+
+```
+qtdeploy -docker build android-emulator
+```
+
 You should find your deployed application inside the `deploy` subfolder.
 
 ### Regular deployment
