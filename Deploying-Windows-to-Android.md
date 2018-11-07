@@ -39,7 +39,7 @@ If you have to, you can also define a custom location with **ANDROID_SDK_DIR**
 -	Use the Android [sdkmanager](https://developer.android.com/studio/command-line/sdkmanager) to download the necessary dependencies
 
 ```
-C:\android-sdk-windows\tools\bin\sdkmanager.bat "platform-tools" "build-tools;26.0.0" "platforms;android-25"
+C:\android-sdk-windows\tools\bin\sdkmanager.bat "platform-tools" "build-tools;28.0.2" "platforms;android-28"
 ```
 
 -	Download the Android NDK: https://dl.google.com/android/repository/android-ndk-r14b-windows-x86_64.zip
