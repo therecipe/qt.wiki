@@ -85,6 +85,7 @@ This is a list of 3rd Party applications that make use of this binding. Some of 
 -	[aebruno/asteroid-top](https://github.com/aebruno/asteroid-top)
 -	[aebruno/whisperfish](https://github.com/aebruno/whisperfish)
 -	[amlwwalker/got-qt](https://github.com/amlwwalker/got-qt)
+-	[apocelipes/schannel-qt5](https://github.com/apocelipes/schannel-qt5)
 -	[chuckwagoncomputing/billing](https://github.com/chuckwagoncomputing/billing)
 -	[chuckwagoncomputing/jobs](https://github.com/chuckwagoncomputing/jobs)
 -	[dzhou121/crane](https://github.com/dzhou121/crane)
