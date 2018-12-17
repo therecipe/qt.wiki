@@ -14,8 +14,8 @@ You usually won't need to override these, only if you install Qt in a custom loc
 
 | Variable   | Default                           | Type   | Note                                                                                                                          |
 |:----------:|:---------------------------------:|:------:|:-----------------------------------------------------------------------------------------------------------------------------:|
-|   QT_DIR   | $HOME/Qt(5.11.1) or C:\Qt(5.11.1) | string | should point to the root folder of your Qt installation; can also be temporary set for `qtdeploy` by using the `-qt_dir` flag |
-| QT_VERSION |              5.11.1               | string |                           can also be temporary set for `qtdeploy` by using the `-qt_version` flag                            |
+|   QT_DIR   | $HOME/Qt(5.12.0) or C:\Qt(5.12.0) | string | should point to the root folder of your Qt installation; can also be temporary set for `qtdeploy` by using the `-qt_dir` flag |
+| QT_VERSION |              5.12.0               | string |                           can also be temporary set for `qtdeploy` by using the `-qt_version` flag                            |
 
 #### Special purpose environment variables
 

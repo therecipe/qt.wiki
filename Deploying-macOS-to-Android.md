@@ -39,10 +39,10 @@ If you have to, you can also define a custom location with **ANDROID_SDK_DIR**
 -	Use the Android [sdkmanager](https://developer.android.com/studio/command-line/sdkmanager) to download the necessary dependencies
 
 ```
-$HOME/android-sdk-macosx/tools/bin/sdkmanager "platform-tools" "build-tools;28.0.2" "platforms;android-28"
+$HOME/android-sdk-macosx/tools/bin/sdkmanager "platform-tools" "build-tools;28.0.3" "platforms;android-28"
 ```
 
--	Download the Android NDK: https://dl.google.com/android/repository/android-ndk-r14b-darwin-x86_64.zip
+-	Download the Android NDK: https://dl.google.com/android/repository/android-ndk-r18b-darwin-x86_64.zip
 -	Extract the Android NDK to
 
 ```

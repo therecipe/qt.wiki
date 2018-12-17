@@ -33,11 +33,11 @@
 
 	-	online installer: https://download.qt.io/official_releases/online_installers/qt-unified-linux-x64-online.run
 
-	-	offline installer: https://download.qt.io/official_releases/qt/5.11/5.11.1/qt-opensource-linux-x64-5.11.1.run
+	-	offline installer: https://download.qt.io/official_releases/qt/5.12/5.12.0/qt-opensource-linux-x64-5.12.0.run
 
-	-	**optional:** install the experimental webkit module: https://github.com/annulen/webkit/releases/download/qtwebkit-5.212.0-alpha2/qtwebkit-5.212.0_alpha2-qt59-linux-x64.tar.xz, extract it's content inside `$HOME\Qt\5.11.1\gcc_64` (or similar) and export **QT_WEBKIT=true**
+	-	**optional:** install the experimental webkit module: https://github.com/annulen/webkit/releases/download/qtwebkit-5.212.0-alpha2/qtwebkit-5.212.0_alpha2-qt59-linux-x64.tar.xz, extract it's content inside `$HOME\Qt\5.12.0\gcc_64` (or similar) and export **QT_WEBKIT=true**
 
--	Install Go: https://golang.org/doc/install?download=go1.11.1.linux-amd64.tar.gz
+-	Install Go: https://golang.org/doc/install?download=go1.11.2.linux-amd64.tar.gz
 
 -	Clone the repo: `go get -v github.com/therecipe/qt/cmd/...`
 
@@ -52,7 +52,7 @@ Your applications won't run on a different distro than the one you used to deplo
 	-	Ubuntu/Debian: `sudo apt-get -y install libqt*5-dev qt*5-dev qt*5-doc-html`
 	-	(TODO: list commands for the most common linux distros)
 
--	Install Go: https://golang.org/doc/install?download=go1.11.1.linux-amd64.tar.gz
+-	Install Go: https://golang.org/doc/install?download=go1.11.2.linux-amd64.tar.gz
 
 -	Clone the repo: `go get -v github.com/therecipe/qt/cmd/...`
 

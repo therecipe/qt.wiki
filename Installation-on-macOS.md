@@ -6,11 +6,11 @@
 
 	-	online installer: https://download.qt.io/official_releases/online_installers/qt-unified-mac-x64-online.dmg
 
-	-	offline installer: https://download.qt.io/official_releases/qt/5.11/5.11.1/qt-opensource-mac-x64-5.11.1.dmg
+	-	offline installer: https://download.qt.io/official_releases/qt/5.12/5.12.0/qt-opensource-mac-x64-5.12.0.dmg
 
-	-	**optional:** install the experimental webkit module: https://github.com/annulen/webkit/releases/download/qtwebkit-5.212.0-alpha2/qtwebkit-5.212.0_alpha2-qt59-darwin-x64.tar.xz, extract it's content inside `$HOME\Qt\5.11.1\clang_64` (or similar) and export **QT_WEBKIT=true**
+	-	**optional:** install the experimental webkit module: https://github.com/annulen/webkit/releases/download/qtwebkit-5.212.0-alpha2/qtwebkit-5.212.0_alpha2-qt59-darwin-x64.tar.xz, extract it's content inside `$HOME\Qt\5.12.0\clang_64` (or similar) and export **QT_WEBKIT=true**
 
--	Install Go: https://golang.org/doc/install?download=go1.11.1.darwin-amd64.pkg
+-	Install Go: https://golang.org/doc/install?download=go1.11.2.darwin-amd64.pkg
 
 -	Clone the repo: `go get -v github.com/therecipe/qt/cmd/...`
 
@@ -26,7 +26,7 @@
 
 -	Install Qt: `brew install qt`
 
--	Install Go: https://golang.org/doc/install?download=go1.11.1.darwin-amd64.pkg
+-	Install Go: https://golang.org/doc/install?download=go1.11.2.darwin-amd64.pkg
 
 -	Clone the repo: `go get -v github.com/therecipe/qt/cmd/...`
 
@@ -48,7 +48,7 @@
 
 	-	**optional:** install the experimental webkit module: `sudo port -b install qt5-qtwebkit` and export **QT_WEBKIT=true**
 
--	Install Go: https://golang.org/doc/install?download=go1.11.1.darwin-amd64.pkg
+-	Install Go: https://golang.org/doc/install?download=go1.11.2.darwin-amd64.pkg
 
 -	Clone the repo: `go get -v github.com/therecipe/qt/cmd/...`
 
@@ -70,7 +70,7 @@
 
 	-	**optional:** install the experimental webkit module: `nix-env -i qtwebkit`
 
--	Install Go: https://golang.org/doc/install?download=go1.11.1.darwin-amd64.pkg
+-	Install Go: https://golang.org/doc/install?download=go1.11.2.darwin-amd64.pkg
 
 -	Clone the repo: `go get -v github.com/therecipe/qt/cmd/...`
 

@@ -28,7 +28,7 @@ IDI_ICON1 ICON DISCARDABLE "icon.ico"
 path/to/windres icon.rc -o icon_windows.syso
 ```
 
-On Windows, you can usually find `windres` in the same folder as `rcc`, for example in `path/to/Qt/5.11/mingw53_32/bin/windres.exe`.
+On Windows, you can usually find `windres` in the same folder as `rcc`, for example in `path/to/Qt/5.12/mingw73_64/bin/windres.exe`.
 
 On Linux, you have to install `mingw-w64` using your package manager. Once installed, you can run `windres` either by calling `i686-w64-mingw32-windres` (for 32 bit deployments) or `x86_64-w64-mingw32-windres` (for 64 bit deployment).
 

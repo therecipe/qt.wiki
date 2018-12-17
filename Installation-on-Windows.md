@@ -4,13 +4,13 @@
 
 	-	online installer: https://download.qt.io/official_releases/online_installers/qt-unified-windows-x86-online.exe
 
-	-	offline installer: https://download.qt.io/official_releases/qt/5.11/5.11.1/qt-opensource-windows-x86-5.11.1.exe
+	-	offline installer: https://download.qt.io/official_releases/qt/5.12/5.12.0/qt-opensource-windows-x86-5.12.0.exe
 
-	-	**optional:** install the experimental webkit module: https://github.com/annulen/webkit/releases/download/qtwebkit-5.212.0-alpha2/qtwebkit-5.212.0_alpha2-qt59-mingw530-x86.zip, extract it's content inside `C:\Qt\5.11.1\mingw53_32` (or similar) and export **QT_WEBKIT=true**
+	-	**optional (only working with Qt <= 5.11.x):** install the experimental webkit module: https://github.com/annulen/webkit/releases/download/qtwebkit-5.212.0-alpha2/qtwebkit-5.212.0_alpha2-qt59-mingw530-x86.zip, extract it's content inside `C:\Qt\5.11.2\mingw53_32` (or similar) and export **QT_WEBKIT=true**
 
--	Add the directory containing **g++** to your **PATH**: `C:\Qt\Tools\mingw530_32\bin` (or similar)
+-	Add the directory containing **g++** to your **PATH**: `C:\Qt\Tools\mingw730_64\bin` (or similar)
 
--	Install Go: https://golang.org/doc/install?download=go1.11.1.windows-amd64.msi
+-	Install Go: https://golang.org/doc/install?download=go1.11.2.windows-amd64.msi
 
 -	Clone the repo: `go get -v github.com/therecipe/qt/cmd/...`
 
@@ -46,7 +46,7 @@
 
 -	Export **QT_MSYS2_STATIC=true** if you want to deploy statically linked applications
 
--	Install Go: https://golang.org/doc/install?download=go1.11.1.windows-amd64.msi
+-	Install Go: https://golang.org/doc/install?download=go1.11.2.windows-amd64.msi
 
 -	Clone the repo: `go get -v github.com/therecipe/qt/cmd/...`
 
