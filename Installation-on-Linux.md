@@ -27,6 +27,30 @@
 
 ---
 
+### Fast track
+
+##### If you want to install Go
+
+```
+GO=go1.11.2.linux-amd64.tar.gz; echo 'export PATH=$PATH:/usr/local/go/bin' >> $HOME/.profile; source $HOME/.profile; sudo curl -sL https://dl.google.com/go/$GO | tar -x -C /usr/local
+```
+
+##### If you want to install the binding
+
+```
+go get -v github.com/therecipe/qt/cmd/... && $(go env GOPATH)/bin/qtsetup test && $(go env GOPATH)/bin/qtsetup
+```
+
+##### If you just want to compile an application
+
+```
+go get -v github.com/therecipe/qt/cmd/... && $(go env GOPATH)/bin/qtdeploy test desktop github.com/therecipe/examples/basic/widgets
+```
+
+(just replace `github.com/therecipe/examples/...` with the project you want to compile)
+
+---
+
 ### Official version (with Android support)
 
 -	Install Qt; you can also define a custom location with **QT_DIR**
@@ -49,7 +73,8 @@ Your applications won't run on a different distro than the one you used to deplo
 
 -	Install the Qt5 dev packages through your systems package manager and export **QT_PKG_CONFIG=true**. (You will need to install the `html/doc` packages containing the `*.index` files as well.)
 
-	-	Ubuntu/Debian: `sudo apt-get -y install libqt*5-dev qt*5-dev qt*5-doc-html`
+	-	Debian/Ubuntu: `sudo apt-get -y install libqt*5-dev qt*5-dev qt*5-doc-html`
+	-	Arch Linux: `sudo pacman -S --noconfirm --needed qt5`
 	-	(TODO: list commands for the most common linux distros)
 
 -	Install Go: https://golang.org/doc/install?download=go1.11.2.linux-amd64.tar.gz

@@ -8,11 +8,11 @@
 
 	-	**optional (only working with Qt <= 5.11.x):** install the experimental webkit module: https://github.com/annulen/webkit/releases/download/qtwebkit-5.212.0-alpha2/qtwebkit-5.212.0_alpha2-qt59-mingw530-x86.zip, extract it's content inside `C:\Qt\5.11.2\mingw53_32` (or similar) and export **QT_WEBKIT=true**
 
--	Add the directory containing **g++** to your **PATH**: `C:\Qt\Tools\mingw730_64\bin` (or similar)
-
 -	Install Go: https://golang.org/doc/install?download=go1.11.2.windows-amd64.msi
 
 -	Clone the repo: `go get -v github.com/therecipe/qt/cmd/...`
+
+-	Use the MinGW shell for the setup and deployments (check the start menu for `Qt MinGW` or directly open `C:\Qt\5.12.0\mingw73_64\bin\qtenv2.bat`); optionally run `setx PATH "%PATH%"` inside the shell once to make `qtdeploy` and `go build` work from within the default CMD or PS as well
 
 -	Run the setup: `%GOPATH%\bin\qtsetup.exe`
 
@@ -42,7 +42,7 @@
 
 -	`pacman -Scc`
 
--	Use the MinGW shell for the setup and deployments (the 64-bit version, if you want to deploy-64 bit applications) alternatively export **QT_MSYS2_ARCH=amd64** or **QT_MSYS2_ARCH=386**
+-	Use the MinGW shell for the setup and deployments (the 64-bit version, if you want to deploy 64-bit applications) alternatively export **QT_MSYS2_ARCH=amd64** or **QT_MSYS2_ARCH=386**
 
 -	Export **QT_MSYS2_STATIC=true** if you want to deploy statically linked applications
 

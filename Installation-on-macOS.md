@@ -1,3 +1,27 @@
+### Fast track
+
+##### If you want to install Go
+
+```
+GO=go1.11.2.darwin-amd64.pkg; curl -sL https://dl.google.com/go/$GO -o $HOME/Downloads/$GO && sudo installer -pkg $HOME/Downloads/$GO -target / && rm $HOME/Downloads/$GO
+```
+
+##### If you want to install the binding
+
+```
+xcode-select --install; go get -v github.com/therecipe/qt/cmd/... && $(go env GOPATH)/bin/qtsetup test && $(go env GOPATH)/bin/qtsetup
+```
+
+##### If you just want to compile an application
+
+```
+xcode-select --install; go get -v github.com/therecipe/qt/cmd/... && $(go env GOPATH)/bin/qtdeploy test desktop github.com/therecipe/examples/basic/widgets
+```
+
+(just replace `github.com/therecipe/examples/...` with the project you want to compile)
+
+---
+
 ### Official version (with iOS/Android support)
 
 -	Install Xcode: `xcode-select --install` or https://itunes.apple.com/us/app/xcode/id497799835
