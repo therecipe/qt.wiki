@@ -1,3 +1,25 @@
+### Fast track version
+
+##### If you want to install Go
+
+https://golang.org/doc/install?download=go1.11.2.windows-amd64.msi
+
+##### If you want to install the binding
+
+```
+go get -v github.com/therecipe/qt/cmd/... && for /f %v in ('go env GOPATH') do %v\bin\qtsetup test && %v\bin\qtsetup
+```
+
+##### If you just want to compile an application
+
+```
+go get -v github.com/therecipe/qt/cmd/... && for /f %v in ('go env GOPATH') do %v\bin\qtdeploy test desktop github.com/therecipe/examples/basic/widgets
+```
+
+(replace `github.com/therecipe/examples/...` with the project you want to compile)
+
+---
+
 ### Official version (with Android support)
 
 -	Install Qt; you can also define a custom location with **QT_DIR**
@@ -10,11 +32,11 @@
 
 -	Install Go: https://golang.org/doc/install?download=go1.11.2.windows-amd64.msi
 
--	Clone the repo: `go get -v github.com/therecipe/qt/cmd/...`
-
--	Use the MinGW shell for the setup and deployments (check the start menu for `Qt MinGW` or directly open `C:\Qt\5.12.0\mingw73_64\bin\qtenv2.bat`); optionally run `setx PATH "%PATH%"` inside the shell once to make `qtdeploy` and `go build` work from within the default CMD or PS as well
+-	Clone the repo: `go get -v -tags=no_env github.com/therecipe/qt/cmd/...`
 
 -	Run the setup: `%GOPATH%\bin\qtsetup.exe`
+
+-	Use the MinGW shell (`%GOPATH%\bin\qtenv.bat`) if you want to `go run` or `go build` your applications; **optional:** run `setx PATH "%PATH%"` inside the shell once to make `go run` or `go build` work from within your default CMD or PS as well
 
 ---
 
@@ -48,7 +70,7 @@
 
 -	Install Go: https://golang.org/doc/install?download=go1.11.2.windows-amd64.msi
 
--	Clone the repo: `go get -v github.com/therecipe/qt/cmd/...`
+-	Clone the repo: `go get -v -tags=no_env github.com/therecipe/qt/cmd/...`
 
 -	Run the setup: `%GOPATH%\bin\qtsetup.exe`
 

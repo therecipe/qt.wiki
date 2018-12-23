@@ -10,11 +10,9 @@ The basic examples are the ones you want to look into if you are just getting st
 
 To test them run something like:
 
--	`go get -d -v github.com/therecipe/examples/...`
--	`cd $GOPATH/src/github.com/therecipe/examples`
--	`qtdeploy test desktop ./basic/widgets` [docs for Widgets](https://doc.qt.io/qt-5/qtwidgets-index.html)
--	`qtdeploy test desktop ./basic/quick` [docs for QML/Quick](https://doc.qt.io/qt-5/qtquick-index.html)
--	`qtdeploy test desktop ./basic/qml` [docs for QML](https://doc.qt.io/qt-5/qtqml-index.html)
+-	`qtdeploy test desktop github.com/therecipe/examples/basic/widgets` [docs for Widgets](https://doc.qt.io/qt-5/qtwidgets-index.html)
+-	`qtdeploy test desktop github.com/therecipe/examples/basic/quick` [docs for QML/Quick](https://doc.qt.io/qt-5/qtquick-index.html)
+-	`qtdeploy test desktop github.com/therecipe/examples/basic/qml` [docs for QML](https://doc.qt.io/qt-5/qtqml-index.html)
 
 ### Advanced Examples
 
@@ -22,10 +20,8 @@ The advanced examples show you some more complex topics of Qt. Such as the usage
 
 To test them run something like:
 
--	`go get -d -v github.com/therecipe/examples/...`
--	`cd $GOPATH/src/github.com/therecipe/examples`
--	`qtdeploy test desktop ./advanced/widgets/tableview`
--	`qtdeploy test desktop ./advanced/qml_quick/tableview`
+-	`qtdeploy test desktop github.com/therecipe/examples/advanced/widgets/tableview`
+-	`qtdeploy test desktop github.com/therecipe/examples/advanced/qml_quick/tableview`
 
 ### Test Examples
 
@@ -47,14 +43,12 @@ The deploy examples show you how to brand your application for the different tar
 
 To test them run something like:
 
--	`go get -d -v github.com/therecipe/examples/...`
--	`cd $GOPATH/src/github.com/therecipe/examples`
--	`qtdeploy -docker build windows ./deploy/windows`
--	`qtdeploy build darwin ./deploy/darwin`
--	`qtdeploy -docker build linux ./deploy/linux`
--	`qtdeploy -docker build android ./deploy/android`
+-	`qtdeploy -docker build windows github.com/therecipe/examples/deploy/windows`
+-	`qtdeploy build darwin github.com/therecipe/examples/deploy/darwin`
+-	`qtdeploy -docker build linux github.com/therecipe/examples/deploy/linux`
+-	`qtdeploy -docker build android github.com/therecipe/examples/deploy/android`
 
-(You may need to pull the right docker images first)
+(You may need to install docker and pull the right docker images first)
 
 ### Misc Examples
 
@@ -62,10 +56,9 @@ The misc examples are a collection of various different examples, that got colle
 
 To test them run something like:
 
--	`cd $GOPATH/src/github.com/therecipe/qt/internal/examples`
--	`qtdeploy test desktop ./widgets/line_edits`
--	`qtdeploy test desktop ./qml/gallery`
--	`qtdeploy test desktop ./quick/photoviewer`
+-	`qtdeploy test desktop github.com/therecipe/qt/internal/examples/widgets/line_edits`
+-	`qtdeploy test desktop github.com/therecipe/qt/internal/examples/qml/gallery`
+-	`qtdeploy test desktop github.com/therecipe/qt/internal/examples/quick/photoviewer`
 
 ### 3rd Party Examples/Demos/Applications
 

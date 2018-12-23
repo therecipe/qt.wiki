@@ -27,7 +27,7 @@
 
 ---
 
-### Fast track
+### Fast track version
 
 ##### If you want to install Go
 
@@ -47,7 +47,7 @@ go get -v github.com/therecipe/qt/cmd/... && $(go env GOPATH)/bin/qtsetup test &
 go get -v github.com/therecipe/qt/cmd/... && $(go env GOPATH)/bin/qtdeploy test desktop github.com/therecipe/examples/basic/widgets
 ```
 
-(just replace `github.com/therecipe/examples/...` with the project you want to compile)
+(replace `github.com/therecipe/examples/...` with the project you want to compile)
 
 ---
 
@@ -63,9 +63,11 @@ go get -v github.com/therecipe/qt/cmd/... && $(go env GOPATH)/bin/qtdeploy test 
 
 -	Install Go: https://golang.org/doc/install?download=go1.11.2.linux-amd64.tar.gz
 
--	Clone the repo: `go get -v github.com/therecipe/qt/cmd/...`
+-	Clone the repo: `go get -v -tags=no_env github.com/therecipe/qt/cmd/...`
 
 -	Run the setup: `$GOPATH/bin/qtsetup`
+
+---
 
 ### Your system package managers version (without Android support)
 
@@ -79,7 +81,7 @@ Your applications won't run on a different distro than the one you used to deplo
 
 -	Install Go: https://golang.org/doc/install?download=go1.11.2.linux-amd64.tar.gz
 
--	Clone the repo: `go get -v github.com/therecipe/qt/cmd/...`
+-	Clone the repo: `go get -v -tags=no_env github.com/therecipe/qt/cmd/...`
 
 -	Run the setup: `$GOPATH/bin/qtsetup`
 
