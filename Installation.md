@@ -29,21 +29,15 @@ You will only need to override these very rarely, so you can probably ignore the
 |     QT_STUB      |  false  |  bool  |                            can be set to `true` to make the binding installation possible on machines with less than 2GB RAM or on 32-bit systems                             |
 |   QT_QMAKE_DIR   |         | string |                                                               can be used to make use of custom versions of Qt                                                                |
 
-#### Go >= 1.10 specific environment variables
+#### Go 1.10.x specific environment variables (newer and older versions should not be affected)
 
-If you use Go 1.10 or newer you will need to export these environment variables, if you want to use `go build ...`
+If you use Go 1.10.x you will need to export these environment variables for `go build` or `go run` to work
 
 ```bash
+CGO_CFLAGS_ALLOW=".*" 
 CGO_CXXFLAGS_ALLOW=".*" 
 CGO_LDFLAGS_ALLOW=".*" 
-CGO_CFLAGS_ALLOW=".*" 
 ```
-
-`qtdeploy` defaults internally to `.*`, for the `CGO_*_ALLOW` flags if you didn't explicitly defined them yourself.
-
-You can find additional infos about this issue here: [golang/go#23672](https://github.com/golang/go/issues/23672), [golang/go#23749](https://github.com/golang/go/issues/23749) and [golang/go#24703](https://github.com/golang/go/issues/24703).
-
-*These environment variables will hopefully only be needed temporarily and the need to manually whitelist all the flags might be gone with Go 1.11*
 
 ---
 

@@ -38,13 +38,13 @@ GO=go1.11.2.linux-amd64.tar.gz; echo 'export PATH=$PATH:/usr/local/go/bin' >> $H
 ##### If you want to install the binding
 
 ```
-go get -v github.com/therecipe/qt/cmd/... && $(go env GOPATH)/bin/qtsetup test && $(go env GOPATH)/bin/qtsetup
+go get -u -v github.com/therecipe/qt/cmd/... && $(go env GOPATH)/bin/qtsetup test && $(go env GOPATH)/bin/qtsetup
 ```
 
 ##### If you just want to compile an application
 
 ```
-go get -v github.com/therecipe/qt/cmd/... && $(go env GOPATH)/bin/qtdeploy test desktop github.com/therecipe/examples/basic/widgets
+go get -u -v github.com/therecipe/qt/cmd/... && $(go env GOPATH)/bin/qtdeploy test desktop github.com/therecipe/examples/basic/widgets
 ```
 
 (replace `github.com/therecipe/examples/...` with the project you want to compile)
@@ -63,7 +63,7 @@ go get -v github.com/therecipe/qt/cmd/... && $(go env GOPATH)/bin/qtdeploy test 
 
 -	Install Go: https://golang.org/doc/install?download=go1.11.2.linux-amd64.tar.gz
 
--	Clone the repo: `go get -v -tags=no_env github.com/therecipe/qt/cmd/...`
+-	Clone the repo: `go get -u -v -tags=no_env github.com/therecipe/qt/cmd/...`
 
 -	Run the setup: `$GOPATH/bin/qtsetup`
 
@@ -81,7 +81,7 @@ Your applications won't run on a different distro than the one you used to deplo
 
 -	Install Go: https://golang.org/doc/install?download=go1.11.2.linux-amd64.tar.gz
 
--	Clone the repo: `go get -v -tags=no_env github.com/therecipe/qt/cmd/...`
+-	Clone the repo: `go get -u -v -tags=no_env github.com/therecipe/qt/cmd/...`
 
 -	Run the setup: `$GOPATH/bin/qtsetup`
 

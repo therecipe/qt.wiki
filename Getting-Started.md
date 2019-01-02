@@ -52,7 +52,7 @@ To test them run something like:
 
 ### Misc Examples
 
-The misc examples are a collection of various different examples, that got collected throughout the years. Some of them are ports of official Qt examples, others are created during development of the binding to test new technologies and some of them got submitted by contributors. The code quality varies strongly, and most of them will have to be rewritten at some point. You can find the full list [here](https://github.com/therecipe/qt/blob/master/internal/examples).
+The misc examples are a collection of various different examples, that got collected throughout the years. Some of them are ports of official Qt examples, others were created during development of the binding to test new technologies and some of them got submitted by contributors. The code quality varies strongly, and most of them will have to be rewritten at some point. You can find the full list [here](https://github.com/therecipe/qt/blob/master/internal/examples).
 
 To test them run something like:
 
