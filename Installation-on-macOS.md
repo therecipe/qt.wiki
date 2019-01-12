@@ -2,19 +2,19 @@
 
 ##### If you want to install Go
 
-```
+```bash
 GO=go1.11.2.darwin-amd64.pkg; curl -sL https://dl.google.com/go/$GO -o $HOME/Downloads/$GO && sudo installer -pkg $HOME/Downloads/$GO -target / && rm $HOME/Downloads/$GO
 ```
 
 ##### If you want to install the binding
 
-```
+```bash
 xcode-select --install; go get -u -v github.com/therecipe/qt/cmd/... && $(go env GOPATH)/bin/qtsetup test && $(go env GOPATH)/bin/qtsetup
 ```
 
 ##### If you just want to compile an application
 
-```
+```bash
 xcode-select --install; go get -u -v github.com/therecipe/qt/cmd/... && $(go env GOPATH)/bin/qtdeploy test desktop github.com/therecipe/examples/basic/widgets
 ```
 
@@ -66,7 +66,7 @@ xcode-select --install; go get -u -v github.com/therecipe/qt/cmd/... && $(go env
 
 -	Install Qt
 
-	```
+	```bash
 	sudo port -b install qt5 qt5-qtcharts qt5-qtdatavis3d qt5-qtpurchasing qt5-qtremoteobjects qt5-qtscript qt5-qtwebglplugin qt5-qtwebengine qt5-qtwebview
 	```
 
@@ -88,7 +88,7 @@ xcode-select --install; go get -u -v github.com/therecipe/qt/cmd/... && $(go env
 
 -	Install Qt
 
-	```
+	```bash
 	nix-env -b -i go qtbase qtcharts qtdeclarative qtdoc qtgraphicaleffects qtimageformats qtlocation qtmacextras qtmultimedia qtquickcontrols qtquickcontrols2 qtscript qtsensors qtserialport qtspeech qtsvg qttools qttranslations qtvirtualkeyboard qtwebchannel qtwebengine qtwebsockets qtx11extras qtxmlpatterns
 	```
 

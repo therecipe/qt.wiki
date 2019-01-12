@@ -2,26 +2,26 @@
 
 	-	Debian/Ubuntu (apt-get)
 
-		```
+		```bash
 		sudo apt-get -y install build-essential libglu1-mesa-dev libpulse-dev libglib2.0-dev
 		```
 
 	-	Fedora/RHEL/CentOS (yum)
 
-		```
+		```bash
 		sudo yum -y groupinstall "C Development Tools and Libraries"
 		sudo yum -y install mesa-libGLU-devel gstreamer-plugins-base pulseaudio-libs-devel glib2-devel
 		```
 
 	-	openSUSE (zypper)
 
-		```
+		```bash
 		sudo zypper -n install -t pattern devel_basis
 		```
 
 	-	Arch Linux (pacman)
 
-		```
+		```bash
 		sudo pacman -S base-devel
 		```
 
@@ -31,19 +31,19 @@
 
 ##### If you want to install Go
 
-```
-GO=go1.11.2.linux-amd64.tar.gz; echo 'export PATH=$PATH:/usr/local/go/bin' >> $HOME/.profile; source $HOME/.profile; sudo curl -sL https://dl.google.com/go/$GO | tar -x -C /usr/local
+```bash
+GO=go1.11.2.linux-amd64.tar.gz; echo 'export PATH=$PATH:/usr/local/go/bin' >> $HOME/.profile; source $HOME/.profile; curl -sL https://dl.google.com/go/$GO | sudo tar -xz -C /usr/local
 ```
 
 ##### If you want to install the binding
 
-```
+```bash
 go get -u -v github.com/therecipe/qt/cmd/... && $(go env GOPATH)/bin/qtsetup test && $(go env GOPATH)/bin/qtsetup
 ```
 
 ##### If you just want to compile an application
 
-```
+```bash
 go get -u -v github.com/therecipe/qt/cmd/... && $(go env GOPATH)/bin/qtdeploy test desktop github.com/therecipe/examples/basic/widgets
 ```
 

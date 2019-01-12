@@ -6,7 +6,7 @@ https://golang.org/doc/install?download=go1.11.2.windows-amd64.msi
 
 ##### If you want to install the binding
 
-```
+```powershell
 go get -u -v github.com/therecipe/qt/cmd/... && for /f %v in ('go env GOPATH') do %v\bin\qtsetup test && %v\bin\qtsetup
 ```
 
@@ -14,7 +14,7 @@ go get -u -v github.com/therecipe/qt/cmd/... && for /f %v in ('go env GOPATH') d
 
 ##### If you just want to compile an application
 
-```
+```powershell
 go get -u -v github.com/therecipe/qt/cmd/... && for /f %v in ('go env GOPATH') do %v\bin\qtdeploy test desktop github.com/therecipe/examples/basic/widgets
 ```
 
