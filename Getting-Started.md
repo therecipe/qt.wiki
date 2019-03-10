@@ -93,7 +93,6 @@ This is a list of 3rd Party applications that make use of this binding. Some of 
 -	[Benaan/flyrics](https://github.com/Benaan/flyrics)
 -	[BrianAllred/roboclicker](https://github.com/BrianAllred/roboclicker)
 -	[DaleFarnsworth/codeplug](https://github.com/DaleFarnsworth/codeplug)
--	[Frzifus/ftm-client](https://github.com/Frzifus/ftm-client)
 -	[GeertJohan/tune](https://github.com/GeertJohan/tune)
 -	[Gskartwii/roblox-dissector](https://github.com/Gskartwii/roblox-dissector)
 -	[KellyLSB/shubby](https://github.com/KellyLSB/shubby)
