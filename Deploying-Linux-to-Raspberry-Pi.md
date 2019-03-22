@@ -64,7 +64,7 @@ Please use the `*.sh` file to start your application.
 
 -	`export RPI_COMPILER=gcc-linaro-arm-linux-gnueabihf-raspbian-x64`
 
--	Run the setup: `$GOPATH/bin/qtsetup full rpiX` (replace X with: 1, 2 or 3)
+-	Run the setup: `$(go env GOPATH)/bin/qtsetup full rpiX` (replace X with: 1, 2 or 3)
 
 -	Deploy your application
 
@@ -194,7 +194,7 @@ Please use the `*.sh` file to start your application.
 
 -	Prepare the Qt directory: `sudo chown -R $USER $QT_DIR`
 
--	Run the setup: `$GOPATH/bin/qtsetup full rpiX` (replace X with: 1, 2 or 3)
+-	Run the setup: `$(go env GOPATH)/bin/qtsetup full rpiX` (replace X with: 1, 2 or 3)
 
 -	Deploy your application
 

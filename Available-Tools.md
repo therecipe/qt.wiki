@@ -1,4 +1,4 @@
-The tools can be found either in `$GOPATH/bin` or `$GOBIN` and are symlinked into your **PATH** when installing this binding. If you use the minimal installation and/or depend on the docker images for the specific target, then you need to use `-docker` flag when you use these tools.
+The tools can be found either in `$(go env GOPATH)/bin` or `$GOBIN` and are symlinked into your **PATH** when installing this binding. If you use the minimal installation and/or depend on the docker images for the specific target, then you need to use `-docker` flag when you use these tools.
 
 Contents
 ---

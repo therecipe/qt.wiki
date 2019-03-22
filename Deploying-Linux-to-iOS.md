@@ -7,7 +7,7 @@
 -	Provision the target box
 
 ```
-cd $GOPATH/src/github.com/therecipe/qt/internal/vagrant/darwin && vagrant up ios
+cd $(go env GOPATH)/src/github.com/therecipe/qt/internal/vagrant/darwin && vagrant up ios
 ```
 
 -	Deploy your application

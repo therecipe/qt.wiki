@@ -30,7 +30,7 @@ The test examples show you how to write tests for widget and QML applications.
 To test them run something like:
 
 -	`go get -d -v github.com/therecipe/examples/...`
--	`cd $GOPATH/src/github.com/therecipe/examples`
+-	`cd $(go env GOPATH)/src/github.com/therecipe/examples`
 -	`qtmoc desktop ./test/widgets`
 -	`go test -v ./test/widgets`
 -	`qtmoc desktop ./test/qml_quick`

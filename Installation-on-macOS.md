@@ -38,7 +38,7 @@ xcode-select --install; go get -u -v github.com/therecipe/qt/cmd/... && $(go env
 
 -	Clone the repo: `go get -u -v -tags=no_env github.com/therecipe/qt/cmd/...`
 
--	Run the setup: `$GOPATH/bin/qtsetup`
+-	Run the setup: `$(go env GOPATH)/bin/qtsetup`
 
 ---
 
@@ -54,7 +54,7 @@ xcode-select --install; go get -u -v github.com/therecipe/qt/cmd/... && $(go env
 
 -	Clone the repo: `go get -u -v -tags=no_env github.com/therecipe/qt/cmd/...`
 
--	Run the setup: `$GOPATH/bin/qtsetup`
+-	Run the setup: `$(go env GOPATH)/bin/qtsetup`
 
 ---
 
@@ -76,7 +76,7 @@ xcode-select --install; go get -u -v github.com/therecipe/qt/cmd/... && $(go env
 
 -	Clone the repo: `go get -u -v -tags=no_env github.com/therecipe/qt/cmd/...`
 
--	Run the setup: `$GOPATH/bin/qtsetup`
+-	Run the setup: `$(go env GOPATH)/bin/qtsetup`
 
 ---
 
@@ -98,7 +98,7 @@ xcode-select --install; go get -u -v github.com/therecipe/qt/cmd/... && $(go env
 
 -	Clone the repo: `go get -u -v -tags=no_env github.com/therecipe/qt/cmd/...`
 
--	Run the setup: `$GOPATH/bin/qtsetup`
+-	Run the setup: `$(go env GOPATH)/bin/qtsetup`
 
 ---
 
