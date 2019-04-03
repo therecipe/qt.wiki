@@ -37,7 +37,7 @@ If you have MXE installed, then you can also find `windres` under `/usr/lib/mxe/
 There is an application [rsrc](https://github.com/akavel/rsrc), that can aid you in creating the syso file. It's been tested on Mac OSX to create the Windows syso file using the following flags, however therecipe doesn't offer support around this tool if you use it.
 
 ```
-rsrc -ico icon.ico -o icon_windows.syso -arch=amd64
+rsrc -ico icon.ico -o icon.syso -arch=amd64
 ```
 
 At this point, your project folder should look like this:
