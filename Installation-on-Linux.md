@@ -39,6 +39,9 @@ GO=go1.11.2.linux-amd64.tar.gz; echo 'export PATH=$PATH:/usr/local/go/bin' >> $H
 
 ```bash
 go get -u -v github.com/therecipe/qt/cmd/... && $(go env GOPATH)/bin/qtsetup test && $(go env GOPATH)/bin/qtsetup
+# if you qtsetup is not found, complie it manual
+# cd $GOPATH/src/github.com/therecipe/qt/cmd/qtsetup
+# go build && ./qtsetup test && ./qtsetup
 ```
 
 ##### If you just want to compile an application
