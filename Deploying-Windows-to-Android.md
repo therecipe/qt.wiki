@@ -28,10 +28,10 @@ You should find your deployed application inside the `deploy` subfolder.
 
 -	Install the \[[official version of Qt|Installation-on-Windows#official-version-with-android-support]]
 -	Download the Android SDK: https://dl.google.com/android/repository/sdk-tools-windows-4333796.zip
--	Extract the Android SDK to
+-	Extract the Android SDK tools to
 
 ```
-C:\android-sdk-windows\
+C:\android-sdk-windows\tools
 ```
 
 If you have to, you can also define a custom location with **ANDROID_SDK_DIR**

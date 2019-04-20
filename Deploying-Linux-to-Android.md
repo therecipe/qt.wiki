@@ -28,10 +28,10 @@ You should find your deployed application inside the `deploy` subfolder.
 
 -	Install the \[[official version of Qt|Installation-on-Linux#official-version-with-android-support]]
 -	Download the Android SDK: https://dl.google.com/android/repository/sdk-tools-linux-4333796.zip
--	Extract the Android SDK to
+-	Extract the Android SDK tools to
 
 ```
-$HOME/android-sdk-linux/
+$HOME/android-sdk-linux/tools
 ```
 
 If you have to, you can also define a custom location with **ANDROID_SDK_DIR**

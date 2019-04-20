@@ -3,22 +3,38 @@
 ##### If you want to install Go
 
 ```bash
-GO=go1.11.2.darwin-amd64.pkg; curl -sL https://dl.google.com/go/$GO -o $HOME/Downloads/$GO && sudo installer -pkg $HOME/Downloads/$GO -target / && rm $HOME/Downloads/$GO
+GO=go1.12.4.darwin-amd64.pkg; curl -sL https://dl.google.com/go/$GO -o $HOME/Downloads/$GO && sudo installer -pkg $HOME/Downloads/$GO -target / && rm $HOME/Downloads/$GO
 ```
 
 ##### If you want to install the binding
+
+###### In GOPATH mode
 
 ```bash
 xcode-select --install; go get -u -v github.com/therecipe/qt/cmd/... && $(go env GOPATH)/bin/qtsetup test && $(go env GOPATH)/bin/qtsetup
 ```
 
+###### In Module mode [(more info here, such as how to work around the GFW)](https://github.com/therecipe/qt/issues/755#issuecomment-455248057)
+
+```bash
+xcode-select --install; go get -u -v github.com/therecipe/qt/cmd/qtsetup && go get -u -v github.com/therecipe/qt/cmd/... && go mod vendor && cd ./vendor/github.com/therecipe && git clone https://github.com/therecipe/env_$(go env GOOS)_amd64_512.git && cd ../../.. && $(go env GOPATH)/bin/qtsetup test && $(go env GOPATH)/bin/qtsetup
+```
+
 ##### If you just want to compile an application
+
+###### In GOPATH mode
+
+(replace `github.com/therecipe/examples/...` with the project you want to compile)
 
 ```bash
 xcode-select --install; go get -u -v github.com/therecipe/qt/cmd/... && $(go env GOPATH)/bin/qtdeploy test desktop github.com/therecipe/examples/basic/widgets
 ```
 
-(replace `github.com/therecipe/examples/...` with the project you want to compile)
+###### In Module mode [(more info here, such as how to work around the GFW)](https://github.com/therecipe/qt/issues/755#issuecomment-455248057)
+
+```bash
+xcode-select --install; git clone https://github.com/therecipe/examples.git && cd ./examples && go mod download && go get -u -v github.com/therecipe/qt/cmd/qtdeploy && go get -u -v github.com/therecipe/qt/cmd/... && go mod vendor && cd ./vendor/github.com/therecipe && git clone https://github.com/therecipe/env_$(go env GOOS)_amd64_512.git && cd ../../.. && $(go env GOPATH)/bin/qtdeploy test desktop ./basic/widgets
+```
 
 ---
 
@@ -34,7 +50,7 @@ xcode-select --install; go get -u -v github.com/therecipe/qt/cmd/... && $(go env
 
 	-	**optional:** install the experimental webkit module: https://github.com/annulen/webkit/releases/download/qtwebkit-5.212.0-alpha2/qtwebkit-5.212.0_alpha2-qt59-darwin-x64.tar.xz, extract it's content inside `$HOME\Qt\5.12.0\clang_64` (or similar) and export **QT_WEBKIT=true**
 
--	Install Go: https://golang.org/doc/install?download=go1.11.2.darwin-amd64.pkg
+-	Install Go: https://golang.org/doc/install?download=go1.12.4.darwin-amd64.pkg
 
 -	Clone the repo: `go get -u -v -tags=no_env github.com/therecipe/qt/cmd/...`
 
@@ -50,7 +66,7 @@ xcode-select --install; go get -u -v github.com/therecipe/qt/cmd/... && $(go env
 
 -	Install Qt: `brew install qt`
 
--	Install Go: https://golang.org/doc/install?download=go1.11.2.darwin-amd64.pkg
+-	Install Go: https://golang.org/doc/install?download=go1.12.4.darwin-amd64.pkg
 
 -	Clone the repo: `go get -u -v -tags=no_env github.com/therecipe/qt/cmd/...`
 
@@ -72,7 +88,7 @@ xcode-select --install; go get -u -v github.com/therecipe/qt/cmd/... && $(go env
 
 	-	**optional:** install the experimental webkit module: `sudo port -b install qt5-qtwebkit` and export **QT_WEBKIT=true**
 
--	Install Go: https://golang.org/doc/install?download=go1.11.2.darwin-amd64.pkg
+-	Install Go: https://golang.org/doc/install?download=go1.12.4.darwin-amd64.pkg
 
 -	Clone the repo: `go get -u -v -tags=no_env github.com/therecipe/qt/cmd/...`
 
@@ -94,7 +110,7 @@ xcode-select --install; go get -u -v github.com/therecipe/qt/cmd/... && $(go env
 
 	-	**optional:** install the experimental webkit module: `nix-env -i qtwebkit`
 
--	Install Go: https://golang.org/doc/install?download=go1.11.2.darwin-amd64.pkg
+-	Install Go: https://golang.org/doc/install?download=go1.12.4.darwin-amd64.pkg
 
 -	Clone the repo: `go get -u -v -tags=no_env github.com/therecipe/qt/cmd/...`
 
