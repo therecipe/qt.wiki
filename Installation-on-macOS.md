@@ -17,7 +17,7 @@ xcode-select --install; go get -u -v github.com/therecipe/qt/cmd/... && $(go env
 ###### In Module mode [(more info here, such as how to work around the GFW)](https://github.com/therecipe/qt/issues/755#issuecomment-455248057)
 
 ```bash
-xcode-select --install; go get -u -v github.com/therecipe/qt/cmd/qtsetup && go get -u -v github.com/therecipe/qt/cmd/... && go mod vendor && cd ./vendor/github.com/therecipe && git clone https://github.com/therecipe/env_$(go env GOOS)_amd64_512.git && cd ../../.. && $(go env GOPATH)/bin/qtsetup test && $(go env GOPATH)/bin/qtsetup
+xcode-select --install; go get -u -v github.com/therecipe/qt/cmd/qtsetup && go get -u -v github.com/therecipe/qt/cmd/... && go mod vendor && cd ./vendor/github.com/therecipe && git clone https://github.com/therecipe/env_$(go env GOOS)_amd64_512.git && cd ../../.. && $(go env GOPATH)/bin/qtsetup prep && $(go env GOPATH)/bin/qtsetup check && $(go env GOPATH)/bin/qtsetup generate && $(go env GOPATH)/bin/qtsetup install
 ```
 
 ##### If you just want to compile an application
