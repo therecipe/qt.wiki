@@ -44,6 +44,8 @@ git clone https://github.com/therecipe/examples.git && cd ./examples && go mod d
 
 	-	*please install the MinGW builds of Qt, the MSVC builds aren't supported yet*
 
+	-	**optional:** if you choose any other version than 5.12.0, then please export your version with **QT_VERSION**
+
 	-	online installer: https://download.qt.io/official_releases/online_installers/qt-unified-windows-x86-online.exe
 
 	-	offline installer: https://download.qt.io/official_releases/qt/5.12/5.12.0/qt-opensource-windows-x86-5.12.0.exe

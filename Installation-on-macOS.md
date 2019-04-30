@@ -44,6 +44,8 @@ xcode-select --install; git clone https://github.com/therecipe/examples.git && c
 
 -	Install Qt; you can also define a custom location with **QT_DIR**
 
+	-	**optional:** if you choose any other version than 5.12.0, then please export your version with **QT_VERSION**
+
 	-	online installer: https://download.qt.io/official_releases/online_installers/qt-unified-mac-x64-online.dmg
 
 	-	offline installer: https://download.qt.io/official_releases/qt/5.12/5.12.0/qt-opensource-mac-x64-5.12.0.dmg
