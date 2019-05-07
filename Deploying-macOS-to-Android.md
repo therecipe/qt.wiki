@@ -51,7 +51,7 @@ $HOME
 
 If you have to, you can also define a custom location with **ANDROID_NDK_DIR**
 
--	Install the Java Development Kit: https://download.java.net/java/jdk8u192/archive/b04/binaries/jdk-8u192-ea-bin-b04-macosx-x86_64-01_aug_2018.dmg; If you have to, you can also define a custom location with **JDK_DIR**
+-	Install the Java Development Kit: https://adoptopenjdk.net/index.html?variant=openjdk8; If you have to, you can also define a custom location with **JDK_DIR**
 
 -	If you haven't already, run the setup for android
 

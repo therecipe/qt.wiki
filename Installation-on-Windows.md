@@ -17,7 +17,7 @@ go get -u -v github.com/therecipe/qt/cmd/... && for /f %v in ('go env GOPATH') d
 ###### In Module mode [(more info here, such as how to work around the GFW)](https://github.com/therecipe/qt/issues/755#issuecomment-455248057)
 
 ```powershell
-go get -u -v github.com/therecipe/qt/cmd/qtsetup && go get -u -v github.com/therecipe/qt/cmd/... && go mod vendor && cd ./vendor/github.com/therecipe && git clone https://github.com/therecipe/env_windows_amd64_512.git && cd ../../.. && for /f %v in ('go env GOPATH') do %v\bin\qtsetup prep && %v\bin\qtsetup check && %v\bin\qtsetup generate && %v\bin\qtsetup install
+go get -u -v github.com/therecipe/qt/cmd/qtsetup && go get -u -v github.com/therecipe/qt/cmd/... && go mod vendor && cd ./vendor/github.com/therecipe && git clone https://github.com/therecipe/env_windows_amd64_512.git && cd ../../.. && for /f %v in ('go env GOPATH') do %v\bin\qtsetup -test=false
 ```
 
 ##### If you just want to compile an application
