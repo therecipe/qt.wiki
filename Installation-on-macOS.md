@@ -17,7 +17,7 @@ xcode-select --install; go get -u -v github.com/therecipe/qt/cmd/... && $(go env
 ###### In Module mode [(more info here, such as how to work around the GFW)](https://github.com/therecipe/qt/issues/755#issuecomment-455248057)
 
 ```bash
-xcode-select --install; go get -u -v github.com/therecipe/qt/cmd/qtsetup && go get -u -v github.com/therecipe/qt/cmd/... && go mod vendor && cd ./vendor/github.com/therecipe && git clone https://github.com/therecipe/env_$(go env GOOS)_amd64_512.git && cd ../../.. && $(go env GOPATH)/bin/qtsetup -test=false
+xcode-select --install; go get -u -v github.com/therecipe/qt/cmd/qtsetup && go get -u -v github.com/therecipe/qt/cmd/... && go mod vendor && git clone https://github.com/therecipe/env_$(go env GOOS)_amd64_512.git vendor/github.com/therecipe/env_darwin_amd64_512 && qtsetup -test=false
 ```
 
 ##### If you just want to compile an application
@@ -33,7 +33,7 @@ xcode-select --install; go get -u -v github.com/therecipe/qt/cmd/... && $(go env
 ###### In Module mode [(more info here, such as how to work around the GFW)](https://github.com/therecipe/qt/issues/755#issuecomment-455248057)
 
 ```bash
-xcode-select --install; git clone https://github.com/therecipe/examples.git && cd ./examples && go mod download && go get -u -v github.com/therecipe/qt/cmd/qtdeploy && go get -u -v github.com/therecipe/qt/cmd/... && go mod vendor && cd ./vendor/github.com/therecipe && git clone https://github.com/therecipe/env_$(go env GOOS)_amd64_512.git && cd ../../.. && $(go env GOPATH)/bin/qtdeploy test desktop ./basic/widgets
+xcode-select --install; git clone https://github.com/therecipe/examples.git && cd ./examples && go mod download && go get -u -v github.com/therecipe/qt/cmd/qtdeploy && go get -u -v github.com/therecipe/qt/cmd/... && go mod vendor && git clone https://github.com/therecipe/env_$(go env GOOS)_amd64_512.git vendor/github.com/therecipe/env_darwin_amd64_512 && $(go env GOPATH)/bin/qtdeploy test desktop ./basic/widgets
 ```
 
 ---
