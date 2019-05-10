@@ -11,13 +11,13 @@ https://golang.org/doc/install?download=go1.12.4.windows-amd64.msi
 ###### In GOPATH mode
 
 ```powershell
-go get -u -v github.com/therecipe/qt/cmd/... && for /f %v in ('go env GOPATH') do %v\bin\qtsetup test && %v\bin\qtsetup
+go get -u -v github.com/therecipe/qt/cmd/... && for /f %v in ('go env GOPATH') do %v\bin\qtsetup test && %v\bin\qtsetup -test=false
 ```
 
 ###### In Module mode [(more info here, such as how to work around the GFW)](https://github.com/therecipe/qt/issues/755#issuecomment-455248057)
 
 ```powershell
-go get -u -v github.com/therecipe/qt/cmd/qtsetup && go get -u -v github.com/therecipe/qt/cmd/... && go mod vendor && cd ./vendor/github.com/therecipe && git clone https://github.com/therecipe/env_windows_amd64_512.git && cd ../../.. && for /f %v in ('go env GOPATH') do %v\bin\qtsetup -test=false
+go get -u -v github.com/therecipe/qt/cmd/qtsetup && go get -u -v github.com/therecipe/qt/cmd/... && go mod vendor && git clone https://github.com/therecipe/env_windows_amd64_512.git vendor/github.com/therecipe/env_windows_amd64_512 && for /f %v in ('go env GOPATH') do %v\bin\qtsetup -test=false
 ```
 
 ##### If you just want to compile an application
@@ -33,7 +33,7 @@ go get -u -v github.com/therecipe/qt/cmd/... && for /f %v in ('go env GOPATH') d
 ###### In Module mode [(more info here, such as how to work around the GFW)](https://github.com/therecipe/qt/issues/755#issuecomment-455248057)
 
 ```powershell
-git clone https://github.com/therecipe/examples.git && cd ./examples && go mod download && go get -u -v github.com/therecipe/qt/cmd/qtdeploy && go get -u -v github.com/therecipe/qt/cmd/... && go mod vendor && cd ./vendor/github.com/therecipe && git clone https://github.com/therecipe/env_windows_amd64_512.git && cd ../../.. && for /f %v in ('go env GOPATH') do %v\bin\qtdeploy test desktop ./basic/widgets
+git clone https://github.com/therecipe/examples.git && cd ./examples && go mod download && go get -u -v github.com/therecipe/qt/cmd/qtdeploy && go get -u -v github.com/therecipe/qt/cmd/... && go mod vendor && git clone https://github.com/therecipe/env_windows_amd64_512.git vendor/github.com/therecipe/env_windows_amd64_512 && for /f %v in ('go env GOPATH') do %v\bin\qtdeploy test desktop ./basic/widgets
 ```
 
 ---
