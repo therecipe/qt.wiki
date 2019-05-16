@@ -93,8 +93,9 @@ Your applications won't run on a different distro than the one you used to deplo
 
 -	Install the Qt5 dev packages through your systems package manager and export **QT_PKG_CONFIG=true**. (You will need to install the `html/doc` packages containing the `*.index` files as well.)
 
-	-	Debian/Ubuntu: `sudo apt-get -y install libqt*5-dev qt*5-dev qt*5-doc-html`
-	-	Arch Linux: `sudo pacman -S --noconfirm --needed qt5`
+	-	Debian/Ubuntu: `sudo apt-get --no-install-recommends install libqt*5-dev qt*5-dev qml-module-qtquick-* qt*5-doc-html`
+	-	Arch Linux: `sudo pacman -S --needed qt5`
+	-	openSUSE: `sudo zypper install --no-recommends libqt5-qt*-devel`
 	-	(TODO: list commands for the most common linux distros)
 
 -	Install Go: https://golang.org/doc/install?download=go1.12.4.linux-amd64.tar.gz
