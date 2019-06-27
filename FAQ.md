@@ -64,7 +64,7 @@ Go 1.8+ must be installed on your system. You also need 2.5 GB free RAM (which o
 This binding is already tested and confirmed works with Qt 5.6 onwards.
 
 ### How to debug or profiling QML applications ?
-
+- Install an [official Qt version](https://github.com/therecipe/qt/wiki/Installation-on-Windows#official-version-with-android-support).
 - Export environment variable `QT_DEBUG_QML=true`.
 - Run normal `qtdeploy` (`-fast`, `go build` and `go run` won't work).
 - Manually start the created binary with flag `-qmljsdebugger=port:8080,block`.
