@@ -26,15 +26,15 @@ You should find your deployed application inside the `deploy` subfolder.
 
 ### Regular deployment
 
--	Install the \[[official version of Qt (<= 5.7.x)|Installation-on-Windows#official-version-with-android-support]]
+-	Install the \[[official version of Qt (<= 5.7.x)|Installation-on-Windows#official-version-with-android-support]] (https://download.qt.io/archive/qt/)
 
 -	Export the environment variable `QT_VERSION=5.7.x`
 
--	Install VirtualBox: https://download.virtualbox.org/virtualbox/5.2.18/VirtualBox-5.2.18-124319-Win.exe
+-	Install VirtualBox: https://download.virtualbox.org/virtualbox/6.0.8/VirtualBox-6.0.8-130520-Win.exe
 
 If you have to, you can also define a custom location with **VIRTUALBOX_DIR**
 
--	Install the SailfishOS SDK: https://releases.sailfishos.org/sdk/installers/1807/SailfishOSSDK-Beta-1807-Qt5-windows-offline.exe
+-	Install the SailfishOS SDK: https://releases.sailfishos.org/sdk/installers/2.1.1/SailfishSDK-2.1.1-windows-offline.exe
 
 If you have to, you can also define a custom location with **SAILFISH_DIR**
 

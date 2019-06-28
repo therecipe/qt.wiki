@@ -14,9 +14,9 @@ You usually won't need to override these, only if you install Qt in a custom loc
 
 | Variable   | Default                           | Type   | Note                                                                                                          |
 |:----------:|:---------------------------------:|:------:|:-------------------------------------------------------------------------------------------------------------:|
-|   QT_DIR   | $HOME/Qt(5.12.0) or C:\Qt(5.12.0) | string |  should point to the root dir of your Qt installation; can also be temporary set by using the `-qt_dir` flag  |
-| QT_VERSION |              5.12.0               | string | can be used to link against a specific Qt version; can also be temporary set by using the `-qt_version` flag  |
-|   QT_API   |              5.12.0               | string | can be used to generate code for a specific Qt version; can also be temporary set by using the `-qt_api` flag |
+|   QT_DIR   | $HOME/Qt(5.13.0) or C:\Qt(5.13.0) | string |  should point to the root dir of your Qt installation; can also be temporary set by using the `-qt_dir` flag  |
+| QT_VERSION |              5.13.0               | string | can be used to link against a specific Qt version; can also be temporary set by using the `-qt_version` flag  |
+|   QT_API   |              5.13.0               | string | can be used to generate code for a specific Qt version; can also be temporary set by using the `-qt_api` flag |
 
 #### Special purpose environment variables
 

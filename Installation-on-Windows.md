@@ -2,7 +2,7 @@
 
 ##### If you want to install Go
 
-https://golang.org/doc/install?download=go1.12.4.windows-amd64.msi
+https://golang.org/doc/install?download=go1.12.6.windows-amd64.msi
 
 ##### If you want to install the binding
 
@@ -44,15 +44,15 @@ git clone https://github.com/therecipe/examples.git && cd ./examples && go mod d
 
 	-	*please install the MinGW builds of Qt, the MSVC builds aren't supported yet*
 
-	-	**optional:** if you choose any other version than 5.12.0, then please export your version with **QT_VERSION**
+	-	**optional:** if you choose any other version than 5.13.0, then please export your version with **QT_VERSION**
 
 	-	online installer: https://download.qt.io/official_releases/online_installers/qt-unified-windows-x86-online.exe
 
-	-	offline installer: https://download.qt.io/official_releases/qt/5.12/5.12.0/qt-opensource-windows-x86-5.12.0.exe
+	-	offline installer: https://download.qt.io/official_releases/qt/5.13/5.13.0/qt-opensource-windows-x86-5.13.0.exe
 
 	-	**optional (only working with Qt <= 5.11.x or 32 bit builds):** install the experimental webkit module: https://github.com/annulen/webkit/releases/download/qtwebkit-5.212.0-alpha2/qtwebkit-5.212.0_alpha2-qt59-mingw530-x86.zip, extract it's content inside `C:\Qt\5.11.2\mingw53_32` (or similar) and export **QT_WEBKIT=true**
 
--	Install Go: https://golang.org/doc/install?download=go1.12.4.windows-amd64.msi
+-	Install Go: https://golang.org/doc/install?download=go1.12.6.windows-amd64.msi
 
 -	Clone the repo: `go get -u -v -tags=no_env github.com/therecipe/qt/cmd/...`
 
@@ -92,7 +92,7 @@ git clone https://github.com/therecipe/examples.git && cd ./examples && go mod d
 
 -	Export **QT_MSYS2_STATIC=true** if you want to deploy statically linked applications
 
--	Install Go: https://golang.org/doc/install?download=go1.12.4.windows-amd64.msi
+-	Install Go: https://golang.org/doc/install?download=go1.12.6.windows-amd64.msi
 
 -	Clone the repo: `go get -u -v -tags=no_env github.com/therecipe/qt/cmd/...`
 

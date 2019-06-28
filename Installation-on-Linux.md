@@ -32,7 +32,7 @@
 ##### If you want to install Go
 
 ```bash
-GO=go1.12.4.linux-amd64.tar.gz; echo 'export PATH=$PATH:/usr/local/go/bin' >> $HOME/.profile; source $HOME/.profile; curl -sL https://dl.google.com/go/$GO | sudo tar -xz -C /usr/local
+GO=go1.12.6.linux-amd64.tar.gz; echo 'export PATH=$PATH:/usr/local/go/bin' >> $HOME/.profile; source $HOME/.profile; curl -sL https://dl.google.com/go/$GO | sudo tar -xz -C /usr/local
 ```
 
 ##### If you want to install the binding
@@ -71,15 +71,15 @@ git clone https://github.com/therecipe/examples.git && cd ./examples && go mod d
 
 -	Install Qt; you can also define a custom location with **QT_DIR**
 
-	-	**optional:** if you choose any other version than 5.12.0, then please export your version with **QT_VERSION**
+	-	**optional:** if you choose any other version than 5.13.0, then please export your version with **QT_VERSION**
 
 	-	online installer: https://download.qt.io/official_releases/online_installers/qt-unified-linux-x64-online.run
 
-	-	offline installer: https://download.qt.io/official_releases/qt/5.12/5.12.0/qt-opensource-linux-x64-5.12.0.run
+	-	offline installer: https://download.qt.io/official_releases/qt/5.13/5.13.0/qt-opensource-linux-x64-5.13.0.run
 
-	-	**optional:** install the experimental webkit module: https://github.com/annulen/webkit/releases/download/qtwebkit-5.212.0-alpha2/qtwebkit-5.212.0_alpha2-qt59-linux-x64.tar.xz, extract it's content inside `$HOME\Qt\5.12.0\gcc_64` (or similar) and export **QT_WEBKIT=true**
+	-	**optional:** install the experimental webkit module: https://github.com/annulen/webkit/releases/download/qtwebkit-5.212.0-alpha2/qtwebkit-5.212.0_alpha2-qt59-linux-x64.tar.xz, extract it's content inside `$HOME\Qt\5.13.0\gcc_64` (or similar) and export **QT_WEBKIT=true**
 
--	Install Go: https://golang.org/doc/install?download=go1.12.4.linux-amd64.tar.gz
+-	Install Go: https://golang.org/doc/install?download=go1.12.6.linux-amd64.tar.gz
 
 -	Clone the repo: `go get -u -v -tags=no_env github.com/therecipe/qt/cmd/...`
 
@@ -98,7 +98,7 @@ Your applications won't run on a different distro than the one you used to deplo
 	-	openSUSE: `sudo zypper install --no-recommends libqt5-qt*-devel`
 	-	(TODO: list commands for the most common linux distros)
 
--	Install Go: https://golang.org/doc/install?download=go1.12.4.linux-amd64.tar.gz
+-	Install Go: https://golang.org/doc/install?download=go1.12.6.linux-amd64.tar.gz
 
 -	Clone the repo: `go get -u -v -tags=no_env github.com/therecipe/qt/cmd/...`
 

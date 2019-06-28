@@ -26,15 +26,15 @@ You should find your deployed application inside the `deploy` subfolder.
 
 ### Regular deployment
 
--	Install the \[[official version of Qt (<= 5.7.x)|Installation-on-macOS#official-version-with-iosandroid-supports]]
+-	Install the \[[official version of Qt (<= 5.7.x)|Installation-on-macOS#official-version-with-iosandroid-supports]] (https://download.qt.io/archive/qt/)
 
 -	Export the environment variable `QT_VERSION=5.7.x`
 
--	Install VirtualBox: https://download.virtualbox.org/virtualbox/5.2.18/VirtualBox-5.2.18-124319-OSX.dmg
+-	Install VirtualBox: https://download.virtualbox.org/virtualbox/6.0.8/VirtualBox-6.0.8-130520-OSX.dmg
 
 If you have to, you can also define a custom location with **VIRTUALBOX_DIR**
 
--	Install the SailfishOS SDK: https://releases.sailfishos.org/sdk/installers/1807/SailfishOSSDK-Beta-1807-Qt5-mac-offline.dmg
+-	Install the SailfishOS SDK: https://releases.sailfishos.org/sdk/installers/2.1.1/SailfishSDK-2.1.1-mac-offline.dmg
 
 If you have to, you can also define a custom location with **SAILFISH_DIR**
 

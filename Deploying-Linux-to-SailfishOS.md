@@ -26,7 +26,7 @@ You should find your deployed application inside the `deploy` subfolder.
 
 ### Regular deployment
 
--	Install the \[[official version of Qt (<= 5.7.x)|Installation-on-Linux#official-version-with-android-support]]
+-	Install the \[[official version of Qt (<= 5.7.x)|Installation-on-Linux#official-version-with-android-support]] (https://download.qt.io/archive/qt/)
 
 -	Export the environment variable `QT_VERSION=5.7.x`
 
@@ -34,7 +34,7 @@ You should find your deployed application inside the `deploy` subfolder.
 
 If you have to, you can also define a custom location with **VIRTUALBOX_DIR**
 
--	Install the SailfishOS SDK: https://releases.sailfishos.org/sdk/installers/1807/SailfishOSSDK-Beta-1807-Qt5-linux-64-offline.run
+-	Install the SailfishOS SDK: https://releases.sailfishos.org/sdk/installers/2.1.1/SailfishSDK-2.1.1-linux64-offline.run
 
 If you have to, you can also define a custom location with **SAILFISH_DIR**
 
