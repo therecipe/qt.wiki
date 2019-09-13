@@ -75,7 +75,7 @@ You should find your deployed application inside the `deploy` subfolder.
 
 #### Signing your application
 
-If you want to have your `*.apk` signed automatically, then you just need to create an `jks_alias`, `jks_pass` and an `project_name.jks` inside the `android` or `android-emulator` subfolder of your project's root directory
+If you want to have your `*.apk` signed automatically, then you just need to create an `jks_alias`, `jks_pass` and an `project_name.jks` inside the `android` or `android-emulator` subfolder of your project's root directory.
 
 ```
 project_name
@@ -86,8 +86,8 @@ project_name
 └── android-emulator -> ./android/
 ```
 
-`qtdeploy` will then automatically sign your `*.apk` with the provided keystore using the credentials from within `jks_alias` and `jks_pass`
+`qtdeploy` will then automatically build in release mode and sign your `*.apk` with the provided keystore using the credentials from within `jks_alias` and `jks_pass`
 
-You can find more infos about app signing and how to create a `*.jks` keystore [here](https://developer.android.com/studio/publish/app-signing#signing-manually)
+You can find more info about app signing and how to create a `*.jks` keystore [here](https://developer.android.com/studio/publish/app-signing#signing-manually)
 
 You can also find a working example [here](https://github.com/therecipe/examples/tree/master/deploy/android)
