@@ -86,8 +86,8 @@ project_name
 └── android-emulator -> ./android/
 ```
 
-`qtdeploy` will then automatically sign your `*.apk` with the provided keystore using the credentials from within `jks_alias` and `jks_pass`
+`qtdeploy` will then automatically build in release mode and sign your `*.apk` with the provided keystore using the credentials from within `jks_alias` and `jks_pass`
 
-You can find more infos about app signing and how to create a `*.jks` keystore [here](https://developer.android.com/studio/publish/app-signing#signing-manually)
+You can find more info about app signing and how to create a `*.jks` keystore [here](https://developer.android.com/studio/publish/app-signing#signing-manually)
 
 You can also find a working example [here](https://github.com/therecipe/examples/tree/master/deploy/android)
