@@ -42,7 +42,7 @@ git clone https://github.com/therecipe/examples.git && cd ./examples && go mod d
 
 -	Install Qt; you can also define a custom location with **QT_DIR**
 
-	-	*please install the MinGW build of Qt*
+	-	*please install the MinGW built of Qt*
 
 	-	**optional:** if you choose any other version than 5.13.0, then please export your version with **QT_VERSION**
 
@@ -68,7 +68,7 @@ git clone https://github.com/therecipe/examples.git && cd ./examples && go mod d
 
 -	Install Qt; you can also define a custom location with **QT_DIR**
 
-	-	*please install the 64 bit MSVC 2017 build of Qt, as well as the 64 bit MinGW Toolchain from "Developer and Designer Tools"*
+	-	*please install the 64 bit MSVC 2017 built of Qt, as well as the 64 bit MinGW Toolchain from the "Developer and Designer Tools" section*
 
 	-	**optional:** if you choose any other version than 5.13.0, then please export your version with **QT_VERSION**
 
@@ -79,8 +79,6 @@ git clone https://github.com/therecipe/examples.git && cd ./examples && go mod d
 -	Install Go: https://golang.org/doc/install?download=go1.12.9.windows-amd64.msi
 
 -	Clone the repo: `go get -u -v -tags=no_env github.com/therecipe/qt/cmd/...`
-
--	Export **QT_MSVC=true**
 
 -	Build a custom Go version
 
@@ -101,6 +99,10 @@ git clone https://github.com/therecipe/examples.git && cd ./examples && go mod d
 		-	set **GOROOT** and update your **PATH** to point to the new `%GOROOT%/bin` dir
 
 	-	Running `go version` should now give you `go version devel +6741b7009d ...`
+
+-	Install the MSVC 2017 "Visual C++-Buildtools" Workload: https://aka.ms/vs/15/release/vs_buildtools.exe
+
+-	Export **QT_MSVC=true**
 
 -	Run the setup: `%GOPATH%\bin\qtsetup.exe`
 
