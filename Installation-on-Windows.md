@@ -14,7 +14,7 @@ https://golang.org/doc/install?download=go1.12.9.windows-amd64.msi
 go get -u -v github.com/therecipe/qt/cmd/... && for /f %v in ('go env GOPATH') do %v\bin\qtsetup test && %v\bin\qtsetup -test=false
 ```
 
-###### In Module mode [(more info here, such as how to work around the GFW)](https://github.com/therecipe/qt/issues/755#issuecomment-455248057)
+###### In Module (per project) mode [(more info here, such as how to work around the GFW)](https://github.com/therecipe/qt/issues/755#issuecomment-455248057)
 
 ```powershell
 go get -u -v github.com/therecipe/qt/cmd/qtsetup && go get -u -v github.com/therecipe/qt/cmd/... && go mod vendor && git clone https://github.com/therecipe/env_windows_amd64_513.git vendor/github.com/therecipe/env_windows_amd64_513 && for /f %v in ('go env GOPATH') do %v\bin\qtsetup -test=false
@@ -30,7 +30,7 @@ go get -u -v github.com/therecipe/qt/cmd/qtsetup && go get -u -v github.com/ther
 go get -u -v github.com/therecipe/qt/cmd/... && for /f %v in ('go env GOPATH') do %v\bin\qtdeploy test desktop github.com/therecipe/examples/basic/widgets
 ```
 
-###### In Module mode [(more info here, such as how to work around the GFW)](https://github.com/therecipe/qt/issues/755#issuecomment-455248057)
+###### In Module (per project) mode [(more info here, such as how to work around the GFW)](https://github.com/therecipe/qt/issues/755#issuecomment-455248057)
 
 ```powershell
 git clone https://github.com/therecipe/examples.git && cd ./examples && go mod download && go get -u -v github.com/therecipe/qt/cmd/qtdeploy && go get -u -v github.com/therecipe/qt/cmd/... && go mod vendor && git clone https://github.com/therecipe/env_windows_amd64_513.git vendor/github.com/therecipe/env_windows_amd64_513 && for /f %v in ('go env GOPATH') do %v\bin\qtdeploy test desktop ./basic/widgets
@@ -42,7 +42,7 @@ git clone https://github.com/therecipe/examples.git && cd ./examples && go mod d
 
 -	Install Qt; you can also define a custom location with **QT_DIR**
 
-	-	*please install the MinGW builds of Qt, the MSVC builds aren't supported yet*
+	-	*please install the MinGW build of Qt*
 
 	-	**optional:** if you choose any other version than 5.13.0, then please export your version with **QT_VERSION**
 
@@ -61,6 +61,50 @@ git clone https://github.com/therecipe/examples.git && cd ./examples && go mod d
 -	Run the setup: `%GOPATH%\bin\qtsetup.exe`
 
 -	Use the MinGW shell (`%GOPATH%\bin\qtenv.bat`) if you want to `go run` or `go build` your applications; **optional:** run `setx PATH "%PATH%"` inside the shell once to make `go run` or `go build` work from within your default CMD or PS as well
+
+---
+
+### Official version (with WebEngine/WebView support)
+
+-	Install Qt; you can also define a custom location with **QT_DIR**
+
+	-	*please install the 64 bit MSVC 2017 build of Qt, as well as the 64 bit MinGW Toolchain from "Developer and Designer Tools"*
+
+	-	**optional:** if you choose any other version than 5.13.0, then please export your version with **QT_VERSION**
+
+	-	online installer: https://download.qt.io/official_releases/online_installers/qt-unified-windows-x86-online.exe
+
+	-	offline installer: https://download.qt.io/official_releases/qt/5.13/5.13.0/qt-opensource-windows-x86-5.13.0.exe
+
+-	Install Go: https://golang.org/doc/install?download=go1.12.9.windows-amd64.msi
+
+-	Clone the repo: `go get -u -v -tags=no_env github.com/therecipe/qt/cmd/...`
+
+-	Export **QT_MSVC=true**
+
+-	Build a custom Go version
+
+	-	Clone Go: `git clone https://github.com/golang/go.git`
+
+	-	Setup the build env: `set CGO_ENABLED=0`, `set GOROOT_BOOTSTRAP=%GOROOT%`, `set GOROOT_FINAL=%GOROOT%`
+
+	-	Checkout the changes: `cd go && git fetch "https://go.googlesource.com/go" refs/changes/46/133946/5 && git checkout FETCH_HEAD`
+
+	-	Build Go: `cd src && make.bat`
+
+	-	Replace the old Go installation with the custom one:
+
+		-	`cd ../../ && rm -r %GOROOT_BOOTSTRAP% && mv go %GOROOT_FINAL%`  
+
+		or
+
+		-	set **GOROOT** and update your **PATH** to point to the new `%GOROOT%/bin` dir
+
+	-	Running `go version` should now give you `go version devel +6741b7009d ...`
+
+-	Run the setup: `%GOPATH%\bin\qtsetup.exe`
+
+-	Use qtdeploy to build and/or deploy your application
 
 ---
 

@@ -3,7 +3,6 @@ Check this list for a problem that you have encountered:
 * [Why is the deploying process using `qtdeploy` so slow ?](#why-is-the-deploying-process-using-qtdeploy-so-slow-)
 * [Why are my `uint64` values not correct when using them in QML ?](#why-are-my-uint64-values-not-correct-when-using-them-in-qml-)
 * [Why my app doesn't look native in Linux ?](#why-my-app-doesnt-look-native-in-linux-)
-* [Why `webengine` and `webview` are not working ?](#why-webengine-and-webview-are-not-working-)
 
 ### Why is the initial setup using `qtsetup` so slow ?
 
@@ -34,7 +33,3 @@ With that said, you have three choice :
 The downside is your app will only work with systems that use same or compatible version of Qt with your system, and has same distro with you. For example, if you run `qtdeploy` in Arch Linux with Qt 5.9.1, then your app might not work or style correctly in Ubuntu with Qt 5.8.0.
 
 For more details, you can follow this [issue](https://github.com/therecipe/qt/issues/306).
-
-### Why `webengine` and `webview` are not working ?
-
-Currently `webengine` and `webview` are not working for Windows. The problem is these packages can't be compiled with the `mingw` version of `gcc` (or the cross compiler). They are currently only supported by the `msvc`, and that one wasn't supported by Go (though it might be supported later in Go 1.9). So, for Windows the only real option currently is using [`webkit`](https://github.com/annulen/webkit). You can find the instruction how to get it working [[here|Installing QtWebKit Module]].
