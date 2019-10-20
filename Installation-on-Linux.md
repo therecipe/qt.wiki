@@ -46,7 +46,7 @@ go get -u -v github.com/therecipe/qt/cmd/... && $(go env GOPATH)/bin/qtsetup tes
 ###### In Module (per project) mode [(more info here, such as how to work around the GFW)](https://github.com/therecipe/qt/issues/755#issuecomment-455248057)
 
 ```bash
-go get -u -v github.com/therecipe/qt/cmd/qtsetup && go get -u -v github.com/therecipe/qt/cmd/... && go mod vendor && git clone https://github.com/therecipe/env_linux_amd64_513.git vendor/github.com/therecipe/env_linux_amd64_513 && $(go env GOPATH)/bin/qtsetup -test=false
+go get -u -v github.com/therecipe/qt/cmd/qtsetup && go get -u -v github.com/therecipe/qt/cmd/... && go mod vendor && git clone https://github.com/therecipe/env_linux_amd64_513.git vendor/github.com/therecipe/env_linux_amd64_513 && $(go env GOPATH)/bin/qtsetup
 ```
 
 ##### If you just want to compile an application
@@ -62,7 +62,7 @@ go get -u -v github.com/therecipe/qt/cmd/... && $(go env GOPATH)/bin/qtdeploy te
 ###### In Module (per project) mode [(more info here, such as how to work around the GFW)](https://github.com/therecipe/qt/issues/755#issuecomment-455248057)
 
 ```bash
-git clone https://github.com/therecipe/examples.git && cd ./examples && go mod download && go get -u -v github.com/therecipe/qt/cmd/qtdeploy && go get -u -v github.com/therecipe/qt/cmd/... && go mod vendor && git clone https://github.com/therecipe/env_linux_amd64_513.git vendor/github.com/therecipe/env_linux_amd64_513 && $(go env GOPATH)/bin/qtdeploy test desktop ./basic/widgets
+git clone https://github.com/therecipe/examples.git && cd ./examples && go mod download && go install github.com/therecipe/qt/cmd/... && go mod vendor && git clone https://github.com/therecipe/env_linux_amd64_513.git vendor/github.com/therecipe/env_linux_amd64_513 && $(go env GOPATH)/bin/qtdeploy test desktop ./basic/widgets
 ```
 
 ---
@@ -93,10 +93,10 @@ Your applications won't run on a different distro than the one you used to deplo
 
 -	Install the Qt5 dev packages through your systems package manager and export **QT_PKG_CONFIG=true**. (You will need to install the `html/doc` packages containing the `*.index` files as well.)
 
-	-	Debian/Ubuntu: `sudo apt-get --no-install-recommends install libqt*5-dev qt*5-dev qml-module-qtquick-* qt*5-doc-html`
-	-	Arch Linux: `sudo pacman -S --needed qt5`
-	-	openSUSE: `sudo zypper install --no-recommends libqt5-qt*-devel`
-	-	(TODO: list commands for the most common linux distros)
+	-	Debian/Ubuntu (apt-get): `sudo apt-get --no-install-recommends install libqt*5-dev qt*5-dev qml-module-qtquick-* qt*5-doc-html`
+	-	Fedora/RHEL/CentOS (yum): `sudo yum install qt5-* qt5-*-doc`
+	-	openSUSE (zypper): `sudo zypper install --no-recommends libqt5-qt*-devel`
+	-	Arch Linux (pacman): `sudo pacman -S --needed qt5`
 
 -	Install Go: https://golang.org/doc/install?download=go1.12.9.linux-amd64.tar.gz
 
