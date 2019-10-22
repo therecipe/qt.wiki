@@ -8,32 +8,36 @@ https://golang.org/doc/install?download=go1.12.9.windows-amd64.msi
 
 -	After the setup, use the MinGW shell (`%GOPATH%\bin\qtenv.bat`) if you want to `go run` or `go build` your applications; **optional:** run `setx PATH "%PATH%"` inside the shell once to make `go run` or `go build` work from within your default CMD or PS as well
 
-###### In GOPATH mode
+###### In GOPATH (global installation) mode
 
 ```powershell
-go get -u -v github.com/therecipe/qt/cmd/... && for /f %v in ('go env GOPATH') do %v\bin\qtsetup test && %v\bin\qtsetup -test=false
+set GO111MODULE=off
+go get -v github.com/therecipe/qt/cmd/... && for /f %v in ('go env GOPATH') do %v\bin\qtsetup test && %v\bin\qtsetup -test=false
 ```
 
-###### In Module (per project) mode [(more info here, such as how to work around the GFW)](https://github.com/therecipe/qt/issues/755#issuecomment-455248057)
+###### In Module (per project) mode (to work around the GFW you can use a proxy like this: `GOPROXY=https://goproxy.io`)
 
 ```powershell
-go get -u -v github.com/therecipe/qt/cmd/qtsetup && go get -u -v github.com/therecipe/qt/cmd/... && go mod vendor && git clone https://github.com/therecipe/env_windows_amd64_513.git vendor/github.com/therecipe/env_windows_amd64_513 && for /f %v in ('go env GOPATH') do %v\bin\qtsetup
+set GO111MODULE=on
+go get -v github.com/therecipe/qt && go install -v -tags=no_env github.com/therecipe/qt/cmd/... && go mod vendor && git clone https://github.com/therecipe/env_windows_amd64_513.git vendor/github.com/therecipe/env_windows_amd64_513 && for /f %v in ('go env GOPATH') do %v\bin\qtsetup
 ```
 
 ##### If you just want to compile an application
 
-###### In GOPATH mode
+###### In GOPATH (global installation) mode
 
 (replace `github.com/therecipe/examples/...` with the project you want to compile)
 
 ```powershell
-go get -u -v github.com/therecipe/qt/cmd/... && for /f %v in ('go env GOPATH') do %v\bin\qtdeploy test desktop github.com/therecipe/examples/basic/widgets
+set GO111MODULE=off
+go get -v github.com/therecipe/qt/cmd/... && for /f %v in ('go env GOPATH') do %v\bin\qtdeploy test desktop github.com/therecipe/examples/basic/widgets
 ```
 
-###### In Module (per project) mode [(more info here, such as how to work around the GFW)](https://github.com/therecipe/qt/issues/755#issuecomment-455248057)
+###### In Module (per project) mode (to work around the GFW you can use a proxy like this: `GOPROXY=https://goproxy.io`)
 
 ```powershell
-git clone https://github.com/therecipe/examples.git && cd ./examples && go mod download && go install github.com/therecipe/qt/cmd/... && go mod vendor && git clone https://github.com/therecipe/env_windows_amd64_513.git vendor/github.com/therecipe/env_windows_amd64_513 && for /f %v in ('go env GOPATH') do %v\bin\qtdeploy test desktop ./basic/widgets
+set GO111MODULE=on
+git clone https://github.com/therecipe/examples.git && cd ./examples && go install -v -tags=no_env github.com/therecipe/qt/cmd/... && go mod vendor && git clone https://github.com/therecipe/env_windows_amd64_513.git vendor/github.com/therecipe/env_windows_amd64_513 && for /f %v in ('go env GOPATH') do %v\bin\qtdeploy test desktop ./basic/widgets
 ```
 
 ---
@@ -54,7 +58,7 @@ git clone https://github.com/therecipe/examples.git && cd ./examples && go mod d
 
 -	Install Go: https://golang.org/doc/install?download=go1.12.9.windows-amd64.msi
 
--	Clone the repo: `go get -u -v -tags=no_env github.com/therecipe/qt/cmd/...`
+-	Clone the repo: `go get -v -tags=no_env github.com/therecipe/qt/cmd/...`
 
 -	**optional:** If you did choose to install the 32 bit builds, please export **GOARCH=386**
 
@@ -78,7 +82,7 @@ git clone https://github.com/therecipe/examples.git && cd ./examples && go mod d
 
 -	Install Go: https://golang.org/doc/install?download=go1.12.9.windows-amd64.msi
 
--	Clone the repo: `go get -u -v -tags=no_env github.com/therecipe/qt/cmd/...`
+-	Clone the repo: `go get -v -tags=no_env github.com/therecipe/qt/cmd/...`
 
 -	Build a custom Go version
 
@@ -140,7 +144,7 @@ git clone https://github.com/therecipe/examples.git && cd ./examples && go mod d
 
 -	Install Go: https://golang.org/doc/install?download=go1.12.9.windows-amd64.msi
 
--	Clone the repo: `go get -u -v -tags=no_env github.com/therecipe/qt/cmd/...`
+-	Clone the repo: `go get -v -tags=no_env github.com/therecipe/qt/cmd/...`
 
 -	Run the setup: `%GOPATH%\bin\qtsetup.exe`
 

@@ -8,32 +8,32 @@ GO=go1.12.9.darwin-amd64.pkg; curl -sL https://dl.google.com/go/$GO -o $HOME/Dow
 
 ##### If you want to install the binding
 
-###### In GOPATH mode
+###### In GOPATH (global installation) mode
 
 ```bash
-xcode-select --install; go get -u -v github.com/therecipe/qt/cmd/... && $(go env GOPATH)/bin/qtsetup test && $(go env GOPATH)/bin/qtsetup -test=false
+export GO111MODULE=off; xcode-select --install; go get -v github.com/therecipe/qt/cmd/... && $(go env GOPATH)/bin/qtsetup test && $(go env GOPATH)/bin/qtsetup -test=false
 ```
 
-###### In Module (per project) mode [(more info here, such as how to work around the GFW)](https://github.com/therecipe/qt/issues/755#issuecomment-455248057)
+###### In Module (per project) mode (to work around the GFW you can use a proxy like this: `GOPROXY=https://goproxy.io`)
 
 ```bash
-xcode-select --install; go get -u -v github.com/therecipe/qt/cmd/qtsetup && go get -u -v github.com/therecipe/qt/cmd/... && go mod vendor && git clone https://github.com/therecipe/env_darwin_amd64_513.git vendor/github.com/therecipe/env_darwin_amd64_513 && $(go env GOPATH)/bin/qtsetup
+export GO111MODULE=on; xcode-select --install; go get -v github.com/therecipe/qt && go install -v -tags=no_env github.com/therecipe/qt/cmd/... && go mod vendor && git clone https://github.com/therecipe/env_darwin_amd64_513.git vendor/github.com/therecipe/env_darwin_amd64_513 && $(go env GOPATH)/bin/qtsetup
 ```
 
 ##### If you just want to compile an application
 
-###### In GOPATH mode
+###### In GOPATH (global installation) mode
 
 (replace `github.com/therecipe/examples/...` with the project you want to compile)
 
 ```bash
-xcode-select --install; go get -u -v github.com/therecipe/qt/cmd/... && $(go env GOPATH)/bin/qtdeploy test desktop github.com/therecipe/examples/basic/widgets
+export GO111MODULE=off; xcode-select --install; go get -v github.com/therecipe/qt/cmd/... && $(go env GOPATH)/bin/qtdeploy test desktop github.com/therecipe/examples/basic/widgets
 ```
 
-###### In Module (per project) mode [(more info here, such as how to work around the GFW)](https://github.com/therecipe/qt/issues/755#issuecomment-455248057)
+###### In Module (per project) mode (to work around the GFW you can use a proxy like this: `GOPROXY=https://goproxy.io`)
 
 ```bash
-xcode-select --install; git clone https://github.com/therecipe/examples.git && cd ./examples && go mod download && go install github.com/therecipe/qt/cmd/... && go mod vendor && git clone https://github.com/therecipe/env_darwin_amd64_513.git vendor/github.com/therecipe/env_darwin_amd64_513 && $(go env GOPATH)/bin/qtdeploy test desktop ./basic/widgets
+export GO111MODULE=on; xcode-select --install; git clone https://github.com/therecipe/examples.git && cd ./examples && go install -v -tags=no_env github.com/therecipe/qt/cmd/... && go mod vendor && git clone https://github.com/therecipe/env_darwin_amd64_513.git vendor/github.com/therecipe/env_darwin_amd64_513 && $(go env GOPATH)/bin/qtdeploy test desktop ./basic/widgets
 ```
 
 ---
@@ -54,7 +54,7 @@ xcode-select --install; git clone https://github.com/therecipe/examples.git && c
 
 -	Install Go: https://golang.org/doc/install?download=go1.12.9.darwin-amd64.pkg
 
--	Clone the repo: `go get -u -v -tags=no_env github.com/therecipe/qt/cmd/...`
+-	Clone the repo: `go get -v -tags=no_env github.com/therecipe/qt/cmd/...`
 
 -	Run the setup: `$(go env GOPATH)/bin/qtsetup`
 
@@ -70,7 +70,7 @@ xcode-select --install; git clone https://github.com/therecipe/examples.git && c
 
 -	Install Go: https://golang.org/doc/install?download=go1.12.9.darwin-amd64.pkg
 
--	Clone the repo: `go get -u -v -tags=no_env github.com/therecipe/qt/cmd/...`
+-	Clone the repo: `go get -v -tags=no_env github.com/therecipe/qt/cmd/...`
 
 -	Run the setup: `$(go env GOPATH)/bin/qtsetup`
 
@@ -92,7 +92,7 @@ xcode-select --install; git clone https://github.com/therecipe/examples.git && c
 
 -	Install Go: https://golang.org/doc/install?download=go1.12.9.darwin-amd64.pkg
 
--	Clone the repo: `go get -u -v -tags=no_env github.com/therecipe/qt/cmd/...`
+-	Clone the repo: `go get -v -tags=no_env github.com/therecipe/qt/cmd/...`
 
 -	Run the setup: `$(go env GOPATH)/bin/qtsetup`
 
@@ -114,7 +114,7 @@ xcode-select --install; git clone https://github.com/therecipe/examples.git && c
 
 -	Install Go: https://golang.org/doc/install?download=go1.12.9.darwin-amd64.pkg
 
--	Clone the repo: `go get -u -v -tags=no_env github.com/therecipe/qt/cmd/...`
+-	Clone the repo: `go get -v -tags=no_env github.com/therecipe/qt/cmd/...`
 
 -	Run the setup: `$(go env GOPATH)/bin/qtsetup`
 
