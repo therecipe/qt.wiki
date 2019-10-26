@@ -66,6 +66,7 @@ This is a list of 3rd Party applications that make use of this binding. Some of 
 
 *Feel free to add your own repo (in alphabetical order)*
 
+-	[akiyosi/gonvim](https://github.com/akiyosi/gonvim)
 -	[5k3105/AM](https://github.com/5k3105/AM)
 -	[5k3105/Coral](https://github.com/5k3105/Coral)
 -	[5k3105/GolangHighlighter](https://github.com/5k3105/GolangHighlighter)
