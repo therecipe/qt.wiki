@@ -1,4 +1,4 @@
-There are two different ways to bundle assets with your application. One is best suited for bigger assets or assets that need to live outside your application binary (i.e. videos or application icons). The other is best suited for smaller assets or assets that can profit from beeing embeeded into your binary (i.e. small images or `*.qml/*.ui` files).
+There are two different ways to bundle assets with your application. One is best suited for bigger assets or assets that need to live outside your application binary (i.e. videos or application icons). The other is best suited for smaller assets or assets that can profit from being embedded into your binary (i.e. small images or `*.qml/*.ui` files).
 
 #### Bundling assets alongside your binary using deployment folders
 
