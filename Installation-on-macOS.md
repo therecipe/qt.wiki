@@ -3,7 +3,7 @@
 ##### If you want to install Go
 
 ```bash
-GO=go1.12.9.darwin-amd64.pkg; curl -sL https://dl.google.com/go/$GO -o $HOME/Downloads/$GO && sudo installer -pkg $HOME/Downloads/$GO -target / && rm $HOME/Downloads/$GO
+GO=go1.13.4.darwin-amd64.pkg; curl -sL https://dl.google.com/go/$GO -o $HOME/Downloads/$GO && sudo installer -pkg $HOME/Downloads/$GO -target / && rm $HOME/Downloads/$GO
 ```
 
 ##### If you want to install the binding
@@ -52,7 +52,7 @@ export GO111MODULE=on; xcode-select --install; git clone https://github.com/ther
 
 	-	**optional:** install the experimental webkit module: https://github.com/annulen/webkit/releases/download/qtwebkit-5.212.0-alpha2/qtwebkit-5.212.0_alpha2-qt59-darwin-x64.tar.xz, extract it's content inside `$HOME\Qt\5.13.0\clang_64` (or similar) and export **QT_WEBKIT=true**
 
--	Install Go: https://golang.org/doc/install?download=go1.12.9.darwin-amd64.pkg
+-	Install Go: https://golang.org/doc/install?download=go1.13.4.darwin-amd64.pkg
 
 -	Clone the repo: `go get -v -tags=no_env github.com/therecipe/qt/cmd/...`
 
@@ -68,7 +68,7 @@ export GO111MODULE=on; xcode-select --install; git clone https://github.com/ther
 
 -	Install Qt: `brew install qt`
 
--	Install Go: https://golang.org/doc/install?download=go1.12.9.darwin-amd64.pkg
+-	Install Go: https://golang.org/doc/install?download=go1.13.4.darwin-amd64.pkg
 
 -	Clone the repo: `go get -v -tags=no_env github.com/therecipe/qt/cmd/...`
 
@@ -90,7 +90,7 @@ export GO111MODULE=on; xcode-select --install; git clone https://github.com/ther
 
 	-	**optional:** install the experimental webkit module: `sudo port -b install qt5-qtwebkit` and export **QT_WEBKIT=true**
 
--	Install Go: https://golang.org/doc/install?download=go1.12.9.darwin-amd64.pkg
+-	Install Go: https://golang.org/doc/install?download=go1.13.4.darwin-amd64.pkg
 
 -	Clone the repo: `go get -v -tags=no_env github.com/therecipe/qt/cmd/...`
 
@@ -112,7 +112,7 @@ export GO111MODULE=on; xcode-select --install; git clone https://github.com/ther
 
 	-	**optional:** install the experimental webkit module: `nix-env -i qtwebkit`
 
--	Install Go: https://golang.org/doc/install?download=go1.12.9.darwin-amd64.pkg
+-	Install Go: https://golang.org/doc/install?download=go1.13.4.darwin-amd64.pkg
 
 -	Clone the repo: `go get -v -tags=no_env github.com/therecipe/qt/cmd/...`
 
