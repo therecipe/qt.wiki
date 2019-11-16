@@ -104,7 +104,6 @@ This is a list of 3rd Party applications that make use of this binding. Some of 
 -	[Requaos/nzbPlanetUi](https://github.com/Requaos/nzbPlanetUi)
 -	[seeruk/barbara](https://github.com/seeruk/barbara)
 -	[TachibanaTsubasa/zju-cs](https://github.com/TachibanaTsubasa/zju-cs)
--	[W-B-S/ipm-demo-go-chat](https://github.com/W-B-S/ipm-demo-go-chat)
 -	[WolfgangMau/chamgo-qt](https://github.com/WolfgangMau/chamgo-qt)
 -	[akinobufujii/go-gui](https://github.com/akinobufujii/go-gui)
 -	[allie/tdm](https://github.com/allie/tdm)
