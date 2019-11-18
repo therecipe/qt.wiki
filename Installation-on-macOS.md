@@ -40,7 +40,7 @@ export GO111MODULE=on; xcode-select --install; git clone https://github.com/ther
 
 ### Official version (with iOS/Android support)
 
--	Install Xcode: `xcode-select --install` or https://itunes.apple.com/us/app/xcode/id497799835
+-	Install Xcode and the Command Line Tools: https://itunes.apple.com/us/app/xcode/id497799835 and then `xcode-select --install`
 
 -	Install Qt; you can also define a custom location with **QT_DIR**
 
@@ -62,7 +62,7 @@ export GO111MODULE=on; xcode-select --install; git clone https://github.com/ther
 
 ### HomeBrew version (without iOS/Android support)
 
--	Install Xcode: `xcode-select --install` or https://itunes.apple.com/us/app/xcode/id497799835
+-	Install Xcode and the Command Line Tools: https://itunes.apple.com/us/app/xcode/id497799835 and then `xcode-select --install`
 
 -	Install [HomeBrew](https://brew.sh/) and export **QT_HOMEBREW=true**
 
@@ -78,7 +78,7 @@ export GO111MODULE=on; xcode-select --install; git clone https://github.com/ther
 
 ### MacPorts version (without iOS/Android support)
 
--	Install Xcode: `xcode-select --install` or https://itunes.apple.com/us/app/xcode/id497799835
+-	Install Xcode and the Command Line Tools: https://itunes.apple.com/us/app/xcode/id497799835 and then `xcode-select --install`
 
 -	Install [MacPorts](https://www.macports.org/install.php) and export **QT_MACPORTS=true**
 
@@ -100,7 +100,7 @@ export GO111MODULE=on; xcode-select --install; git clone https://github.com/ther
 
 ### Nix version (without iOS/Android support)
 
--	Install Xcode: `xcode-select --install` or https://itunes.apple.com/us/app/xcode/id497799835
+-	Install Xcode and the Command Line Tools: https://itunes.apple.com/us/app/xcode/id497799835 and then `xcode-select --install`
 
 -	Install [Nix](https://nixos.org/nix/)
 
