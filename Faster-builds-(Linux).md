@@ -20,6 +20,12 @@ $ which gcc
 
 After installing `ccache`, you need update your `PATH`. In ~/.zshrc or ~/.bashrc:
 
+# On Arch
+```bash
+export PATH="/usr/lib/ccache/bin:$PATH"
+```
+
+# On Ubuntu
 ```bash
 export PATH="/usr/lib/ccache:$PATH"
 ```
