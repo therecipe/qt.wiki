@@ -86,6 +86,7 @@ This is a list of 3rd Party applications that make use of this binding. Some of 
 -	[dzhou121/crane](https://github.com/dzhou121/crane)
 -	[dzhou121/gonvim](https://github.com/dzhou121/gonvim)
 -	[esrrhs/fuckbaiduyun](https://github.com/esrrhs/fuckbaiduyun)
+-	[esrrhs/pingtunnel-qt](https://github.com/esrrhs/pingtunnel-qt)
 -	[gen2brain/url2img](https://github.com/gen2brain/url2img)
 -	[hoffx/EduRM](https://github.com/hoffx/EduRM)
 -	[joeblew99/qt-archi](https://github.com/joeblew99/qt-archi)
