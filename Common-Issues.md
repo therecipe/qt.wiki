@@ -10,7 +10,7 @@ The setup spends most of its time generating binding code and installing all of 
 
 ### Why is the deploying process using `qtdeploy` so slow ?
 
-`qtdeploy` is slow, because it is intended to be used for deploying, and therefore takes some extra actions that may not be needed during development. If you want, you can use the `-fast` flag to skip most of the actions taken otherwise, and so drastically reduce the time it takes to compile your application. Do note before using `-fast` flag, you have to already running normal `qtdeploy` at least once before.
+`qtdeploy` is slow, because it is intended to be used for deploying, and therefore takes some extra actions that may not be needed during development. If you want, you can use the `-fast` flag to skip most of the actions taken otherwise, and so drastically reduce the time it takes to compile your application. Do note: before using `-fast`, you must have already run `qtdeploy` normally at least once before.
 
 ### Why are my `uint64` values not correct when using them in QML ?
 
