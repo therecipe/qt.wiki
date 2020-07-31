@@ -104,7 +104,7 @@ git clone https://github.com/therecipe/examples.git && cd ./examples && go insta
 
 	-	Running `go version` should now give you `go version devel +6741b7009d ...`
 
--	Install the MSVC 2017 "Visual C++-Buildtools" Workload: https://aka.ms/vs/15/release/vs_buildtools.exe
+-	Install the MSVC 2017 "Visual C++-Buildtools" Workload,Select the language pack for English: https://aka.ms/vs/15/release/vs_buildtools.exe
 
 -	Export **QT_MSVC=true**
 
