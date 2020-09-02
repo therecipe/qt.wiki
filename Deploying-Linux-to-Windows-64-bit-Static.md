@@ -20,6 +20,12 @@ qtdeploy -docker build windows_64_static
 
 You should find your deployed application inside the `deploy` subfolder.
 
+Note, if running docker as root, add GOPATH to sudo env (substitute [local gopath] with your GOPATH):
+
+```
+sudo env "GOPATH=[local gopath]" qtdeploy -docker build windows_64_static
+```
+
 ### MXE deployment under Debian/Ubuntu (pre-built)
 
 -	Install [Wine](https://www.winehq.org) if you want to test your Windows application on Linux
