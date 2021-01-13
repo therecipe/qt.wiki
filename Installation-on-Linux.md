@@ -87,7 +87,7 @@ export GO111MODULE=on; git clone https://github.com/therecipe/examples.git && cd
 
 ---
 
-### Your system package managers version (without Android support)
+### Your system package manager's version (without Android support)
 
 Your applications won't run on a different distro than the one you used to deploy your application, but this is currently the only option to make your application look native on your distro. More infos about this issue here: \[[Why does my application don't look native on Linux?|FAQ#why-my-app-doesnt-look-native-in-linux-]]
 
