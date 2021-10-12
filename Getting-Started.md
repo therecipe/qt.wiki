@@ -128,3 +128,4 @@ This is a list of 3rd Party applications that make use of this binding. Some of 
 -	[xd1337/gameoflife](https://github.com/xd1337/gameoflife)
 -	[yizheneng/GolangSerialTools](https://github.com/yizheneng/GolangSerialTools)
 -	[zuiwuchang/sexy-filter](https://github.com/zuiwuchang/sexy-filter)
+-       [fizzywhizbang/persona](https://github.com/fizzywhizbang/persona)
