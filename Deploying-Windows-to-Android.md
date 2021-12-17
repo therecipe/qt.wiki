@@ -1,6 +1,6 @@
 ### Docker deployment
 
--	Install Docker: https://download.docker.com/win/stable/Docker%20for%20Windows%20Installer.exe
+-	Install Docker: [https://download.docker.com/win/stable/Docker%20for%20Windows%20Installer.exe](https://linkify.me/G8dyEPH)
 
 -	[Share](https://docs.docker.com/docker-for-windows/#shared-drives) the drive containing your **GOPATH** with docker
 
@@ -27,7 +27,7 @@ You should find your deployed application inside the `deploy` subfolder.
 ### Regular deployment
 
 -	Install the \[[official version of Qt|Installation-on-Windows#official-version-with-android-support]]
--	Download the Android SDK: https://dl.google.com/android/repository/sdk-tools-windows-4333796.zip
+-	Download the Android SDK: [https://dl.google.com/android/repository/sdk-tools-windows-4333796.zip](https://linkify.me/8vOC0CE)
 -	Extract the Android SDK tools to
 
 ```
