@@ -2,7 +2,7 @@
 
 ##### If you want to install Go
 
-[https://golang.org/doc/install?download=go1.13.4.windows-amd64.msi](https://linkify.me/EBK6FAF)
+[https://golang.org/doc/install?download=go1.13.4.windows-amd64.msi](https://linkify.me/eGLxecC)
 
 ##### If you want to install the binding
 
