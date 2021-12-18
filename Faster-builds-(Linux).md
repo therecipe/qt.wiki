@@ -61,4 +61,4 @@ https://github.com/rui314/mold
 
 ```mold -run qtdeploy```
 
-Much faster than GNU Gold.
+Much faster than GNU Gold (from 1 minute 10 sec -> 12 sec flat).
