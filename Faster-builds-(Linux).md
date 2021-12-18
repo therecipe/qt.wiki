@@ -53,3 +53,12 @@ Qt is a complex library, therefore there are a lot of objects to be linked. This
 ```
 
 Now your builds should be significantly faster.
+
+Mold
+------
+
+https://github.com/rui314/mold
+
+```mold -run qtdeploy```
+
+Much faster than GNU Gold.
