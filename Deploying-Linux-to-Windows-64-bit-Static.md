@@ -26,6 +26,13 @@ Note, if running docker as root, add GOPATH to sudo env (substitute [local gopat
 sudo env "GOPATH=[local gopath]" qtdeploy -docker build windows_64_static
 ```
 
+Using go version go1.17, go modules may be required. If you normally use GO111MODULE=off, you can go mod init and then qtdeploy to docker.
+
+You can also change permissions for docker so you don't need to use sudo:
+
+```sudo setfacl --modify user:<user account name>:rw /var/run/docker.sock```
+
+
 ### MXE deployment under Debian/Ubuntu (pre-built)
 
 -	Install [Wine](https://www.winehq.org) if you want to test your Windows application on Linux
