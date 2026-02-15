@@ -2,7 +2,7 @@
 
 ##### If you want to install Go
 
-[https://golang.org/doc/install?download=go1.13.4.windows-amd64.msi](https://linkify.me/eGLxecC)
+https://golang.org/doc/install?download=go1.13.4.windows-amd64.msi
 
 ##### If you want to install the binding
 
@@ -50,9 +50,9 @@ git clone https://github.com/therecipe/examples.git && cd ./examples && go insta
 
 	-	**optional:** if you choose any other version than 5.13.0, then please export your version with **QT_VERSION**
 
-	-	online installer: https://download.qt.io/official_releases/online_installers/qt-unified-windows-x86-online.exe
+	-	online installer: https://download.qt.io/official_releases/online_installers/qt-online-installer-windows-x64-online.exe
 
-	-	offline installer: https://download.qt.io/official_releases/qt/5.13/5.13.0/qt-opensource-windows-x86-5.13.0.exe
+	-	offline installer: https://download.qt.io/archive/qt/5.13/5.13.0/qt-opensource-windows-x86-5.13.0.exe
 
 	-	**optional (only working with Qt <= 5.11.x or 32 bit builds):** install the experimental webkit module: https://github.com/annulen/webkit/releases/download/qtwebkit-5.212.0-alpha2/qtwebkit-5.212.0_alpha2-qt59-mingw530-x86.zip, extract it's content inside `C:\Qt\5.11.2\mingw53_32` (or similar) and export **QT_WEBKIT=true**
 
@@ -76,9 +76,9 @@ git clone https://github.com/therecipe/examples.git && cd ./examples && go insta
 
 	-	**optional:** if you choose any other version than 5.13.0, then please export your version with **QT_VERSION**
 
-	-	online installer: https://download.qt.io/official_releases/online_installers/qt-unified-windows-x86-online.exe
+	-	online installer: https://download.qt.io/official_releases/online_installers/qt-online-installer-windows-x64-online.exe
 
-	-	offline installer: https://download.qt.io/official_releases/qt/5.13/5.13.0/qt-opensource-windows-x86-5.13.0.exe
+	-	offline installer: https://download.qt.io/archive/qt/5.13/5.13.0/qt-opensource-windows-x86-5.13.0.exe
 
 -	Install Go: https://golang.org/doc/install?download=go1.13.4.windows-amd64.msi
 

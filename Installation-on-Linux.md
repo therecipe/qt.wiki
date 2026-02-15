@@ -32,7 +32,7 @@
 ##### If you want to install Go
 
 ```bash
-GO=go1.13.4.linux-amd64.tar.gz; echo 'export PATH=$PATH:/usr/local/go/bin' >> $HOME/.profile; source $HOME/.profile; curl -sL https://dl.google.com/go/$GO | sudo tar -xz -C /usr/local
+GO=go1.13.4.linux-amd64.tar.gz; echo 'export PATH=$PATH:/usr/local/go/bin' >> $HOME/.profile; source $HOME/.profile; curl -sL https://dl.google.com/go/go1.13.4.linux-amd64.tar.gz | sudo tar -xz -C /usr/local
 ```
 
 ##### If you want to install the binding
@@ -73,9 +73,9 @@ export GO111MODULE=on; git clone https://github.com/therecipe/examples.git && cd
 
 	-	**optional:** if you choose any other version than 5.13.0, then please export your version with **QT_VERSION**
 
-	-	online installer: https://download.qt.io/official_releases/online_installers/qt-unified-linux-x64-online.run
+	-	online installer: https://download.qt.io/official_releases/online_installers/qt-online-installer-linux-x64-online.run
 
-	-	offline installer: https://download.qt.io/official_releases/qt/5.13/5.13.0/qt-opensource-linux-x64-5.13.0.run
+	-	offline installer: https://download.qt.io/archive/qt/5.13/5.13.0/qt-opensource-linux-x64-5.13.0.run
 
 	-	**optional:** install the experimental webkit module: https://github.com/annulen/webkit/releases/download/qtwebkit-5.212.0-alpha2/qtwebkit-5.212.0_alpha2-qt59-linux-x64.tar.xz, extract it's content inside `$HOME\Qt\5.13.0\gcc_64` (or similar) and export **QT_WEBKIT=true**
 

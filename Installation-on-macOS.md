@@ -3,7 +3,7 @@
 ##### If you want to install Go
 
 ```bash
-GO=go1.13.4.darwin-amd64.pkg; curl -sL https://dl.google.com/go/$GO -o $HOME/Downloads/$GO && sudo installer -pkg $HOME/Downloads/$GO -target / && rm $HOME/Downloads/$GO
+GO=go1.13.4.darwin-amd64.pkg; curl -sL https://dl.google.com/go/go1.13.4.darwin-amd64.pkg -o $HOME/Downloads/$GO && sudo installer -pkg $HOME/Downloads/$GO -target / && rm $HOME/Downloads/$GO
 ```
 
 ##### If you want to install the binding
@@ -46,9 +46,9 @@ export GO111MODULE=on; xcode-select --install; git clone https://github.com/ther
 
 	-	**optional:** if you choose any other version than 5.13.0, then please export your version with **QT_VERSION**
 
-	-	online installer: https://download.qt.io/official_releases/online_installers/qt-unified-mac-x64-online.dmg
+	-	online installer: https://download.qt.io/official_releases/online_installers/qt-online-installer-mac-x64-online.dmg
 
-	-	offline installer: https://download.qt.io/official_releases/qt/5.13/5.13.0/qt-opensource-mac-x64-5.13.0.dmg
+	-	offline installer: https://download.qt.io/archive/qt/5.13/5.13.0/qt-opensource-mac-x64-5.13.0.dmg
 
 	-	**optional:** install the experimental webkit module: https://github.com/annulen/webkit/releases/download/qtwebkit-5.212.0-alpha2/qtwebkit-5.212.0_alpha2-qt59-darwin-x64.tar.xz, extract it's content inside `$HOME\Qt\5.13.0\clang_64` (or similar) and export **QT_WEBKIT=true**
 

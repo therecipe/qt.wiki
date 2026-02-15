@@ -1,6 +1,6 @@
 ### Docker deployment
 
--	Install Docker: https://download.docker.com/mac/stable/Docker.dmg
+-	Install Docker: https://desktop.docker.com/mac/main/amd64/Docker.dmg
 
 -	[Share](https://docs.docker.com/docker-for-mac/#file-sharing) your **GOPATH** with docker if it isn't located in some subfolder below `/Users/`, `/Volumes/`, `/private/` or `/tmp/`.
 

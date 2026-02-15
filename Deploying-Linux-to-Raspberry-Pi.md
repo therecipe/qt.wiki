@@ -98,7 +98,7 @@ Please use the `*.sh` file to start your application.
 
 -	Download and unpack the Qt source
 
-	-	`cd $HOME/raspi && wget https://download.qt.io/official_releases/qt/5.8/5.8.0/single/qt-everywhere-opensource-src-5.8.0.tar.gz`
+	-	`cd $HOME/raspi && wget https://download.qt.io/archive/qt/5.8/5.8.0/single/qt-everywhere-opensource-src-5.8.0.tar.gz`
 	-	`tar -xzf qt-everywhere-opensource-src-5.8.0.tar.gz qt-everywhere-opensource-src-5.8.0`
 
 -	Download the cross compiler; you can also define a custom location with **RPI_TOOLS_DIR** (but then you might need to manually change commands from here on during the setup)
@@ -109,7 +109,7 @@ Please use the `*.sh` file to start your application.
 
 	-	`sudo apt-get -y install bsdtar libwayland-dev flex bison gperf python`
 
-	-	Raspberry Pi 1: https://archlinuxarm.org/platforms/armv6/raspberry-pi
+	-	Raspberry Pi 1: https://archlinuxarm.org/platforms
 
 	-	Raspberry Pi 2: https://archlinuxarm.org/platforms/armv7/broadcom/raspberry-pi-2
 

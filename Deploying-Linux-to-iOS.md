@@ -2,7 +2,7 @@
 
 **This option is strongly recommended against and you should deploy your application from a real macOS device instead.**
 
--	Install Vagrant: https://www.vagrantup.com/downloads.html
+-	Install Vagrant: https://releases.hashicorp.com/vagrant/
 -	Install VirtualBox: https://www.virtualbox.org/wiki/Linux_Downloads
 -	Provision the target box
 

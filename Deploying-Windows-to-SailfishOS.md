@@ -1,6 +1,6 @@
 ### Docker deployment
 
--	Install Docker: https://download.docker.com/win/stable/Docker%20for%20Windows%20Installer.exe
+-	Install Docker: https://desktop.docker.com/win/main/amd64/Docker%20Desktop%20Installer.exe
 
 -	[Share](https://docs.docker.com/docker-for-windows/#shared-drives) the drive containing your **GOPATH** with docker
 
@@ -34,7 +34,7 @@ You should find your deployed application inside the `deploy` subfolder.
 
 If you have to, you can also define a custom location with **VIRTUALBOX_DIR**
 
--	Install the SailfishOS SDK: https://releases.sailfishos.org/sdk/installers/2.1.1/SailfishSDK-2.1.1-windows-offline.exe
+-	Install the SailfishOS SDK: https://releases.sailfishos.org/sdk/installers/2.1.1.deprecated/SailfishSDK-2.1.1-windows-offline.exe
 
 If you have to, you can also define a custom location with **SAILFISH_DIR**
 

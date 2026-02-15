@@ -1,6 +1,6 @@
 ### Docker deployment
 
--	Install Docker: https://download.docker.com/mac/stable/Docker.dmg
+-	Install Docker: https://desktop.docker.com/mac/main/amd64/Docker.dmg
 
 -	[Share](https://docs.docker.com/docker-for-mac/#file-sharing) your **GOPATH** with docker if it isn't located in some subfolder below `/Users/`, `/Volumes/`, `/private/` or `/tmp/`.
 
@@ -34,7 +34,7 @@ You should find your deployed application inside the `deploy` subfolder.
 
 If you have to, you can also define a custom location with **VIRTUALBOX_DIR**
 
--	Install the SailfishOS SDK: https://releases.sailfishos.org/sdk/installers/2.1.1/SailfishSDK-2.1.1-mac-offline.dmg
+-	Install the SailfishOS SDK: https://releases.sailfishos.org/sdk/installers/2.1.1.deprecated/SailfishSDK-2.1.1-mac-offline.dmg
 
 If you have to, you can also define a custom location with **SAILFISH_DIR**
 
